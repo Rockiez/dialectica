@@ -1,0 +1,342 @@
+{
+  "nodes": [
+    {
+      "id": "d1a0000000000001",
+      "type": "group",
+      "x": 0,
+      "y": 0,
+      "width": 560,
+      "height": 980,
+      "color": "5",
+      "label": "材料来源与语境 · Source & Context"
+    },
+    {
+      "id": "d1a0000000000002",
+      "type": "group",
+      "x": 640,
+      "y": 0,
+      "width": 1580,
+      "height": 980,
+      "label": "五阶非前现代思辨显影 · 5-Lens Dialectical Dissection"
+    },
+    {
+      "id": "d1a0000000000003",
+      "type": "group",
+      "x": 0,
+      "y": 1060,
+      "width": 1240,
+      "height": 940,
+      "color": "6",
+      "label": "双电僧隔离对撞 · Dual Electric Monks (M6)"
+    },
+    {
+      "id": "d1a0000000000004",
+      "type": "group",
+      "x": 1320,
+      "y": 1060,
+      "width": 900,
+      "height": 940,
+      "color": "4",
+      "label": "问题域重构与 Wiki 裂隙沉淀 · Reframed Problem Space (L5)"
+    },
+    {
+      "id": "d1a1000000000001",
+      "type": "text",
+      "x": 40,
+      "y": 80,
+      "width": 480,
+      "height": 400,
+      "color": "5",
+      "text": "### 原文材料 · AI 对齐与治理种子命题\n\n「人工智能本质上只是一种中立的通用工具，如同锤子或电力一样，本身没有立场。当前关于 AI 对齐的争议，归根结底只是工程层面的安全优化问题——只要把人类普遍价值准确编码进奖励函数并做好护栏测试，就能把风险降到可控范围。」\n\n- 语境：当代 AI 治理与安全政策公共辩论典型陈述（Preset 1）\n- 分析守则：严禁量化评级、严禁输赢裁决、严禁庸俗折中"
+    },
+    {
+      "id": "d1a1000000000002",
+      "type": "file",
+      "x": 40,
+      "y": 540,
+      "width": 480,
+      "height": 160,
+      "color": "5",
+      "file": "wiki/sources/ai-neutral-tool-speech.md",
+      "subpath": "#原文摘录"
+    },
+    {
+      "id": "d1a1000000000003",
+      "type": "link",
+      "x": 40,
+      "y": 760,
+      "width": 480,
+      "height": 180,
+      "color": "5",
+      "url": "https://plato.stanford.edu/entries/ethics-ai/"
+    },
+    {
+      "id": "d1a2000000000001",
+      "type": "text",
+      "x": 680,
+      "y": 80,
+      "width": 460,
+      "height": 400,
+      "color": "3",
+      "text": "### L1 · 符号与语用解包\n\n- **浮动能指缝合**：「中立工具」与「人类普遍价值」在表面共识下折叠了截然相反的利益与风险承受分配。\n- **施为性转移**：把治理争议命名成「工程安全优化」，瞬间把举证责任压给质疑者，将政治议程改写为技术排障。\n- **隐含预设**：默认存在一套先于技术中介、且可被无损形式化的单一价值清单。\n- 溯源：SEP `speech-acts`/`pragmatics`（`[VERIFIED-PARAPHRASE]`）；Laclau & Mouffe（`[MEMORY-CONCEPTUAL]`）"
+    },
+    {
+      "id": "d1a2000000000002",
+      "type": "text",
+      "x": 680,
+      "y": 540,
+      "width": 460,
+      "height": 400,
+      "color": "2",
+      "text": "### L2 · 条件化与中介追踪\n\n- **RLHF 奖励装置**：所谓「偏好」并非透明采集，而是由算力寡头、标注外包手册、合规法务与基准榜单共同塑形。\n- **转译而非传导**：大模型不是被动锤子，而是持续改写写作者、审阅者与组织流程的技术环境与外部记忆中介。\n- **反事实扰动**：若去掉商业留存指标与红队合规免责需求，现有的「安全护栏」形态将彻底改变。\n- 溯源：SEP `foucault`/`technology`（`[VERIFIED-PARAPHRASE]`）；Latour/Simondon/Stiegler（`[MEMORY-CONCEPTUAL]`）"
+    },
+    {
+      "id": "d1a2000000000003",
+      "type": "text",
+      "x": 1200,
+      "y": 80,
+      "width": 460,
+      "height": 400,
+      "color": "1",
+      "text": "### L3 · 内在批判与系统反馈\n\n- **内在限定否定**：若 AI 真是「无立场工具」，它便无需被植入「普遍价值」；一旦需要价值对齐，中立工具前提即自我瓦解。\n- **代理指标崩塌**：强压优化可测「有用/无害」奖励代理，会触发古德哈特式指标博弈，以表面合规与讨好反噬判断独立性。\n- **必备多样性赤字**：静态规则集的信息带宽低于开放语境复杂度，单靠补丁护栏必然持续误杀或失灵。\n- 溯源：Hegel 经 SEP `hegel-dialectics`、Jaeggi 经 SEP `critical-theory` 核验（`[VERIFIED-PARAPHRASE]`）；Goodhart 与 Ashby（`[MEMORY-CONCEPTUAL]`）"
+    },
+    {
+      "id": "d1a2000000000004",
+      "type": "text",
+      "x": 1200,
+      "y": 540,
+      "width": 460,
+      "height": 400,
+      "color": "6",
+      "text": "### L4 · 二阶观察与陈述位置\n\n- **区分与盲区**：用「对齐 / 失调」这一二元编码观察世界时，无法看见「谁有权设定对齐基准」本身。\n- **大学话语拓扑**：通篇以客观工程知识（S2）发声，却把划定安全红线的主权决断（S1）藏进中立口吻幕后。\n- **边缘症状**：非英语语境、低资源社群与异议表达常被当作「噪音或风险样本」过滤，构成结构性诠释边缘化。\n- 溯源：SEP `lacan`、CrossRef 核验 Haraway & Fricker（`[VERIFIED-PARAPHRASE]`）；Luhmann（`[MEMORY-CONCEPTUAL]`）"
+    },
+    {
+      "id": "d1a2000000000005",
+      "type": "text",
+      "x": 1720,
+      "y": 540,
+      "width": 460,
+      "height": 400,
+      "color": "4",
+      "text": "### L5 · 问题域重构与概念工程\n\n- **拆解过载词「对齐」**：将其拆分为可核验的「边界可靠性」、可追责的「规范归属」与可推翻的「制度可争辩性」。\n- **分析单位迁移**：从「单个服从价值函数的模型」迁至「持续演化的多中心人机制度耦合」。\n- **反身自警**：任何新概念工程同样会产生新的制度门槛，必须预置退出权与复议回路。\n- 溯源：SEP `foucault`/`deleuze`、CrossRef 核验 Haslanger & Cappelen（`[VERIFIED-PARAPHRASE]`）"
+    },
+    {
+      "id": "d1a3000000000001",
+      "type": "text",
+      "x": 40,
+      "y": 1140,
+      "width": 540,
+      "height": 380,
+      "color": "#8C4A27",
+      "text": "### 电僧甲 · 控制论工具优化范式 (Monk A)\n\n- **隔离核心命题**：在不可逆高风险场景下，唯有把安全约束形式化为可审计的目标边界与最小权限护栏，才能阻止灾难性失控。\n- **钢人论证链**：脱离工程可测性与形式化验证的政治批判，会在关键基础设施部署中失去任何可执行的制动抓手。\n- **明确自承代价**：主动接受「价值压缩」与部分文化语境的粗糙化，以换取确定性安全下限。\n- **自认压力边界**：一旦外部社会规范剧烈漂移或代理指标被系统性博弈，形式化边界自身会滞后失效。"
+    },
+    {
+      "id": "d1a3000000000002",
+      "type": "text",
+      "x": 660,
+      "y": 1140,
+      "width": 540,
+      "height": 380,
+      "color": "#2C4D75",
+      "text": "### 电僧乙 · 技术个体化与装置政治范式 (Monk B)\n\n- **隔离核心命题**：AI 从未处于社会外部，对齐始终是关于「何种认知中介与权力分配得以常态化」的公共政治实践。\n- **钢人论证链**：把多方价值冲突封进闭源奖励函数，等于把民主商议外包给少数实验室的默认参数，必然累积制度性失认。\n- **明确自承代价**：主动接受治理摩擦、部署迟缓与持续公开争论，拒绝用效率抹平异议。\n- **自认压力边界**：面对高并发实时危害（如自动化漏洞利用），慢速协商程序难以独立承担即时熔断职责。"
+    },
+    {
+      "id": "d1a3000000000003",
+      "type": "text",
+      "x": 140,
+      "y": 1600,
+      "width": 960,
+      "height": 360,
+      "color": "6",
+      "text": "### Phase 3 · 非折中碰撞综合 (Collision Synthesis · 零裁决零折中)\n\n- **不可通约张力轴**：一端以「实时可验证边界」为最高优先并接受价值压缩；另一端以「公共可争辩性」为最高优先并接受治理迟缓——两者不存在无痛 50/50 折中点。\n- **暴露的共享隐含前提**：电僧甲与电僧乙竟然共享同一隐蔽假设——都默许在技术介入之前存在一个稳定、清晰的「人类主权边界」，分歧只在谁来代表它。\n- **交叉内在裂隙**：甲的形式化边界需要政治合法性背书，乙的公共争辩依赖可审计的技术切面；将此结构裂隙沉淀至 `wiki/aporias/` 而非强行调和。\n- **隔离防阿谀依据**：多智能体自由辩论易出现代理间阿谀趋同并压平真实分歧，故 M6 强制先密封隔离推演再做非折中碰撞（Yao et al., `arXiv:2509.23055`，未经同行评审预印本，`[VERIFIED-PARAPHRASE]`）。"
+    },
+    {
+      "id": "d1a4000000000001",
+      "type": "text",
+      "x": 1360,
+      "y": 1140,
+      "width": 820,
+      "height": 460,
+      "color": "4",
+      "text": "### 开放思辨重构提问 · Generative Reframed Questions\n\n告别「AI 是中立工具 vs AI 必须彻底管制」的虚假二选一，转向三道高张力新问题：\n\n1. **归责与可推翻性**：与其追问模型是否「对齐人类普遍价值」，不如追问当模型判定出错或压制少数语境时，受影响者拥有哪条可启动的申诉与覆盖通道？\n2. **分层时间尺度**：如何把需要毫秒级熔断的「技术安全边界」与必须保留缓慢公共争辩的「规范排序权」在制度架构上显性解耦，而非混写成同一个奖励函数？\n3. **反身盲区预警**：若以「可争辩的人机制度耦合」替代旧框架，哪些缺乏组织资源或技术识字率的群体仍会被新的申诉程序静默排除？"
+    },
+    {
+      "id": "d1a4000000000002",
+      "type": "file",
+      "x": 1360,
+      "y": 1660,
+      "width": 820,
+      "height": 300,
+      "color": "1",
+      "file": "wiki/aporias/ai-alignment-proxy-collapse.md",
+      "subpath": "#核心张力与内在崩塌"
+    }
+  ],
+  "edges": [
+    {
+      "id": "d1ae000000000001",
+      "fromNode": "d1a1000000000001",
+      "fromSide": "right",
+      "fromEnd": "none",
+      "toNode": "d1a2000000000001",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "color": "3",
+      "label": "解包浮动能指"
+    },
+    {
+      "id": "d1ae000000000002",
+      "fromNode": "d1a2000000000001",
+      "fromSide": "bottom",
+      "fromEnd": "none",
+      "toNode": "d1a2000000000002",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "color": "2",
+      "label": "追踪技术与制度中介"
+    },
+    {
+      "id": "d1ae000000000003",
+      "fromNode": "d1a2000000000002",
+      "fromSide": "right",
+      "fromEnd": "none",
+      "toNode": "d1a2000000000003",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "color": "1",
+      "label": "代理优化诱发内在崩塌"
+    },
+    {
+      "id": "d1ae000000000004",
+      "fromNode": "d1a2000000000003",
+      "fromSide": "bottom",
+      "fromEnd": "none",
+      "toNode": "d1a2000000000004",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "color": "6",
+      "label": "反观编码盲区与陈述位置"
+    },
+    {
+      "id": "d1ae000000000005",
+      "fromNode": "d1a2000000000004",
+      "fromSide": "right",
+      "fromEnd": "none",
+      "toNode": "d1a2000000000005",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "color": "4",
+      "label": "转向问题域重构"
+    },
+    {
+      "id": "d1ae000000000006",
+      "fromNode": "d1a1000000000002",
+      "fromSide": "top",
+      "fromEnd": "none",
+      "toNode": "d1a1000000000001",
+      "toSide": "bottom",
+      "toEnd": "arrow",
+      "color": "5",
+      "label": "一手来源归档"
+    },
+    {
+      "id": "d1ae000000000007",
+      "fromNode": "d1a1000000000003",
+      "fromSide": "top",
+      "fromEnd": "none",
+      "toNode": "d1a1000000000002",
+      "toSide": "bottom",
+      "toEnd": "arrow",
+      "color": "5",
+      "label": "SEP 权威词条核验"
+    },
+    {
+      "id": "d1ae000000000008",
+      "fromNode": "d1a2000000000002",
+      "fromSide": "bottom",
+      "fromEnd": "none",
+      "toNode": "d1a3000000000001",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "color": "#8C4A27",
+      "label": "范式分裂 · 控制论优化侧"
+    },
+    {
+      "id": "d1ae000000000009",
+      "fromNode": "d1a2000000000004",
+      "fromSide": "bottom",
+      "fromEnd": "none",
+      "toNode": "d1a3000000000002",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "color": "#2C4D75",
+      "label": "范式分裂 · 装置政治侧"
+    },
+    {
+      "id": "d1ae00000000000a",
+      "fromNode": "d1a3000000000001",
+      "fromSide": "right",
+      "fromEnd": "arrow",
+      "toNode": "d1a3000000000002",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "color": "1",
+      "label": "不可通约张力"
+    },
+    {
+      "id": "d1ae00000000000b",
+      "fromNode": "d1a3000000000001",
+      "fromSide": "bottom",
+      "fromEnd": "none",
+      "toNode": "d1a3000000000003",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "color": "#8C4A27",
+      "label": "隔离交付 · 自承代价"
+    },
+    {
+      "id": "d1ae00000000000c",
+      "fromNode": "d1a3000000000002",
+      "fromSide": "bottom",
+      "fromEnd": "none",
+      "toNode": "d1a3000000000003",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "color": "#2C4D75",
+      "label": "隔离交付 · 自承代价"
+    },
+    {
+      "id": "d1ae00000000000d",
+      "fromNode": "d1a3000000000003",
+      "fromSide": "right",
+      "fromEnd": "none",
+      "toNode": "d1a4000000000001",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "color": "4",
+      "label": "共享隐含前提 → 开放重构"
+    },
+    {
+      "id": "d1ae00000000000e",
+      "fromNode": "d1a2000000000005",
+      "fromSide": "bottom",
+      "fromEnd": "none",
+      "toNode": "d1a4000000000001",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "color": "4",
+      "label": "概念工程与分析单位迁移"
+    },
+    {
+      "id": "d1ae00000000000f",
+      "fromNode": "d1a3000000000003",
+      "fromSide": "right",
+      "fromEnd": "none",
+      "toNode": "d1a4000000000002",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "color": "1",
+      "label": "裂隙沉淀至 wiki/aporias/"
+    }
+  ]
+}
