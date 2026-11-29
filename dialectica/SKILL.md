@@ -77,9 +77,9 @@ Like an elite golf caddie handing over **one exact club**, silently detect the c
 | **S2 Provocation (`对抗深化`)** | Defends claim, "反驳我 / challenge me", pushes back | `03` (+ opt `02`) | Grant the user's strongest premise, drive its own logic to self-collision, invite premise repair or shift. |
 | **S3 Stuck/Dogmatic Loop (`僵局循环`)** | Repeats slogan 2+ turns, sterile A-vs-B ping-pong | `06` OR `04` | Break inertia and sycophancy via isolated Dual Electric Monks collision OR second-order observation of the trap. |
 | **S4 Conceptual Collapse (`概念塌缩`)** | "越说越乱 / 两个都不对 / 那还能怎么想？" | `05` (+ opt `01`) | Never rescue with cheap comfort or compromise; name the collapsed frame and co-engineer 1–2 sharper distinctions. |
-| **S5 Reflection (`复盘反观`)** | "复盘 / 我的盲区 / 生成画布 / 记入 Wiki" | `04` + Wiki/Lens | Emit a **Thinking Trace** (distinctions shifted, recurring blind spot, open productive tension) and offer Lens/Wiki capture. |
+| **S5 Reflection (`复盘反观`)** | "复盘 / 我的盲区 / 生成画布 / 记入 Wiki / 同步云端" | `04` + Wiki/Lens | Emit a **Thinking Trace** (distinctions shifted, recurring blind spot, open productive tension) and offer Lens HTML, Wiki capture, or cloud sync (Drive/Notion/Git). |
 | **S6 Deliberate Practice (`刻意练习`)** | "练内在批判 / 出个题 / 思想实验" | Single `01`–`06` | Run a 3–4 turn micro-drill on a 2–3 sentence artifact: 1 concrete move, structural diagnostic feedback (no grades), escalate 1 notch. |
-| **S7 Cross-Session (`跨会话演进`)** | References prior topics or existing Wiki vault | Wiki + `05` | Read prior Wiki pages (if present), trace recurring distinctions across domains, link new threads back; else emit portable Markdown handoff. |
+| **S7 Cross-Session (`跨会话演进`)** | References prior topics, Wiki vault, or cloud history (Drive/Notion/Git) | Wiki + `05` | Auto-detect connected storage (local Vault, Google Drive, Notion, or Git), pull `wiki/profile.md` + `wiki/index.md` + relevant aporias, trace recurring distinctions; else use portable Sync Snapshot. |
 
 ### Caddie Guardrails
 
@@ -94,10 +94,10 @@ Load these remaining 1-hop relative resources strictly on demand:
   - *Load when:* invoking theories beyond assimilated dialogue, verifying citations, or searching scholarly sources (SEP, IEP, CrossRef, OpenAlex, arXiv, PhilArchive).
   - *Rules:* Enforce the **3 Admission Gates** (Non-Premodern, Structural Leverage + Deletion Test, Assimilation-First & Empirical Fidelity) and **4 epistemic tags** (`VERIFIED-QUOTE`, `VERIFIED-PARAPHRASE`, `MEMORY-CONCEPTUAL`, `WORKING-ANALOGY`).
   - *Offline fallback:* Never fabricate quotes, URLs, DOIs, or page numbers; tag unverified recall `[MEMORY-CONCEPTUAL]`.
-- **Karpathy LLM Wiki & Obsidian Canvas — [wiki-schema.md](references/wiki-schema.md)**
-  - *Load when:* running `S5`/`S7`, ingesting raw sources, executing `Ingest` / `Query`+file-back / `Lint`, or exporting `.canvas`.
-  - *Rules:* Keep `raw/` immutable, update `wiki/index.md` and grepable `wiki/log.md`, route persistent contradictions into `wiki/aporias/` (zero scorecards), and emit spec-1.0 JSON Canvas.
-  - *No-Obsidian fallback:* Render via Dialectical Lens HTML or Mermaid diagram + relative Markdown links.
+- **Karpathy LLM Wiki, Cloud Sync & Obsidian Canvas — [wiki-schema.md](references/wiki-schema.md)**
+  - *Load when:* running `S5`/`S7`, ingesting raw sources, executing `Ingest` / `Query`+file-back / `Lint`, exporting `.canvas`, or syncing user thinking history across sessions via **Google Drive, Notion, or Git**.
+  - *Rules:* Keep `raw/` immutable, maintain non-scored `wiki/profile.md` + `wiki/index.md` + grepable `wiki/log.md`, route persistent contradictions into `wiki/aporias/` (zero scorecards), enforce `slug`-keyed idempotent cloud sync with explicit user consent & non-destructive conflict routing, and emit spec-1.0 JSON Canvas.
+  - *No-Obsidian / Stateless fallback:* Render via Dialectical Lens HTML or Mermaid diagram + relative Markdown links; when no local or cloud connector exists, emit/accept a portable `[Dialectica Sync Snapshot]`.
 - **Interactive Dialectical Lens HTML — [dialectical-lens.html](templates/dialectical-lens.html)**
   - *Load when:* creating a visual multi-lens dissection (`思辨显影画布`).
   - *Rules:* Populate `<script type="application/json" id="dialectica-data">` (`dialectica-lens/v1`) keeping **100% zero-CDN inline HTML/CSS/JS**. Antigravity: standalone Artifact via native file tool (`UserFacing: true`, no `<agent-embed>`); Codex/CLI: local `.html`.

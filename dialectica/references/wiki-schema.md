@@ -593,3 +593,89 @@ graph TD
 - 六张思辨仪器卡：[`01-semiotic-unpack.md`](instruments/01-semiotic-unpack.md)、[`02-mediation-trace.md`](instruments/02-mediation-trace.md)、[`03-immanent-break.md`](instruments/03-immanent-break.md)、[`04-second-order.md`](instruments/04-second-order.md)、[`05-reframe-engine.md`](instruments/05-reframe-engine.md)、[`06-electric-monks.md`](instruments/06-electric-monks.md)
 - 伴生交互式显影画布模板：[`../templates/dialectical-lens.html`](../templates/dialectical-lens.html)
 - 完整 17 节点 JSON Canvas 1.0 示范画布：[`../demo/sample-dialectica.canvas`](../demo/sample-dialectica.canvas)
+
+---
+
+## 9. 跨会话历史追踪与云端同步协议 (Cross-Session History & Harness-Adaptive Cloud Sync)
+
+Dialectica 不仅记录客观思辨知识图谱，也支持跨会话持续追踪用户的**非前现代思维演化历史**，并自动适配主流 Agent Harness（Google Antigravity、OpenAI Codex、Claude Code、Cursor 及 MCP 生态）已挂载的云端接口（**Google Drive**、**Notion**、**Git**），无需额外编写专用后端服务。
+
+### 9.1 记录什么：非前现代个人思辨谱系 (`wiki/profile.md`)
+
+严禁在任何历史档案中写入数值分数、段位、胜率或能力星级（`RL-2`）。历史追踪以轻量级 Markdown 档案 `wiki/profile.md` 为中心，仅记录四类可演化的结构化线索：
+
+1. **思维盲点与前现代滑落谱系**：按 `RL-1`–`RL-6` 归纳用户在历次对话中反复浮现的默认框架或本质化惯性，每条附日期、议题与具体原句锚点。
+2. **思辨仪器掌握脉络**：记录用户在 `L1`（符号解包）至 `L5`（问题域重构）及 `M6`（双电僧对撞）中表现出的敏锐切口与尚待打磨的动作（纯质性描述，绝不评级）。
+3. **跨领域概念与裂隙索引**：指向用户历次沉淀的核心 `wiki/concepts/`、`wiki/aporias/` 与 `wiki/reframings/` 条目，方便下次 `S7` 开场直接跨议题互照。
+4. **同步偏好与主库锚点 (`Sync Target`)**：记录用户确认的主同步后端（如 `Google Drive` / `Notion` / `Local Git`）、云端根路径或 Database 名称，以及最近一次同步日期与摘要。
+
+`wiki/profile.md` 标准轻量骨架：
+
+```markdown
+# Dialectica 个人思辨谱系 (Thinking Genealogy)
+
+> 跨会话思维演化记录；严格非量化、非裁决，仅追踪区分方式、盲点迁移与未决张力。
+
+## Sync Target (同步配置)
+- Primary backend: `Google Drive` (folder: `Dialectica-Vault/`)
+- Secondary mirror: `Local Obsidian Vault`
+- Last synced: `2026-11-28`
+
+## Recurring Blind Spots & Premodern Relapses (反复浮现的盲点)
+- `RL-1` / `RL-3` (`2026-11-28`, AI Governance): 倾向将「工具中立」当作前政治起点，跳过接口与奖励装置的中介作用 → 见 `wiki/concepts/floating-signifier-neutral-tool.md`
+
+## Instrument Trajectory (思辨仪器演进)
+- 敏锐区：能迅速识别政策口号中的二元对立（`L1` / `L3`）。
+- 深化区：在撞入二律背反后容易退回折中叙事，需继续练习 `L4` 陈述位置反观与 `L5` 分析单位迁移。
+
+## Open Aporias Queue (待续未决裂隙)
+- `ai-alignment-proxy-collapse` (`contested`, `2026-11-28`) — 代理奖励函数优化与判断独立性的内在张力。
+```
+
+### 9.2 Harness 能力自动探测与四层同步适配器
+
+在 `S7`（开场唤醒历史）或 `S5`（复盘归档同步）时，主 Agent **静默探测当前运行环境已连接的工具/插件/MCP 接口**，绝不硬编码单一 CLI 名称，也不在插件未连接时假装同步成功：
+
+| 同步后端 (Backend) | Harness 能力探测信号 | 拉取流程 (`S7` 轻量化 Pull) | 写回流程 (`S5` 幂等 Push) |
+|---|---|---|---|
+| **Google Drive** | 检测到 `gdrive` CLI、Google Drive MCP 或 Google Workspace 插件已连接 | 定位目录 `Dialectica-Vault/` → 仅拉取 `wiki/profile.md`、`wiki/index.md` 及与当前议题最相关的 2–3 篇 `wiki/aporias/` 或 `wiki/concepts/`（禁止整库全量灌入上下文） | 严格镜像本地三层目录结构；`raw/` 只增不改；`wiki/*.md` 按文件名 `<slug>.md` 先检索远端是否存在，存在则**原位更新 (update in place)**，不存在才上传新建，杜绝产生 `(1)` 重复副本 |
+| **Notion** | 检测到 Notion MCP、Notion 插件或 `notion` CLI 已连接 | 检索根页或数据库 `Dialectica Vault` → 先读 `Thinking Genealogy & Index` 总览页，再按 `Domain` / `Slug` / `Epistemic Status = contested` 查询最相关的 2–3 条记录 | 按第 9.3 节 **Notion 双向映射契约**以 `Slug` 为唯一主键执行 upsert（存在则更新属性与正文块，不存在才建页），并同步更新总览页 |
+| **Git / 本地 Vault** | 检测到工作区或指定路径存在 `wiki/index.md` 或 `.git` 仓库 | 可选执行非破坏性 `git pull --ff-only`（遇分叉不强覆盖，交由用户确认）→ 读取 `wiki/profile.md` 与 `wiki/index.md` | 执行第 4 节 Ingest/Query 回写并刷新 `wiki/profile.md`、可选导出 `.canvas` → 提示或经授权执行 `git commit` 与 `git push` |
+| **无连接 / 纯聊天降级** | 未连接任何云端插件且无持久化文件系统 | 提示用户粘贴上一次的 `[Dialectica Sync Snapshot]` 块即可秒级恢复跨会话谱系 | 复盘末尾自动输出 8 行以内的便携式 `[Dialectica Sync Snapshot]`，支持用户一键复制存入 Notion / Drive / 备忘录 |
+
+### 9.3 Notion Database 双向属性映射契约
+
+当同步目标为 **Notion** 时，将第 5 节的 10 字段 YAML 实体与 `wiki/profile.md` 无损映射为 Notion Database 属性（**严禁在 Database 中新增任何数值打分、星级或胜负列**）：
+
+| 本地 Wiki YAML 字段 | Notion Database 属性名 | Notion 属性类型 | 同步约束 |
+|---|---|---|---|
+| `title` | `Name` | Title | 页面主标题 |
+| `slug` | `Slug` | Rich Text | **全局幂等主键**；写回前必按此字段检索去重 |
+| `type` | `Type` | Select | 仅限 `source` / `concept` / `mediation` / `aporia` / `reframing` |
+| `epistemic_status` | `Epistemic Status` | Select | 仅限 `situated` / `contested` / `provisional` / `reframed` |
+| `domain` | `Domain` | Select / Text | 议题领域标签 |
+| `lenses` | `Lenses` | Multi-select | `L1-semiotic` 至 `L5-reframe` 非空子集 |
+| `sources` | `Sources` | Rich Text / Relation | 保留原始来源路径与四级认识论标签 |
+| `created` / `updated` | `Created` / `Updated` | Date | ISO 日期 `YYYY-MM-DD` |
+| `tags` | `Tags` | Multi-select | 必含 `dialectica`，不含纯数字标签 |
+
+正文 Markdown（含 Callout、双电僧折叠记录与来源锚点）直接写入该 Notion 页面的区块内容；`wiki/profile.md`、`wiki/index.md` 与 `wiki/log.md` 同步为同级独立页面（`Thinking Genealogy`、`Wiki Index`、`Audit Log`）。
+
+### 9.4 显式同意、幂等主键与非前现代冲突处理
+
+1. **云端写入显式同意门禁（Consent Gate）**：涉及外部云端（Google Drive / Notion / 远程 Git push）的写入操作，必须先在 `S5` 复盘末尾用 2–3 行列出本次拟同步的 `slug` 清单与目标后端，经用户确认（或用户本次已明确发出「同步到 Drive / Notion」指令）后再执行写操作；严禁在后台未经告知静默改写用户的外部云盘或 Notion 数据库。
+2. **多后端主从明确**：若当前 Harness 同时连接多个后端（例如同时连接了 Google Drive 与 Notion，且存在本地目录），首次同步时询问用户选定一个**主库（Primary）**并写入 `wiki/profile.md`，后续会话自动遵循该主库，仅在用户要求时做双端镜像。
+3. **非破坏性冲突消解（严禁静默覆盖旧观点）**：
+   - `raw/` 下的原件始终**只增不改**，永不覆盖。
+   - `wiki/log.md` 始终**只追加合并**；每次同步操作不另造新操作类型，而是作为 `- Sync: pushed to <backend> (slugs: ...)` 明细行附在对应 `ingest` / `query` / `lint` 日志条目之下，严格保持 `log.md` 的三操作 `grep` 契约。
+   - 若远端（Drive / Notion）与本地对同一 `slug` 的核心论断出现实质性立场演进或分歧，**严禁按「最后写入获胜」静默覆盖旧思想**——保留旧表述并标注日期轨迹，刷新 `updated:`，将未消解的结构张力升级路由至 `wiki/aporias/`，并在对话中向用户显影这道「跨时间认知漂移」。
+4. **便携式无状态快照模板（Stateless Fallback）**：当环境没有任何云端或文件工具时，在 `S5` 末尾附带以下紧凑块供用户复制带走：
+
+```markdown
+[Dialectica Sync Snapshot | 2026-11-28]
+- Topics & Slugs: `ai-alignment-proxy-collapse` (`contested`), `contestable-human-machine-coupling` (`reframed`)
+- Shifted Distinction: 从「中立工具 + 安全优化」迁至「可争辩的人机制度耦合」
+- Recurring Blind Spot: `RL-1`/`RL-3` 易把治理争议折叠为纯工程中立指标
+- Open Aporia (Next S7 Hook): 代理奖励可验证性与主体判断独立性的内在张力
+- Preferred Sync Target: Google Drive / Notion (待连接时可一键导入)
+```

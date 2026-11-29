@@ -135,6 +135,7 @@ Drop `demo/sample-dialectica.canvas` into any Obsidian vault to inspect Dialecti
 | **No Subagents** (`multi_agent` disabled, `max_depth` limit, or single-agent runtime) | Follows Instrument 6 (`references/instruments/06-electric-monks.md`) **3-tier fallback ladder**: Tier 1 Native isolated parallel subagents → Tier 2 Isolated CLI subprocess (when authorized) → Tier 3 **Single-Context Blind-Protocol Simulation** (sealed Monk A pass → sealed Monk B pass → Phase 3 Non-Compromise Collision explicitly tagged `[Degraded: Single-Context Simulation]`). |
 | **No Obsidian Installed** | Visualizes dialectical graphs directly in **Dialectical Lens HTML** (`templates/dialectical-lens.html`, including 1-click `.canvas` and Wiki `.md` copy-modal export); in terminal/text-only environments, emits a **Mermaid `graph TD`** diagram (`subgraph` for groups) paired with standard relative Markdown links alongside `[[wikilinks]]`. |
 | **No Shell / Pure-Markdown Runtime** | **100% of core Dialectica functionality** (`SKILL.md`, all 6 instrument cards, sourcing discipline, Karpathy Wiki `.md`, JSON Canvas authoring, and HTML template instantiation) runs purely on Markdown and native file read/write — zero Python, Node.js, or external CLI runtime required. |
+| **Cloud History Sync (Google Drive / Notion / Git)** | In `S5`/`S7`, Dialectica auto-detects connected harness interfaces (`gdrive` CLI/MCP, Notion MCP/CLI, or local Git/Obsidian Vault) per `references/wiki-schema.md` §9, syncing non-scored thinking genealogy (`wiki/profile.md`) and `slug`-keyed Wiki entries with explicit user consent and non-destructive conflict routing. When no cloud/local connector is available, it degrades cleanly to a copyable `[Dialectica Sync Snapshot]`. |
 
 ---
 
@@ -144,3 +145,4 @@ Drop `demo/sample-dialectica.canvas` into any Obsidian vault to inspect Dialecti
 2. **Immanent Stress-Testing (`S2`):** *"Challenge my claim immanently without scoring: AI alignment is ultimately just a technical optimization problem."*
 3. **Dual Electric Monks Collision (`S3`):** *"这场关于「算法推荐是否剥夺自由意志」的争论陷入僵局了，启动双电僧隔离对撞，不要折中。"*
 4. **Dialectical Lens HTML + Wiki Capture (`S5`):** *"把刚才的讨论整理成 Karpathy LLM Wiki 笔记，并生成一个可交互的思辨显影画布 HTML。"*
+5. **Cross-Session Cloud History Sync (`S5` / `S7`):** *"从我的 Google Drive / Notion 同步拉取之前的思辨谱系和未决裂隙，接着上次聊；复盘完再按 slug 同步回去。"*
