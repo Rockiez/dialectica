@@ -42,6 +42,7 @@ CONTRACTED_RESOURCE_PATHS = (
     "references/instruments/04-second-order.md",
     "references/instruments/05-reframe-engine.md",
     "references/instruments/06-electric-monks.md",
+    "references/sparring-protocol.md",
     "references/sourcing-protocol.md",
     "references/wiki-schema.md",
     "templates/dialectical-lens.html",
@@ -1334,6 +1335,12 @@ def validate_skill_semantics(body: str) -> None:
 
     sec5_resource_specs = (
         (
+            "references/sparring-protocol.md",
+            r"(?:offline|minimal|离线|纯\s*markdown)",
+            r"(?:MEMORY-CONCEPTUAL|Sync\s+Snapshot|pure[- ]?markdown|离线)",
+            "offline / pure-Markdown / Sync Snapshot fallback",
+        ),
+        (
             "references/sourcing-protocol.md",
             r"(?:offline|离线)",
             r"(?:MEMORY-CONCEPTUAL|\bnever\s+fabricat\w*\b|\bdo\s+not\s+fabricat\w*\b|不编造|禁止编造)",
@@ -1373,9 +1380,9 @@ def validate_skill_semantics(body: str) -> None:
             )
         matched_sec5_indices.add(found_idx)
 
-    if len(matched_sec5_indices) != 3:
+    if len(matched_sec5_indices) != 4:
         raise M1ValidationError(
-            f"Section 5 must define 3 distinct resource bullets; matched {len(matched_sec5_indices)}"
+            f"Section 5 must define 4 distinct resource bullets; matched {len(matched_sec5_indices)}"
         )
 
     sec5_main = _extract_markdown_section(
@@ -2148,6 +2155,8 @@ Silently detect conversational state and load **1–2 instruments per turn** (ha
 
 ## 5. Progressive Disclosure, Artifacts & Platform Invariants
 
+- **Adversarial Sparring & Training — [sparring-protocol.md](references/sparring-protocol.md)**
+  - *Load when:* running head-to-head sparring rounds, 6-axis opponent tuning, non-numeric 6-dim diagnostics, or 5-min micro-drills; *Offline fallback:* pure-Markdown offline execution with `[MEMORY-CONCEPTUAL]` and `[Dialectica Sync Snapshot]`.
 - **Open Resource Sourcing — [sourcing-protocol.md](references/sourcing-protocol.md)**
   - *Load when:* verifying citations or searching scholarly sources; *Offline fallback:* never fabricate quotes or URLs, tag `[MEMORY-CONCEPTUAL]`.
 - **Karpathy LLM Wiki & Canvas — [wiki-schema.md](references/wiki-schema.md)**
@@ -2210,6 +2219,7 @@ dialectica/
 │   │   ├── 04-second-order.md
 │   │   ├── 05-reframe-engine.md
 │   │   └── 06-electric-monks.md
+│   ├── sparring-protocol.md
 │   ├── sourcing-protocol.md
 │   └── wiki-schema.md
 ├── templates/

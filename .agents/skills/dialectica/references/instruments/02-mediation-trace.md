@@ -84,7 +84,7 @@ load_condition: "开场立题辅助（S1）、对抗深化辅助（S2）、刻�
 5. **校验双向共同个体化（Co-Individuation & Anti-Determinism Check）**：
    - 核对自己的分析是否把人或组织写成了被动受摆布的泥巴；补齐主体如何适应、绕行、博弈乃至反向改造这套中介装置的双向循环。
 
-> **球童对话节奏纪律**：在常规对话（`S1`/`S2`）中，切忌一次性展开宏大历史讲座；只需抓住对方最核心的一个「中性管道」或「人性如此」前提，用 1–2 个鲜活的装置中介切片把背后的隐形界面与激励结构翻出来即可。
+> **球童与实战亮剑纪律**：在常规对话（`S1`/`S2`）中，切忌一次性展开宏大历史讲座；只需抓住对方最核心的一个「中性管道」或「人性如此」前提，直接将 Latour 主动转译中介、Foucault 三层装置、Stiegler 第三滞留或 Hacking 分类回环等具体机制织入 1–2 个鲜活白话切片翻出隐形界面与激励结构（确保删掉人名切口依然锋利），并在 [`sparring-protocol.md`](../sparring-protocol.md) 实战中直接驱动 `Empirical & Mediation challenge` 招式。
 
 ## 5. 启发式思辨提问模板 (Guided Socratic & Dialectical Prompts)
 

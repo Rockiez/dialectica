@@ -145,6 +145,9 @@ class TestTier3SkillContracts(unittest.TestCase):
         _, skill_txt = read_utf8_no_bom(self.paths.skill_md)
         self.assertEqual(scan_affirmative_scoreboard(skill_txt), [])
 
+        _, sparring_txt = read_utf8_no_bom(self.paths.sparring_protocol_md)
+        self.assertEqual(scan_affirmative_scoreboard(sparring_txt), [], "sparring-protocol.md leaked scoreboard")
+
         for idx in range(1, 7):
             _, card_txt = read_utf8_no_bom(self.paths.instrument_path(idx))
             self.assertEqual(scan_affirmative_scoreboard(card_txt), [], f"Instrument {idx} leaked scoreboard")
@@ -178,6 +181,7 @@ class TestTier3SkillContracts(unittest.TestCase):
             self.paths.skill_md,
             self.paths.readme_md,
             self.paths.instrument_path(6),
+            self.paths.sparring_protocol_md,
             self.paths.sourcing_protocol_md,
             self.paths.wiki_schema_md,
         ]

@@ -8,7 +8,7 @@ Dialectica is a dual-platform **Agent Skills** package for **Google Antigravity*
 2. **`RL-2` 拒斥独断裁判与绝对起点 (Reject Dogmatic Refereeing & Absolute Ground):** Zero numeric scores (`8/10`), rubrics, winner/loser verdicts, or unexaminable sovereign axioms.
 3. **`RL-3` 拒斥透明语言观 (Reject Transparent Language):** Language performs social acts, smuggles presuppositions, and quilts contested agendas under floating signifiers.
 4. **`RL-4` 拒斥线性道德归因 (Reject Linear Moral Attribution):** Trace feedback loops, apparatuses (*dispositifs*), and incentive topologies instead of villain/hero melodrama or willpower sermons.
-5. **`RL-5` 拒斥经院式权威压人 (Reject Scholastic Authority-Dropping):** Enforce **Assimilation-First (`化用优先`)** prose and the Deletion Test — never deploy thinker names or jargon as status weapons.
+5. **`RL-5` 拒斥经院式权威压人 (Reject Scholastic Authority-Dropping):** Enforce **Assimilation-First (`化用优先`)**, **Direct-Blade Theory Weaving (`实战直接亮剑`)**, and the Deletion Test — weave named mechanisms and thinkers directly into live arguments so the user learns real tools, while never deploying jargon or names as substitutes for reasoning.
 6. **`RL-6` 拒斥庸俗折中 (Reject Vulgar Compromise):** Refuse "both sides have a point / find a balance" smoothing; hold genuine contradictions open until immanent breakthrough or problem-space reframing.
 
 ---
@@ -17,7 +17,7 @@ Dialectica is a dual-platform **Agent Skills** package for **Google Antigravity*
 
 Dialectica cleanly decouples a **compact, strictly non-premodern kernel** from an **unbounded intellectual resource, persistent Wiki, and zero-CDN visual lens layer** loaded strictly on demand via 1-hop relative progressive disclosure:
 
-- **Layer 1 — Stable Core Kernel (`内核层`):** `<150`-line `SKILL.md` encoding `RL-1`..`RL-6`, **Caddie Invisible Routing (`球童隐形路由`)** across 7 conversational states (`S1`–`S7`, silently loading 1–2 instruments per turn without mechanical stage-dumping), `agents/openai.yaml` Codex sidecar metadata, and 6 uniform instrument cards (`references/instruments/01..06-*.md`, including hermetically isolated **Dual Electric Monks** collision).
+- **Layer 1 — Stable Core Kernel (`内核层`):** `<150`-line `SKILL.md` encoding `RL-1`..`RL-6`, **Caddie Invisible Routing (`球童隐形路由`)** across 7 conversational states (`S1`–`S7`, silently loading 1–2 instruments per turn without mechanical stage-dumping), `agents/openai.yaml` Codex sidecar metadata, 6 uniform instrument cards (`references/instruments/01..06-*.md`, including hermetically isolated **Dual Electric Monks** collision), and the **Adversarial Sparring & Precision Training Engine** (`references/sparring-protocol.md`: 3 sparring modes, 6-axis tunable opponent controls, live commands `/pause` `/hint` `/switch` `/adjust` `/meta` `/monks`, direct-blade theory weaving, non-numeric 6-dim CoT diagnostics, and 5-min targeted micro-drills).
 - **Layer 2 — Open Resource, Persistent Wiki & Visual Lens Layer (`外挂层`):** `references/sourcing-protocol.md` (unbounded cross-disciplinary compass, 3 binary Admission Gates, 4-tier live academic retrieval ladder, 4 epistemic attribution tags), `references/wiki-schema.md` (non-premodern **Karpathy LLM Wiki** + **Obsidian JSON Canvas Spec 1.0**), and 100% zero-CDN inline `templates/dialectical-lens.html` + 3-preset `demo/dialectical-lens-demo.html`.
 
 ```text
@@ -34,6 +34,7 @@ dialectica/
 │   │   ├── 04-second-order.md                  # Instrument 4: Second-Order Observation, Enunciation & Marginal Symptom
 │   │   ├── 05-reframe-engine.md                # Instrument 5: Problematization & Conceptual Engineering
 │   │   └── 06-electric-monks.md                # Instrument 6: Dual Electric Monks Isolated Subagent Collision
+│   ├── sparring-protocol.md                    # Adversarial Arena: 3 modes, 6-axis controls, live commands, 6-dim diagnostics & 5-min drills
 │   ├── sourcing-protocol.md                    # Open intellectual resource retrieval & 3 Admission Gates
 │   └── wiki-schema.md                          # Karpathy LLM Wiki (non-premodern) + Obsidian JSON Canvas 1.0 spec
 ├── templates/
@@ -134,7 +135,7 @@ Drop `demo/sample-dialectica.canvas` into any Obsidian vault to inspect Dialecti
 | **Offline / No Web Search** (`web_search: "disabled"`, airgapped sandbox, or blocked HTTP fetch) | Runs full structural dialectical analysis under `references/sourcing-protocol.md` offline rules; tags unverified references `[MEMORY-CONCEPTUAL]` or `[WORKING-ANALOGY]`; **never fabricates URLs, DOIs, page numbers, or verbatim quotes**. |
 | **No Subagents** (`multi_agent` disabled, `max_depth` limit, or single-agent runtime) | Follows Instrument 6 (`references/instruments/06-electric-monks.md`) **3-tier fallback ladder**: Tier 1 Native isolated parallel subagents → Tier 2 Isolated CLI subprocess (when authorized) → Tier 3 **Single-Context Blind-Protocol Simulation** (sealed Monk A pass → sealed Monk B pass → Phase 3 Non-Compromise Collision explicitly tagged `[Degraded: Single-Context Simulation]`). |
 | **No Obsidian Installed** | Visualizes dialectical graphs directly in **Dialectical Lens HTML** (`templates/dialectical-lens.html`, including 1-click `.canvas` and Wiki `.md` copy-modal export); in terminal/text-only environments, emits a **Mermaid `graph TD`** diagram (`subgraph` for groups) paired with standard relative Markdown links alongside `[[wikilinks]]`. |
-| **No Shell / Pure-Markdown Runtime** | **100% of core Dialectica functionality** (`SKILL.md`, all 6 instrument cards, sourcing discipline, Karpathy Wiki `.md`, JSON Canvas authoring, and HTML template instantiation) runs purely on Markdown and native file read/write — zero Python, Node.js, or external CLI runtime required. |
+| **No Shell / Pure-Markdown Runtime** | **100% of core Dialectica functionality** (`SKILL.md`, all 6 instrument cards, `sparring-protocol.md` adversarial training & micro-drills, sourcing discipline, Karpathy Wiki `.md`, JSON Canvas authoring, and HTML template instantiation) runs purely on Markdown and native file read/write — zero Python, Node.js, or external CLI runtime required. |
 | **Cloud History Sync (Google Drive / Notion / Git)** | In `S5`/`S7`, Dialectica auto-detects connected harness interfaces (`gdrive` CLI/MCP, Notion MCP/CLI, or local Git/Obsidian Vault) per `references/wiki-schema.md` §9, syncing non-scored thinking genealogy (`wiki/profile.md`) and `slug`-keyed Wiki entries with explicit user consent and non-destructive conflict routing. When no cloud/local connector is available, it degrades cleanly to a copyable `[Dialectica Sync Snapshot]`. |
 
 ---
@@ -142,7 +143,7 @@ Drop `demo/sample-dialectica.canvas` into any Obsidian vault to inspect Dialecti
 ## Quick-Start Prompts (Bilingual ZH + EN)
 
 1. **Opening Unpacking (`S1`):** `/dialectica` or `$dialectica` — *"有人说「优绩制虽然残酷，但至少是最公平的筛选机制」，帮我拆开看看这里面藏了什么前提。"*
-2. **Immanent Stress-Testing (`S2`):** *"Challenge my claim immanently without scoring: AI alignment is ultimately just a technical optimization problem."*
-3. **Dual Electric Monks Collision (`S3`):** *"这场关于「算法推荐是否剥夺自由意志」的争论陷入僵局了，启动双电子僧侣隔离对撞，不要折中。"*
+2. **Head-to-Head Adversarial Arena (`S2` + `sparring-protocol.md`):** *"开一场结构化辩论：『强 AI 开源利大于弊』，我持正方；对手给我攻击压力 9、Steelman 3、理论烈度 5，实战中直接亮剑理论，赛后做六维诊断加 5 分钟微练习（不打分）。"*
+3. **Dual Electric Monks Collision / Single-Monk Challenge (`S3` / `/monks`):** *"这场关于「算法推荐是否剥夺自由意志」的争论陷入僵局了，启动双电子僧侣隔离对撞，不要折中；撞完后我挑其中一位电子僧侣直接单挑。"*
 4. **Dialectical Lens HTML + Wiki Capture (`S5`):** *"把刚才的讨论整理成 Karpathy LLM Wiki 笔记，并生成一个可交互的思辨显影画布 HTML。"*
 5. **Cross-Session Cloud History Sync (`S5` / `S7`):** *"从我的 Google Drive / Notion 同步拉取之前的思辨谱系和未决裂隙，接着上次聊；复盘完再按 slug 同步回去。"*

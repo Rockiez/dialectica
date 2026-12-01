@@ -11,6 +11,10 @@ import unittest
 from helpers.canvas_validator import CJK_CHAR_RE, HEX16_RE, validate_json_canvas_1_0
 from helpers.markdown_validator import (
     LOG_ENTRY_RE,
+    scan_affirmative_compromise,
+    scan_affirmative_scoreboard,
+    validate_local_markdown_links,
+    validate_obsidian_markdown,
     validate_sourcing_gates,
     validate_sourcing_retrieval,
     validate_wiki_schema_doc,
@@ -210,6 +214,59 @@ class TestTier1Protocols(unittest.TestCase):
             self.assertRegex(e["id"], HEX16_RE)
             self.assertIn(e["fromNode"], node_ids)
             self.assertIn(e["toNode"], node_ids)
+
+    # ------------------------------------------------------------------
+    # Sparring Protocol: Adversarial Arena & Direct-Blade Theory Weaving (4 tests)
+    # ------------------------------------------------------------------
+
+    def test_sparring_modes_topic_taxonomy_and_anti_fluff_red_lines(self) -> None:
+        raw, text = read_utf8_no_bom(self.paths.sparring_protocol_md)
+        self.assertGreater(len(raw), 500)
+        for token in ("Factual", "Value", "Policy", "Conceptual", "R1", "R2", "R3", "R4", "闪电辩论"):
+            self.assertIn(token, text, f"sparring-protocol.md missing mode/taxonomy token {token!r}")
+        self.assertRegex(text, r"苏格拉底")
+        self.assertRegex(text, r"不做.*确认|廉价确认")
+        self.assertRegex(text, r"模糊语言|模糊.*评价")
+        self.assertRegex(text, r"泛泛而谈")
+
+    def test_sparring_six_axis_opponent_controls_and_live_commands(self) -> None:
+        _, text = read_utf8_no_bom(self.paths.sparring_protocol_md)
+        for axis in ("攻击压力", "破绽暴露", "策略多样性", "Steelman", "维度聚焦"):
+            self.assertIn(axis, text, f"sparring-protocol.md missing opponent control axis {axis!r}")
+        for cmd in ("/pause", "/hint", "/switch", "/adjust", "/meta", "/monks"):
+            self.assertIn(cmd, text, f"sparring-protocol.md missing live command {cmd!r}")
+
+    def test_sparring_direct_blade_theory_tactics_and_fallacy_alerts(self) -> None:
+        _, text = read_utf8_no_bom(self.paths.sparring_protocol_md)
+        self.assertRegex(text, r"直接亮剑|Direct-Blade")
+        self.assertRegex(text, r"删除测试|Deletion\s+Test")
+        for tactic in (
+            "Reductio ad absurdum",
+            "Counter-example",
+            "Distinction",
+            "Burden shift",
+            "Framework challenge",
+            "Concede-and-pivot",
+        ):
+            self.assertIn(tactic, text, f"sparring-protocol.md missing rebuttal tactic {tactic!r}")
+        self.assertIn("⚠️", text)
+        self.assertRegex(text, r"修复切口|修复")
+
+    def test_sparring_non_numeric_6dim_diagnostics_micro_drills_and_hygiene(self) -> None:
+        raw, text = read_utf8_no_bom(self.paths.sparring_protocol_md)
+        self.assertEqual(scan_affirmative_scoreboard(text), [], "sparring-protocol.md must pass anti-scoreboard scan")
+        self.assertEqual(scan_affirmative_compromise(text), [], "sparring-protocol.md must pass anti-compromise scan")
+        ok_obs, obs_errs, _ = validate_obsidian_markdown(raw, allow_negated_examples=True)
+        self.assertTrue(ok_obs, f"sparring-protocol.md Obsidian hygiene failed: {obs_errs}")
+        ok_links, link_errs = validate_local_markdown_links(
+            text, self.paths.sparring_protocol_md, self.paths.skill_root
+        )
+        self.assertTrue(ok_links, f"sparring-protocol.md broken local links: {link_errs}")
+        for state in ("断裂", "承压", "未封堵", "稳固", "转化反攻"):
+            self.assertIn(state, text, f"sparring-protocol.md missing non-numeric diagnostic state {state!r}")
+        self.assertRegex(text, r"Chain-of-Thought|CoT")
+        self.assertRegex(text, r"5\s*分钟.*微练习|微型.*练习")
+        self.assertIn("MEMORY-CONCEPTUAL", text)
 
 
 if __name__ == "__main__":

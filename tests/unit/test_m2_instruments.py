@@ -334,6 +334,7 @@ CANONICAL_SKILL_PATHS = {
     "references/instruments/04-second-order.md",
     "references/instruments/05-reframe-engine.md",
     "references/instruments/06-electric-monks.md",
+    "references/sparring-protocol.md",
     "references/sourcing-protocol.md",
     "references/wiki-schema.md",
     "templates/dialectical-lens.html",

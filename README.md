@@ -8,7 +8,7 @@
 
 <p>
   <strong>Stop letting your AI say <em>"both sides have a point."</em></strong><br/>
-  A sharp dialectical sparring Agent Skill with <strong>isolated Dual Electric Monks</strong>, a <strong>zero-CDN interactive Dialectical Lens</strong>, and a <strong>persistent Karpathy LLM Wiki</strong> that syncs across sessions.
+  A sharp adversarial sparring &amp; dialectical Agent Skill with <strong>6-axis tunable combat &amp; direct-blade theory weaving</strong>, <strong>isolated Dual Electric Monks</strong>, a <strong>zero-CDN interactive Dialectical Lens</strong>, and a <strong>persistent Karpathy LLM Wiki</strong> that syncs across sessions.
 </p>
 
 <p>
@@ -46,9 +46,9 @@ Same prompt: ***"AI is just a neutral tool. AI alignment is ultimately just a sa
 
 | Without Dialectica (Default LLM) | With Dialectica |
 | :--- | :--- |
-| *"That's a great perspective! On one hand, AI works like a hammer whose impact depends on its user. On the other hand, safety alignment is also very important. Ultimately, we need to strike a careful balance between innovation and ethics. **(Argument Clarity: 8/10)**"* | **Hold on — don't argue inside the word *"tool"* yet.** *"Neutral tool"* quietly stitches two contested issues together: who decides what counts as *"human values"* inside an RLHF reward model? If annotation guidelines and deployment metrics actively reshape how people write and reason, alignment isn't putting a guard on a neutral hammer — it's encoding governance defaults as engineering parameters.<br><br>**Where do you want to push next?**<br>1. **Test your own premise from the inside:** if the model is truly a neutral tool, why does alignment target *values* rather than failure rates?<br>2. **Run Dual Electric Monks:** let an uncompromising *Cybernetic Safety Engineer* and a *Sociotechnical Dispositif Theorist* argue in total isolation — then collide them with zero compromise. |
+| *"That's a great perspective! On one hand, AI works like a hammer whose impact depends on its user. On the other hand, safety alignment is also very important. Ultimately, we need to strike a careful balance between innovation and ethics. **(Argument Clarity: 8/10)**"* | **First, cut the load-bearing beam: *"neutral tool."*** That phrasing collapses **Bruno Latour's distinction between a passive intermediary and an active mediator** — a hammer doesn't rewrite your hand's preferences while you swing it, whereas RLHF reward models, annotation rubrics, and interface defaults actively filter what counts as reasonable speech. Worse, it triggers **Charles Goodhart's metric-gaming loop**: once "human values" are compressed into an optimization proxy, the proxy starts domesticating the very expression it claims to serve.<br><br>**Your move (R2 Cross-Examination):**<br>1. **Immanent Reductio:** If the model is truly a neutral tool, why does alignment target *value judgments* rather than mechanical failure rates?<br>2. **Burden Shift:** Framing governance as pure engineering hides who holds authority to define "safety" behind **Lacan's University Discourse** (neutral metrics masking sovereign defaults) — how do you defend that seat?<br><br>*(Use `/adjust`, `/switch`, `/meta`, or `/monks` at any turn.)* |
 
-Not a single philosopher's name was dropped, yet the turn quietly ran semiotic unpacking, mediation tracing, and immanent critique — then handed cognitive agency right back to you.
+**Direct-Blade Theory Weaving + Deletion Test (`RL-5`):** Strip out `Latour`, `Goodhart`, and `Lacan`, and every cut still slices cleanly on its own — yet naming them directly inside combat means you walk away from every round with sharp, reusable intellectual weapons.
 
 ---
 
@@ -62,7 +62,7 @@ Ask a standard LLM to challenge an idea and the same six RLHF habits show up acr
 | *"Logic: 8.5/10 — Affirmative wins!"* | Courtroom refereeing | **`RL-2`** — **Zero numeric scores, rubrics, or win/loss verdicts.** Structural diagnostics only. |
 | Accepts loaded buzzwords at face value | Transparent-language illusion | **`RL-3`** — Unpack 1–2 load-bearing words or hidden presuppositions before arguing inside your vocabulary. |
 | *"Platforms are greedy / users lack willpower"* | Linear moral melodrama | **`RL-4`** — Map feedback loops, incentive topologies, and apparatuses that reproduce the outcome even among well-intentioned actors. |
-| *"As Foucault / Lacan / Luhmann argues…"* | Scholastic name-dropping | **`RL-5`** — **Assimilation-First + Deletion Test:** delete every theorist's name and the structural cut must still slice cleanly. |
+| *"As Foucault / Lacan / Luhmann argues…"* (or hiding all theory so you learn nothing new) | Scholastic bullying / silent hiding | **`RL-5`** — **Direct-Blade Theory Weaving + Deletion Test:** weave named mechanisms and thinkers directly into live cuts so you learn real tools, while ensuring deleting every theorist's name still leaves a razor-sharp argument. |
 | *"Both sides have valid points — find a balance"* | Vulgar compromise | **`RL-6`** — Hold irreducible contradictions open until they drive immanent breakthrough or reframe the problem space. |
 
 ---
@@ -85,11 +85,19 @@ flowchart LR
     C -->|"S5 / S7 Reflect & Sync"| W["04 Second-Order +<br/>Lens HTML · Wiki · Cloud Sync"]
 ```
 
-### 2. Dual Electric Monks — Breaking Multi-Agent Sycophancy
+### 2. Adversarial Sparring Arena — 6-Axis Opponent Controls, Direct-Blade Theory & 5-Min Drills
+
+Beyond open-ended inquiry, [`sparring-protocol.md`](dialectica/references/sparring-protocol.md) puts the AI across the ring as a precision adversarial trainer:
+
+- **3 Combat Formats:** **Structured Rounds** (R1 Opening → R2 Cross-Examination → R3 Rebuttal & Rebuild → R4 Closing), **Socratic Pressure**, and **3-Sentence Blitz** (5 rounds).
+- **6 Independent Opponent Axes:** Tune **Attack Pressure (1–10)**, **Flaw Exposure (0–5, deliberate fallacies to hunt)**, **Strategy Diversity (1–5)**, **Theory & Rhetoric Intensity (1–5)**, **Steelman Strength (0–3)**, and **Dimension Focus** in natural language — plus live mid-battle commands (`/pause`, `/hint`, `/switch`, `/adjust`, `/meta`, `/monks`).
+- **Dual-Layer Real-Time Alerts + Non-Numeric 6-Dim CoT Diagnostics + 5-Min Micro-Drills:** Zero numeric grades (`RL-2`); instead, quote-anchored Chain-of-Thought diagnostics classify 6 structural dimensions (`Broken / Strained / Unsealed / Solid / Generative`), surface turning points plus every deployed tactic & theory lineage, and generate a targeted **5-minute micro-drill** on your most fragile link.
+
+### 3. Dual Electric Monks — Breaking Multi-Agent Sycophancy
 
 Normal "multi-agent debate" fails in two well-documented ways: single-context self-reflection stagnates (*Degeneration-of-Thought*, Liang et al., EMNLP 2024), while agents that can see each other's drafts collapse into polite premature consensus (*Inter-Agent Sycophancy*, Yao et al., 2025).
 
-Dialectica's **Instrument 6** flips Douglas Adams's *Electric Monk* into a three-phase collision engine:
+Dialectica's **Instrument 6** flips Douglas Adams's *Electric Monk* into a three-phase collision engine (and lets you step into the ring to spar directly against either steelmanned Monk afterward):
 1. **Asymmetric Paradigm Split:** Split a neutral problem seed into two genuinely incompatible paradigms (never pro-vs-con on the same scorecard).
 2. **Hermetically Isolated Steelmanning:** Two subagents (**Monk A** and **Monk B**) reason in parallel with **zero cross-visibility** and a strict **Anti-Hedging Seal** — each must own its sharpest *Explicitly Accepted Costs*.
 3. **Non-Compromise Collision:** The main agent collides both sealed briefs to surface **Irreducible Axes of Incompatibility**, **Shared Hidden Premises**, and **Reframed Open Questions** — zero voting, zero scoring, zero 50/50 split.
@@ -104,7 +112,7 @@ Dialectica's **Instrument 6** flips Douglas Adams's *Electric Monk* into a three
 
 > *No subagent runtime? Instrument 6 steps down gracefully across a 3-tier fallback ladder (native parallel subagents → isolated CLI worker → sealed single-context blind simulation).*
 
-### 3. Interactive Dialectical Lens + Karpathy LLM Wiki + Cloud Genealogy Sync
+### 4. Interactive Dialectical Lens + Karpathy LLM Wiki + Cloud Genealogy Sync
 
 - **Zero-CDN Dialectical Lens HTML:** Generates a self-contained `.html` artifact (opens natively in Antigravity's side pane or offline via `file://` in any browser) with a Linear-inspired dual-theme UI, 5 overlapping semantic lenses, an interactive SVG Tension & Mediation Map with causal flow highlighting, a Dual Electric Monks view, a Live Custom JSON Studio, and 1-click `.md` / `.canvas` export.
 - **Non-Premodern Karpathy LLM Wiki & Obsidian Canvas 1.0:** Compiles sessions into a three-layer vault (`raw/` strictly immutable, `wiki/` LLM-maintained with `wiki/index.md` + grep-able `wiki/log.md`, and **`wiki/aporias/`** treating unresolved contradictions as first-class citizens — zero numeric confidence scores). Exports valid **Obsidian JSON Canvas Spec 1.0** graphs ([sample-dialectica.canvas](dialectica/demo/sample-dialectica.canvas)).
@@ -188,11 +196,11 @@ Invoke with `/dialectica`. Follows the open [Agent Skills specification](https:/
 ### Try These 3 Prompts Right After Installing
 
 ```text
-1. Unpack a loaded claim:
-   /dialectica Challenge my claim immanently without scoring: meritocracy is harsh, but it's still the fairest filter we have.
+1. Run a head-to-head sparring match (direct-blade theory + 6-dim diagnostics & 5-min drill):
+   /dialectica Let's run a structured debate on "Open-weight frontier AI does more good than harm." I'll take affirmative; set attack pressure 9, Steelman 3, theory intensity 5, weave theories directly in combat, and finish with a non-scored 6-dim diagnostic + 5-min micro-drill.
 
-2. Break a deadlock with isolated paradigms:
-   Run Dual Electric Monks on whether algorithmic feeds empower or domesticate human agency — no compromise.
+2. Break a deadlock with isolated paradigms (and optionally challenge one Monk directly):
+   Run Dual Electric Monks on whether algorithmic feeds empower or domesticate human agency — no compromise; then let me spar directly against one of the Monks.
 
 3. Crystallize into a visual artifact & persistent Wiki:
    Turn this discussion into a Karpathy LLM Wiki entry, sync it to my Notion / Google Drive, and render an interactive Dialectical Lens HTML.
@@ -202,8 +210,8 @@ Invoke with `/dialectica`. Follows the open [Agent Skills specification](https:/
 
 ## What Dialectica Is NOT
 
-- **Not a debate judge or grader.** It will never hand you `8.5/10`, a rubric table, or a winner/loser verdict.
-- **Not a name-dropping philosophy encyclopedia.** Theory stays under the hood unless you explicitly ask for citations or archive to Wiki/Lens.
+- **Not a debate judge or grader.** It will never hand you `8.5/10`, a graded rubric, or a winner/loser verdict — instead it runs quote-anchored 6-dimension structural diagnostics and 5-minute micro-drills.
+- **Not a jargon-bullying philosophy dictionary.** It never drops names as a substitute for reasoning (`RL-5` Deletion Test), yet it refuses to hide its intellectual arsenal — weaving named theories directly into live cuts so you learn concrete tools every session.
 - **Not a polite yes-man.** If you want validation or a lukewarm "pros and cons" list, standard chat already does that.
 
 Works **100% offline and pure-Markdown** (zero Python/Node runtime required for the skill itself), with full graceful degradation when web search, subagents, Obsidian, or cloud connectors are unavailable — see the [Graceful Degradation Matrix](dialectica/README.md#graceful-degradation-matrix).
@@ -213,11 +221,11 @@ Works **100% offline and pure-Markdown** (zero Python/Node runtime required for 
 ## Engineering & Verification
 
 <details>
-<summary><strong>Package Layout (14 Canonical Deliverables)</strong></summary>
+<summary><strong>Package Layout (15 Canonical Deliverables)</strong></summary>
 
 ```text
 dialectica/
-├── SKILL.md                                  # Core kernel (<150 lines): RL-1..RL-6 + Caddie Routing
+├── SKILL.md                                  # Core kernel (<150 lines): RL-1..RL-6, Caddie Routing & Direct-Blade rules
 ├── README.md                                 # Contract-verified package spec & degradation matrix
 ├── agents/openai.yaml                        # Codex UI, accent (#B5432A) & implicit invocation policy
 ├── references/
@@ -228,6 +236,7 @@ dialectica/
 │   │   ├── 04-second-order.md                # Second-order observation & enunciative seat
 │   │   ├── 05-reframe-engine.md              # Problematization & conceptual engineering
 │   │   └── 06-electric-monks.md              # Dual Electric Monks isolated collision protocol
+│   ├── sparring-protocol.md                  # Adversarial Arena: 3 modes, 6-axis controls, live commands, 6-dim diagnostics & 5-min drills
 │   ├── sourcing-protocol.md                  # 3 Admission Gates, 4-tier retrieval & 4 epistemic tags
 │   └── wiki-schema.md                        # Karpathy LLM Wiki, Cloud Sync (§9) & JSON Canvas 1.0
 ├── templates/dialectical-lens.html           # Zero-CDN reusable Lens HTML template

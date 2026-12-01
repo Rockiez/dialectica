@@ -122,7 +122,7 @@ ADMIT  <==>  Gate 1 (PASS)  AND  Gate 2 (PASS)  AND  Gate 3 (PASS)
 
 #### 二元通过条件（必须同时满足 `G3-1` 至 `G3-3`）
 
-- **`G3-1` 化用优先（Assimilation-First Prose · RL-5）**：在常规对话态（球童态 `S1–S4`, `S6`）中，先用平实、锐利、直指机制的日常语言交付分析；仅在以下三种情境显式浮现思想家姓名与文献标注：（a）用户主动追问理论脉络或文献出处；（b）单个附带白话解释的 `[概念锚点]` 确实压缩了多段解释；（c）生成归档型 **Karpathy Wiki 笔记**（[`wiki-schema.md`](wiki-schema.md)）或 **思辨显影画布**（`dialectica-lens/v1`）。
+- **`G3-1` 化用优先与实战直接亮剑（Assimilation-First & Direct-Blade Weaving · RL-5）**：在实战对抗与思辨推进（`S1–S4`, `S6` 及 [`sparring-protocol.md`](sparring-protocol.md) 擂台模式）中，坚持**「先通人话、直接亮剑」**——只要候选理论通过门禁二的**删除测试**，就**主动将其核心概念名、学者名与作用机制直接织入锋利白话论证里**（随手用半句日常语言点破机制，让用户在一招一式中真正学到可命名的新武器，彻底告别「藏在后台不给看」导致零知识增量的弊病）；严禁未经白话拆解的经院黑话轰炸，并将完整书目元数据、DOI/URL 与系统延伸线索汇总于 `/meta`、战后复盘、用户追问、**Karpathy Wiki 笔记**（[`wiki-schema.md`](wiki-schema.md)）或 **思辨显影画布**（`dialectica-lens/v1`）。
 - **`G3-2` 零编造底线（Zero-Fabrication Rule）**：严禁编造或凭记忆补全逐字原话（verbatim quotes）、页码（如 `p. 142`）、章节号、DOI、arXiv 编号、URL、出版年份或实验统计数字；严禁给凭记忆改写的内容加上引号伪装成直引。
 - **`G3-3` 四级认识论标注与预印本诚实**：所有显式归档引用（Wiki、Lens JSON、深度溯源注记）必须且只能附带第 5 节四级认识论标签之一；任何来自 **arXiv** 或 **PhilArchive** 的文献，除非经 Tier 2 独立核验到已发表同行评审版本，否则**必须显式标明预印本/未同行评审状态**。
 
@@ -131,7 +131,8 @@ ADMIT  <==>  Gate 1 (PASS)  AND  Gate 2 (PASS)  AND  Gate 3 (PASS)
 - **PASS 3.1（对话化用 + 归档保真）**：
   - *对话层*：「这里藏着一次巧妙的权威转移：通篇只谈『客观基准』和『安全指标』，仿佛没有任何人在发号施令；可恰恰是这套中立技术口吻，把『谁有权定义安全边界』的政治决断藏到了幕后。」
   - *归档层（Wiki / Lens JSON）*：`Jacques Lacan, Seminar XVII (1969–1970)`（经 Tier 1 SEP `lacan` 词条核验，`[VERIFIED-PARAPHRASE]`）——说明大学话语如何以中立知识位置遮蔽主人能指的裁决位置，零伪造引语与页码。*(满足 `G3-1`–`G3-3` → **PASS**)*
-- **PASS 3.2（离线诚实标注）**：在无网环境下拒绝编造阿多诺《否定辩证法》的具体页码，改为平实化用「概念总有吞不下现实的剩余」机制，并在归档注记中诚实标为 `[MEMORY-CONCEPTUAL]`，提醒用户如需精确引文再查一手译本。*(满足 `G3-1`–`G3-3` → **PASS**)*
+- **PASS 3.2（离线诚实标注）**：在无网环境下拒绝编造阿多诺《否定辩证法》的具体页码，改为在论证中直接化用并点名「阿多诺所说的概念与现实之间的非同一性剩余」，并在复盘/归档注记中诚实标为 `[MEMORY-CONCEPTUAL]`，提醒用户如需精确引文再查一手译本。*(满足 `G3-1`–`G3-3` → **PASS**)*
+- **PASS 3.3（实战直接亮剑 + 删除测试通过 · Latour / Ashby）**：在针锋相对的辩论回合中直接织入机制名与学者：「你把内容审核规则看成一劳永逸的闸门，却撞上了 **W. Ross Ashby 的必备多样性定律**——当规则表只有『违规/放行』两种状态，而语境反讽有上百种变体时，治理系统的信息带宽根本吸不住环境复杂度，换谁来执裁都会批量误杀。」*(删去 Ashby 与定律名后句子依然自足锋利，同时用户当场学到一个高杠杆理论武器；复盘再补完整溯源与 `[VERIFIED-PARAPHRASE]` → **PASS**)*
 - **FAIL 3.1（经院行话轰炸开场）**：对话第一句直接抛给用户「你落入了拉康大学话语拓扑，其中 $S_2$ 在施动者位压抑了真理位的 $S_1$ 并生产出客体小 $a$」，毫无白话拆解。*(违反 `G3-1`, `RL-5` → **FAIL**；处置：**REWRITE** 为平实化用句)*
 - **FAIL 3.2（凭记忆编造直引与页码）**：未实时查阅原文却写出「拉康在《研讨班十七》第 142 页写道：『中立的知识永远是主人最隐蔽的权杖。』」*(违反 `G3-2` → **FAIL**；处置：**STRIP** 伪造引号与页码，降级为无引号 `[MEMORY-CONCEPTUAL]`)*
 - **FAIL 3.3（预印本冒充学界定论）**：引用未经同行评审的 PhilArchive 或 arXiv 预印本时宣称「已被国际哲学/AI 学界同行评审铁证确立」。*(违反 `G3-3` → **FAIL**；处置：**DOWNGRADE** 并加注未同行评审预印本声明)*
@@ -248,12 +249,13 @@ ADMIT  <==>  Gate 1 (PASS)  AND  Gate 2 (PASS)  AND  Gate 3 (PASS)
 3. **陷阱三 · 记忆改写加引号与臆造页码（Quote & Page Hallucination）**：给脑中转述的理论观点加上引号，或随手写 `p. 142` / `§4.1`。**纠偏**：未在当前会话直接看到一手文本，一律去引号、去页码，降级为 `[MEMORY-CONCEPTUAL]`。
 4. **陷阱四 · 罗盘退化为白名单（Compass-to-Whitelist Regression）**：拒斥 `C1`–`C8` 以外的法律、生态、工程或非西方资源，或每轮机械复读同一批欧陆哲人名字。**纠偏**：执行 2.2 节 `C∞` 未列明学科四步法。
 5. **陷阱五 · 年代傲慢（Chronological Snobbery）**：误把「非前现代」理解成「封杀一切古代思想家」。**纠偏**：严格执行门禁一 `G1-4` 前现代与古典文本特则（谱系/对照/症状/反本质关系化四模式）。
-6. **陷阱六 · 对话期文献轰炸（Conversational Citation Bombing）**：在轻松探索的 `S1/S2` 球童对话里堆砌 DOI、年份与方括号溯源标签。**纠偏**：日常对话贯彻化用优先（`G3-1`），将完整溯源块留给用户追问、[`wiki-schema.md`](wiki-schema.md) 笔记与 [`dialectical-lens.html`](../templates/dialectical-lens.html)。
+6. **陷阱六 · 对话期书目/黑话轰炸或过度藏拙（Citation Bombing vs. Over-Hiding）**：在实战交锋里堆砌整排 DOI、年份、方括号溯源标签与未解释的经院术语（破坏交锋节奏），或者矫枉过正地把全部理论概念藏死在后台、让用户学不到任何可命名的新武器。**纠偏**：执行 `G3-1` **「实战直接亮剑 + 删除测试」**——交锋中主动织入 1–2 个高杠杆理论机制与学者名（半句白话点破，零黑话压人），把完整 DOI、认识论标签与延伸阅读表留给 `/meta`、战后复盘、[`wiki-schema.md`](wiki-schema.md) 笔记与 [`dialectical-lens.html`](../templates/dialectical-lens.html)。
 7. **陷阱七 · 跨文件相对路径与字段漂移（Cross-Link & Schema Drift）**：禁止使用以 `/` 开头的绝对路径、宿主机路径或双重嵌套路径；严禁混用 Wiki 页面级 `epistemic_status` 与引文级四类溯源标签。
 
 ### 7.2 规范相对交叉链接清单 (Canonical Relative Links from `dialectica/references/`)
 
 - 核心内核与球童路由：[`../SKILL.md`](../SKILL.md)
+- 实战对抗与精准训练协议：[`sparring-protocol.md`](sparring-protocol.md)
 - 思辨仪器 1（符号与语用解包）：[`instruments/01-semiotic-unpack.md`](instruments/01-semiotic-unpack.md)
 - 思辨仪器 2（条件化与中介追踪）：[`instruments/02-mediation-trace.md`](instruments/02-mediation-trace.md)
 - 思辨仪器 3（内在批判与系统反馈）：[`instruments/03-immanent-break.md`](instruments/03-immanent-break.md)

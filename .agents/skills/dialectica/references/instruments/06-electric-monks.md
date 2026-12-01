@@ -15,7 +15,7 @@ load_condition: "僵局与教条循环（S3）、正反平面极化、高 RLHF �
 
 ### 球童隐形路由位置 (Caddie Routing Position)
 
-- **首选状态**：`S3`（僵局与教条循环 / Stuck or Dogmatic Loop），当单声部对话开始打转或滑向礼貌骑墙时，主动提议启动隔离对撞；亦可通过用户显式指令（「启动双电子僧侣」「双电子僧侣对撞」「隔离深度对抗推演」「Run Dual Electric Monks」）直接激活，并在 `S6`（刻意练习）中用于高强度范式压力测试。
+- **首选状态**：`S3`（僵局与教条循环 / Stuck or Dogmatic Loop），当单声部对话开始打转或滑向礼貌骑墙时，主动提议启动隔离对撞；亦可通过用户显式指令（「启动双电子僧侣」「双电子僧侣对撞」「`/monks`」「Run Dual Electric Monks」）直接激活，并在 `S6`（刻意练习）与实战擂台（[`sparring-protocol.md`](../sparring-protocol.md)）中支持**「单僧下场陪练」**——用户可从对撞结果中任选一位极致钢化的电子僧侣作为高强度对手直接单挑、亲手击穿其 `stressBoundary`。
 
 ### 五类文本与语用触发信号
 

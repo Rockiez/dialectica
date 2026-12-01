@@ -942,9 +942,9 @@ class TestTier5NonHtmlAdversarial(unittest.TestCase):
         ws_intro = "\n".join(ws_txt.splitlines()[:10])
         self.assertEqual(_extract_states(ws_intro), expected_wiki)
 
-        # Verify ALL local Markdown links across ALL 10 .md files resolve strictly INSIDE skill_root
+        # Verify ALL local Markdown links across ALL 11 .md files resolve strictly INSIDE skill_root
         md_docs = [self.paths.skill_root / rel for rel in EXPECTED_DELIVERABLES if rel.endswith(".md")]
-        self.assertEqual(len(md_docs), 10)
+        self.assertEqual(len(md_docs), 11)
         for doc_p in md_docs:
             _, dtxt = read_utf8_no_bom(doc_p)
             ok_l, errs_l = validate_local_markdown_links(dtxt, doc_p, self.paths.skill_root)
@@ -1009,7 +1009,7 @@ class TestTier5NonHtmlAdversarial(unittest.TestCase):
     def test_t5_nh07_obsidian_markdown_6digit_tags_escaped_pipe_log_date_and_cross_doc_rl6(self) -> None:
         """T5-NH-05: Hardened Obsidian Markdown, calendar log dates, and cross-doc RL-6 compromise sweep."""
         md_docs = [self.paths.skill_root / rel for rel in EXPECTED_DELIVERABLES if rel.endswith(".md")]
-        self.assertEqual(len(md_docs), 10)
+        self.assertEqual(len(md_docs), 11)
         for doc_p in md_docs:
             _, dtxt = read_utf8_no_bom(doc_p)
             ok_o, errs_o, _ = validate_obsidian_markdown(dtxt, allow_negated_examples=True)

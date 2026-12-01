@@ -73,16 +73,17 @@ Every feature discovered during Step 0 Survey (`explorer_survey_1`, `spec_miner_
 All milestones MUST conform strictly to these frozen cross-module contracts so parallel modules integrate with zero friction:
 
 ### 1. Skill Root & Relative 1-Hop Link Contract (`M1 ↔ M2, M3, M4`)
-`dialectica/SKILL.md` MUST directly link (1-hop, relative to skill root, no leading `/`, no `.agents/skills/dialectica/` prefix) to ALL 9 exact paths:
+`dialectica/SKILL.md` MUST directly link (1-hop, relative to skill root, no leading `/`, no `.agents/skills/dialectica/` prefix) to ALL 10 exact paths:
 1. `references/instruments/01-semiotic-unpack.md`
 2. `references/instruments/02-mediation-trace.md`
 3. `references/instruments/03-immanent-break.md`
 4. `references/instruments/04-second-order.md`
 5. `references/instruments/05-reframe-engine.md`
 6. `references/instruments/06-electric-monks.md`
-7. `references/sourcing-protocol.md`
-8. `references/wiki-schema.md`
-9. `templates/dialectical-lens.html`
+7. `references/sparring-protocol.md`
+8. `references/sourcing-protocol.md`
+9. `references/wiki-schema.md`
+10. `templates/dialectical-lens.html`
 
 ### 2. `SKILL.md` Frontmatter & `agents/openai.yaml` Dual-Validator Contract (`M1`)
 - `SKILL.md` starts at byte 0 with `---\n` (UTF-8, no BOM).
@@ -186,6 +187,7 @@ Enforced across `references/wiki-schema.md`, `dialectica/demo/sample-dialectica.
 │   │   │   ├── 04-second-order.md                      # [M2]
 │   │   │   ├── 05-reframe-engine.md                    # [M2]
 │   │   │   └── 06-electric-monks.md                    # [M2]
+│   │   ├── sparring-protocol.md                        # [M1/Arena] Adversarial Arena, 6-axis controls, direct-blade theory, 6-dim diagnostics & 5-min drills
 │   │   ├── sourcing-protocol.md                        # [M3]
 │   │   └── wiki-schema.md                              # [M3]
 │   ├── templates/

@@ -84,7 +84,7 @@ load_condition: "概念塌缩（S4）、双电子僧侣对撞第三阶段转出�
 5. **凝练 2–3 个生成式开放问题（Crystallize 2–3 Generative Open Questions）**：
    - 以 2–3 个非修辞性、直指结构深处的开放问题收束，为下一轮对话或 Karpathy Wiki 的持续探究（`wiki/reframings/`）打开真实前进路径——**绝不以终极裁决或陈词滥调封口**。
 
-> **球童对话节奏纪律**：在 `S4` 概念塌缩时刻，先稳住用户的结构坐标感（1 句点破旧问法为何卡死 + 1 刀高富产性概念切分），再抛出 2 个最有张力的新问题把主导权交回给用户，严禁趁用户迷茫时端出长篇大论的「标准蓝图」。
+> **球童与实战亮剑纪律**：在 `S4` 概念塌缩时刻或 [`sparring-protocol.md`](../sparring-protocol.md) 的 `Framework challenge` / `Distinction` 破局回合中，先稳住结构坐标感（1 句点破旧问法为何卡死 + 1 刀高富产性概念切分，可直接点名 Foucault 问题化、Carnap 阐明、Haslanger 改良概念分析或 Hacking 回环效应并确保通过删除测试），再抛出 2 个最有张力的新问题把主导权交回给用户，严禁趁用户迷茫时端出长篇大论的「标准蓝图」。
 
 ## 5. 启发式思辨提问模板 (Guided Socratic & Dialectical Prompts)
 

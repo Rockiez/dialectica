@@ -72,6 +72,7 @@ Dialectica 旨在培养结构化思辨能力而非裁判对错。本技能遵循
 - 仅当需二阶观察与陈述位置反观时读取：[04-second-order.md](references/instruments/04-second-order.md)
 - 仅当需问题域重构与概念工程时读取：[05-reframe-engine.md](references/instruments/05-reframe-engine.md)
 - 仅当陷入 S3 僵局需双电子僧侣对撞时读取：[06-electric-monks.md](references/instruments/06-electric-monks.md)
+- 仅当进入针锋相对实战对抗、六轴调参或 5 分钟微练习时读取：[sparring-protocol.md](references/sparring-protocol.md)
 - 仅当引入外部理论或核验引文时读取：[sourcing-protocol.md](references/sourcing-protocol.md)
 - 仅当沉淀跨会话知识库或导出画布时读取：[wiki-schema.md](references/wiki-schema.md)
 - 仅当生成交互式思辨显影画布时读取：[dialectical-lens.html](templates/dialectical-lens.html)
@@ -394,8 +395,41 @@ load_condition: "当对话陷入 S3 僵局、独断循环或需要异质范式�
 }
 
 # ---------------------------------------------------------------------------
-# 3. references/sourcing-protocol.md & references/wiki-schema.md
+# 3. references/sparring-protocol.md, sourcing-protocol.md & wiki-schema.md
 # ---------------------------------------------------------------------------
+
+SYNTHETIC_SPARRING_PROTOCOL_MD = """---
+protocol_id: sparring-protocol
+layer: adversarial-training-engine
+version: "1.0"
+parent_skill: "../SKILL.md"
+paired_sourcing: "sourcing-protocol.md"
+paired_wiki: "wiki-schema.md"
+lens_schema: "dialectica-lens/v1"
+load_condition: "Load for head-to-head adversarial sparring, 6-axis opponent controls, direct-blade theory weaving, non-numeric 6-dim diagnostics, and 5-min micro-drills."
+---
+
+# Dialectica 实战对抗与精准训练协议
+
+## 1. 实战训练红线
+- 不做廉价确认性回应，不用模糊语言评价，不在教学环节泛泛而谈；严守 `RL-2` 零打分不判输赢。
+
+## 2. 赛制与四类辩题
+- 辩题分类：事实辩论 (Factual)、价值辩论 (Value)、政策辩论 (Policy)、概念辩论 (Conceptual)。
+- 三种赛制：模式 A 结构化回合制（R1–R4）、模式 B 苏格拉底压迫对话、模式 C 闪电辩论（每轮 3 句，5 轮）。
+
+## 3. 六轴对手控制与战中指令
+- 六轴：攻击压力、破绽暴露、策略多样性、理论与修辞烈度、Steelman 强度、维度聚焦。
+- 战中指令：`/pause`、`/hint`、`/switch`、`/adjust`、`/meta`、`/monks`。
+
+## 4. 实战直接亮剑、招式库与实时裂缝检测
+- 直接亮剑 + 删除测试（`RL-5`）；招式含 `Reductio ad absurdum`、`Counter-example`、`Distinction`、`Burden shift`、`Framework challenge`、`Empirical & Mediation challenge`、`Concede-and-pivot`。
+- 实时检测逻辑谬误与非前现代结构裂缝，标注格式含原文引用与修复切口：`> ⚠️ **[谬误/裂缝名称]**`。
+
+## 5. 非打分六维结构诊断与 5 分钟微型刻意练习
+- 严禁数字打分，采用五档结构状态（`断裂 / 承压 / 未封堵 / 稳固 / 转化反攻`）+ 强制 Chain-of-Thought 原文锚定覆盖逻辑结构、证据与中介质量、反驳与重建能力、概念精度、框架与修辞策略、原创视角与理论运用。
+- 战后透明化对手参数、招式与理论武器，生成 5 分钟靶向微练习；支持 `/monks` 单僧下场陪练与离线纯 Markdown 降级（`[MEMORY-CONCEPTUAL]`、`[Dialectica Sync Snapshot]`）。
+"""
 
 SYNTHETIC_SOURCING_PROTOCOL_MD = """# 开放思想资源库检索与一手保真协议（Sourcing Protocol）
 
@@ -2315,6 +2349,9 @@ def build_positive_fixture(target_root: Path) -> Path:
     for fname, content in INSTRUMENT_TEMPLATES.items():
         (skill_dir / "references" / "instruments" / fname).write_text(content, encoding="utf-8")
 
+    (skill_dir / "references" / "sparring-protocol.md").write_text(
+        SYNTHETIC_SPARRING_PROTOCOL_MD, encoding="utf-8"
+    )
     (skill_dir / "references" / "sourcing-protocol.md").write_text(
         SYNTHETIC_SOURCING_PROTOCOL_MD, encoding="utf-8"
     )

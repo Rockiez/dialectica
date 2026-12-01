@@ -1,7 +1,7 @@
 interface:
   display_name: "Dialectica"
-  short_description: "非前现代思辨伙伴与辩论教练（概念拆解/内在批判/双电子僧侣/显影画布/Wiki；绝不打分判输赢）— Non-premodern dialectical unpacking, immanent critique, Electric Monks, Lens HTML & Wiki; no scoring or verdicts."
+  short_description: "非前现代思辨与实战辩论教练（六轴对抗/理论直接亮剑/双电子僧侣/微练习/显影画布/Wiki；绝不打分）— Non-premodern sparring, direct theory weaving, Electric Monks, Lens & Wiki; no scoring."
   brand_color: "#B5432A"
-  default_prompt: "Use $dialectica to unpack hidden signifiers, mediations, and immanent tensions in this claim without scoring or declaring a winner (用非前现代思辨拆解这个观点，不打分不判输赢)."
+  default_prompt: "Use $dialectica to run a non-premodern dialectical analysis or head-to-head sparring round with direct-blade theory weaving and zero scoring or verdicts (用非前现代思辨与针锋相对实战对抗拆解这个观点，直接亮剑理论武器，不打分不判输赢)."
 policy:
   allow_implicit_invocation: true

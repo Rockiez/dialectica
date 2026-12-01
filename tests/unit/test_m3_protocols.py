@@ -116,6 +116,7 @@ FROZEN_RELATIVE_LINKS_FROM_REFERENCES = {
     "instruments/04-second-order.md",
     "instruments/05-reframe-engine.md",
     "instruments/06-electric-monks.md",
+    "sparring-protocol.md",
     "sourcing-protocol.md",
     "wiki-schema.md",
     "../templates/dialectical-lens.html",

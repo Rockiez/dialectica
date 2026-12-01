@@ -37,6 +37,7 @@ EXPECTED_DELIVERABLES: tuple[str, ...] = (
     "references/instruments/04-second-order.md",
     "references/instruments/05-reframe-engine.md",
     "references/instruments/06-electric-monks.md",
+    "references/sparring-protocol.md",
     "references/sourcing-protocol.md",
     "references/wiki-schema.md",
     "templates/dialectical-lens.html",
@@ -51,10 +52,12 @@ REQUIRED_NINE_LINKS: tuple[str, ...] = (
     "references/instruments/04-second-order.md",
     "references/instruments/05-reframe-engine.md",
     "references/instruments/06-electric-monks.md",
+    "references/sparring-protocol.md",
     "references/sourcing-protocol.md",
     "references/wiki-schema.md",
     "templates/dialectical-lens.html",
 )
+REQUIRED_RESOURCE_LINKS = REQUIRED_NINE_LINKS
 
 INSTRUMENT_SPECS: tuple[InstrumentSpec, ...] = (
     InstrumentSpec(
@@ -194,6 +197,10 @@ class TargetPaths:
     def instrument_path(self, index: int) -> Path:
         spec = INSTRUMENT_SPEC_BY_NUM[index]
         return self.instruments_dir / spec.filename
+
+    @property
+    def sparring_protocol_md(self) -> Path:
+        return self.skill_root / "references" / "sparring-protocol.md"
 
     @property
     def sourcing_protocol_md(self) -> Path:

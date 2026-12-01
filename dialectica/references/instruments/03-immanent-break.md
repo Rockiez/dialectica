@@ -90,7 +90,7 @@ load_condition: "对抗深化（S2）、刻意练习（S6），或出现刚性�
 5. **执行反折中与反裁判出口核检（Anti-Compromise & Anti-Verdict Exit Gate）**：
    - 删去任何「综上所述双方各有道理」「取中间路线」的缓冲尾句，删去任何打分与判输赢措辞；保持内在裂口清晰敞开，引导用户转向观察者盲区（[`references/instruments/04-second-order.md`](./04-second-order.md)）或问题域重构（[`references/instruments/05-reframe-engine.md`](./05-reframe-engine.md)）。
 
-> **球童对话节奏纪律**：在 `S2` 对抗深化回合中，优先集中火力打透**一条最致命的内在自噬链**或**一个双方共同隐藏的前提**，把结构锋芒留给用户接招，绝不一次堆出四五套并行反驳压垮对话呼吸感。
+> **球童与实战擂台火力纪律**：在常规自由思辨（`S2` 探索态）中，优先集中火力打透**一条最致命的内在自噬链**或**一个双方共同隐藏的前提**，把结构锋芒留给用户接招；进入**针锋相对实战擂台**（[`sparring-protocol.md`](../sparring-protocol.md)）后，攻击密度与攻击线数量直接服从用户的六轴对手设置（`攻击压力 1–10` / `策略多样性 1–5` / `Steelman 强度 0–3`），并遵循「实战直接亮剑 + 删除测试」原则，在犀利白话反驳中主动点出所调用的理论机制（如 Hegel 规定性否定、Jaeggi 内在批判、Ashby 必要多样性定律、Bateson 双重束缚、Meadows 杠杆点或 Goodhart 指标博弈）。
 
 ## 5. 启发式思辨提问模板 (Guided Socratic & Dialectical Prompts)
 
