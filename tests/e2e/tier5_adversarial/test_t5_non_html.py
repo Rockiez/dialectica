@@ -445,7 +445,7 @@ class TestTier5NonHtmlAdversarial(unittest.TestCase):
         bad_openai = (
             "interface:\n"
             '  display_name: "Dialectica"\n'
-            '  short_description: "Dialectica 非前现代五阶结构化思辨教练：球童隐形路由与双电僧对撞。Non-premodern dialectical skill."\n'
+            '  short_description: "Dialectica 非前现代五阶结构化思辨教练：球童隐形路由与双电子僧侣对撞。Non-premodern dialectical skill."\n'
             '  brand_color: "#B5432A"\n'
             '  default_prompt: "Use $dialectica to unpack hidden premises."\n'
             '  unknown_typo_key: "oops"\n'
@@ -831,7 +831,7 @@ class TestTier5NonHtmlAdversarial(unittest.TestCase):
         sealed_brief = sealed_m.group(1)
         ag_json = next(p for lbl, p in non_canvas_jsons if lbl.startswith("06-electric-monks.md") and "parallel_turn_calls" in p)
         ag_calls_str = json.dumps(ag_json["parallel_turn_calls"], ensure_ascii=False)
-        paired_labels_re = re.compile(r"\b(?:Monk\s*[AB]|Side\s*[AB]|Opposing\s+Agent)\b|电僧[甲乙]", re.I)
+        paired_labels_re = re.compile(r"\b(?:Monk\s*[AB]|Side\s*[AB]|Opposing\s+Agent)\b|电子僧侣[甲乙]", re.I)
         self.assertIsNone(paired_labels_re.search(sealed_brief), "Paired label leaked into Sealed Brief")
         self.assertIsNone(paired_labels_re.search(ag_calls_str), "Paired label leaked into Antigravity dispatch calls")
 

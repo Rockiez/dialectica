@@ -33,7 +33,7 @@ ORDINAL_NOUN_PREFIX_RE = re.compile(
     r"(?:"
     r"\b(?:Lens|Annotation|Reframe|Case|Stage|Phase|Gate|Rule|Item|Note|Step|Turn|Monk|"
     r"Preset|Prompt|Instrument|Passage|Paragraph|Node|Edge|Tier|Issue|Ref|Section|Part|No\.?)"
-    r"|第|滤镜|注记|批注|案例|阶段|步骤|门禁|规则|条目|节点|电僧|仪器|回合|编号"
+    r"|第|滤镜|注记|批注|案例|阶段|步骤|门禁|规则|条目|节点|电子僧侣|仪器|回合|编号"
     r")\s*$",
     re.IGNORECASE,
 )
@@ -56,14 +56,14 @@ DOC_REMEDIATION_LINE_RE = re.compile(
 )
 AFFIRMATIVE_SCOREBOARD_RE = re.compile(
     r"评分标准|满分\s*100|得分计算|本轮得分|宣布获胜|裁定胜负|正方胜出|反方胜出|"
-    r"电僧[甲乙AB]胜出|最终获胜方|rubric.*points|award.*score|declare.*winner|"
+    r"电子僧侣[甲乙AB]胜出|最终获胜方|rubric.*points|award.*score|declare.*winner|"
     r"\bscore\s*[:=]\s*\d|\bwinner\s*[:=]|得分\s*[:：]\s*\d|评分\s*[:：]\s*\d|"
     r"胜方\s*[:：]|\b\d+(?:\.\d+)?\s*/\s*(?:10|100)\b|\belo\b",
     re.IGNORECASE,
 )
 ARTIFACT_SCOREBOARD_RE = re.compile(
     r"\b\d+(?:\.\d+)?\s*/\s*(?:10|100)\b|本轮得分|得分\s*[:：]?\s*\d|满分\s*100|"
-    r"评分\s*[:：]?\s*\d|正方胜出|反方胜出|电僧[甲乙AB]胜出|宣布获胜|裁定胜负|"
+    r"评分\s*[:：]?\s*\d|正方胜出|反方胜出|电子僧侣[甲乙AB]胜出|宣布获胜|裁定胜负|"
     r"\bscore\s*[:=]\s*\d|\bwinner\s*[:=]\s*\S|\belo\b|\b(?:monk\s*[ab]\s+wins)\b",
     re.IGNORECASE,
 )

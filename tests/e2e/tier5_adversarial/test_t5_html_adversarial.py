@@ -491,7 +491,7 @@ class TestTier5HtmlAdversarial(unittest.TestCase):
         for req_h2 in (
             "## 五阶思辨显影 (Five-Lens Dialectical Dissection)",
             "## 张力与中介图谱摘要 (Tension & Mediation Map)",
-            "## 双电僧隔离对撞 (Dual Electric Monks Collision)",
+            "## 双电子僧侣隔离对撞 (Dual Electric Monks Collision)",
             "## 问题域重构与开放提问 (Reframed Open Questions)",
             "## 关联概念与 Wiki 索引链接 (Related Concepts & Wikilinks)",
         ):
@@ -823,7 +823,7 @@ class TestTier5HtmlAdversarial(unittest.TestCase):
             c_unclosed["cases"][0]["sourcePassage"]["contextNote"] = "语境说明：\n```python"
             em = c_unclosed["cases"][0]["electricMonks"]
             em["seedQuestion"] = "种子问题\n```python"
-            em["monkA"]["name"] = "电僧甲\n```python"
+            em["monkA"]["name"] = "电子僧侣甲\n```python"
             em["monkA"]["paradigm"] = "范式甲\n```python"
             em["monkA"]["coreThesis"] = "立场甲\n```python"
             em["monkA"]["steelmanMoves"] = ["推演甲\n```python"]

@@ -711,9 +711,9 @@ def build_custom_v1_payload(
         electric_monks = {
             "seedQuestion": "公共治理能否依赖统一指标消除价值冲突？",
             "isolationMode": "parallel-subagent-isolated",
-            "isolationNotice": "电僧甲与电僧乙在隔离上下文中分别推演，互不可见。",
+            "isolationNotice": "电子僧侣甲与电子僧侣乙在隔离上下文中分别推演，互不可见。",
             "monkA": {
-                "name": "电僧甲 · 制度可审计派",
+                "name": "电子僧侣甲 · 制度可审计派",
                 "paradigm": "程序理性与可问责基础设施",
                 "coreThesis": "公开可检验的指标虽然粗糙，却比隐秘的人情裁量更能约束权力任意性。",
                 "steelmanMoves": [
@@ -724,7 +724,7 @@ def build_custom_v1_payload(
                 "stressBoundary": "当指标设计权本身被单一垄断机构封闭时失效。",
             },
             "monkB": {
-                "name": "电僧乙 · 境遇中介批判派",
+                "name": "电子僧侣乙 · 境遇中介批判派",
                 "paradigm": "后现象学与系统反身性批判",
                 "coreThesis": "任何统一指标都会触发反身性异化，使公共生活从实践协商退化为迎合度量的表演。",
                 "steelmanMoves": [

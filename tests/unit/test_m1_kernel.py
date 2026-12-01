@@ -1204,7 +1204,7 @@ def validate_skill_semantics(body: str) -> None:
         ),
         (
             "06",
-            r"(?:双电僧|对撞|electric\s+monk|collision)",
+            r"(?:双电子僧侣|对撞|electric\s+monk|collision)",
             r"(?:incompatible\s+paradigm|isolated\s+steelmen|accepted\s+cost|irreducible\s+ax|shared\s+premise|隔离|对撞|范式)",
             "references/instruments/06-electric-monks.md",
         ),
@@ -1256,7 +1256,7 @@ def validate_skill_semantics(body: str) -> None:
             r"(?:僵局|循环|卡死|独断|Stuck|Dogmatic|Loop|Impasse)",
             r"(?:repeat|slogan|ping[- ]?pong|A[- ]?vs[- ]?B|loop|僵局|循环|鬼打墙|重复)",
             r"(?:\b06\b.*\b04\b|\b04\b.*\b06\b)",
-            r"(?:electric\s+monk|collision|second[- ]?order|inertia|sycophancy|双电僧|二阶观察|对撞)",
+            r"(?:electric\s+monk|collision|second[- ]?order|inertia|sycophancy|双电子僧侣|二阶观察|对撞)",
         ),
         (
             "S4",
@@ -1831,7 +1831,7 @@ def validate_readme_bytes(raw_bytes: bytes, *, min_lines: int = 40) -> dict[str,
         )
     if not (
         re.search(r"(no\s+subagent|无\s*subagent)", deg_sec, re.IGNORECASE)
-        and re.search(r"(electric[- ]?monk|双电僧)", deg_sec, re.IGNORECASE)
+        and re.search(r"(electric[- ]?monk|双电子僧侣)", deg_sec, re.IGNORECASE)
         and re.search(r"(3[- ]?tier|single[- ]?context|三层降级|单上下文)", deg_sec, re.IGNORECASE)
     ):
         raise M1ValidationError(
@@ -2126,7 +2126,7 @@ Load instrument cards **on demand** only when triggered:
 | **03 内在批判与系统反馈** | Drive determinate negation (self-collision), dissolve binaries, and trace feedback loops / double binds. | Adversarial sparring or rigid binaries: [03-immanent-break.md](references/instruments/03-immanent-break.md) |
 | **04 二阶观察与陈述位置** | Observe observer distinctions and blind spots; split enunciated content from enunciative seat and disavowal. | Objective pedestals or reflection: [04-second-order.md](references/instruments/04-second-order.md) |
 | **05 问题域重构与概念工程** | Pivot to problematization; engineer overloaded concepts, shift unit of analysis, flag blind spots. | Exhausted binaries or deadlocked trade-offs: [05-reframe-engine.md](references/instruments/05-reframe-engine.md) |
-| **06 双电僧隔离对撞** | Split neutral seed across incompatible paradigms, run isolated steelmen owning accepted costs, collide for irreducible axes. | Deep paradigm deadlock or collision request: [06-electric-monks.md](references/instruments/06-electric-monks.md) |
+| **06 双电子僧侣隔离对撞** | Split neutral seed across incompatible paradigms, run isolated steelmen owning accepted costs, collide for irreducible axes. | Deep paradigm deadlock or collision request: [06-electric-monks.md](references/instruments/06-electric-monks.md) |
 
 ## 4. Caddie Invisible Routing (`球童隐形路由`)
 
@@ -2183,7 +2183,7 @@ _GOOD_SKILL_MD = (
 _GOOD_OPENAI_YAML = (
     "interface:\n"
     '  display_name: "Dialectica"\n'
-    '  short_description: "非前现代思辨伙伴与辩论教练（概念拆解/内在批判/双电僧/显影画布/Wiki；绝不打分判输赢）— Non-premodern dialectical unpacking, immanent critique, Electric Monks, Lens HTML & Wiki; no scoring or verdicts."\n'
+    '  short_description: "非前现代思辨伙伴与辩论教练（概念拆解/内在批判/双电子僧侣/显影画布/Wiki；绝不打分判输赢）— Non-premodern dialectical unpacking, immanent critique, Electric Monks, Lens HTML & Wiki; no scoring or verdicts."\n'
     '  brand_color: "#B5432A"\n'
     '  default_prompt: "Use $dialectica to unpack hidden signifiers and immanent tensions without scoring."\n'
     "policy:\n"

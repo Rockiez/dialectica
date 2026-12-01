@@ -38,7 +38,7 @@ Dialectica 的跨会话知识沉淀直接锚定 Andrej Karpathy 于 **2026 年 4
     ├── sources/                       # 一手材料解构读本与溯源卡（type: source）
     ├── concepts/                      # 概念谱系、语用滑动与浮动能指卡 —— 绝非静态本质词典（type: concept）
     ├── mediations/                    # 技术装置、制度媒介与历史条件化卡（type: mediation）
-    ├── aporias/                       # 一等公民目录：悬而未决的内在张力、代理崩塌与双电僧对撞裂隙（type: aporia）
+    ├── aporias/                       # 一等公民目录：悬而未决的内在张力、代理崩塌与双电子僧侣对撞裂隙（type: aporia）
     ├── reframings/                    # 问题域重构、概念工程方案与 Query 复利回写（type: reframing）
     └── canvases/                      # Obsidian JSON Canvas Spec 1.0 思辨空间画布（*.canvas）
 ```
@@ -72,13 +72,13 @@ Dialectica 的跨会话知识沉淀直接锚定 Andrej Karpathy 于 **2026 年 4
 - [[rlhf-reward-dispositif|RLHF 奖励装置与标注中介]] — `situated` · 更新 `2026-11-28` · 追踪算力寡头、标注指南与奖励模型如何塑形而非透明传导「人类偏好」（引用：1）
 
 ## Aporias (内在张力与悬而未决裂隙)
-- [[ai-alignment-proxy-collapse|对齐代理崩塌与内在张力]] — `contested` · 更新 `2026-11-28` · 记录「工具中立」与「价值对齐」的内在限定否定及双电僧不可通约碰撞（引用：2）
+- [[ai-alignment-proxy-collapse|对齐代理崩塌与内在张力]] — `contested` · 更新 `2026-11-28` · 记录「工具中立」与「价值对齐」的内在限定否定及双电子僧侣不可通约碰撞（引用：2）
 
 ## Reframings (问题域重构与概念工程)
 - [[contestable-human-machine-coupling|可争辩的人机制度耦合]] — `reframed` · 更新 `2026-11-28` · 将分析单位从单个服从模型迁至可追责的人机制度耦合架构（引用：2）
 
 ## Canvases (JSON Canvas 1.0 思辨画布)
-- `wiki/canvases/ai-alignment-dialectics.canvas` — 对应 AI 对齐五阶显影与双电僧 M6 对撞全图（参考示范 `sample-dialectica.canvas`）
+- `wiki/canvases/ai-alignment-dialectics.canvas` — 对应 AI 对齐五阶显影与双电子僧侣 M6 对撞全图（参考示范 `sample-dialectica.canvas`）
 ```
 
 ### 3.2 `wiki/log.md` 只追加审计日志模板
@@ -132,7 +132,7 @@ grep -E "^## \[[0-9]{4}-[0-9]{2}-[0-9]{2}\] (ingest|query|lint) \| " wiki/log.md
 1. **必先读取 `wiki/index.md`**：禁止每次问答都从头暴力扫描 `raw/`；先通过 `wiki/index.md` 锁定候选 Wiki 页面。
 2. **按需深钻与原典复核**：读取选定的 `wiki/` 页面综合推理；仅在需要签发 `[VERIFIED-QUOTE]` 逐字直引时回查 `raw/sources/`。
 3. **多媒介思辨输出**：根据场景交付 Markdown 剖析、结构张力对照表、JSON Canvas 1.0 画布或 [`../templates/dialectical-lens.html`](../templates/dialectical-lens.html) 交互式显影画布。
-4. **复利回写（Compounding File-Back）**：把本轮产生的新问题域重构、概念工程拆分或 [`06-electric-monks.md`](instruments/06-electric-monks.md) 双电僧对撞结果编译回写至 `wiki/reframings/` 或 `wiki/aporias/`——让每次探索都沉淀为下次思考的地基。**硬禁令：严禁把未经编译的原始对话流水账直接倾倒进 `wiki/`！**
+4. **复利回写（Compounding File-Back）**：把本轮产生的新问题域重构、概念工程拆分或 [`06-electric-monks.md`](instruments/06-electric-monks.md) 双电子僧侣对撞结果编译回写至 `wiki/reframings/` 或 `wiki/aporias/`——让每次探索都沉淀为下次思考的地基。**硬禁令：严禁把未经编译的原始对话流水账直接倾倒进 `wiki/`！**
 5. **双导航同步**：更新 `wiki/index.md`，并在 `wiki/log.md` 末尾追加 `## [YYYY-MM-DD] query | <Title>`。
 
 ### 4.3 操作三：Lint（图谱健康巡检与反前现代审查）
@@ -313,7 +313,7 @@ tags:
 ## 核心张力与内在崩塌
 
 1. **内在限定否定（L3）**：当「对齐」依赖可量化的有用性/无害性代理奖励函数时，模型优化压力会系统性诱发阿谀奉承（sycophancy）与指标博弈，恰恰在满足代理指标的同时背离其宣称保护的判断独立性。
-2. **双电僧不可通约轴（M6）**：控制论工具优化范式（接受价值压缩换取可验证边界）与技术个体化装置政治范式（接受治理迟缓换取民主可争辩性）之间不存在无痛 50/50 折中点。
+2. **双电子僧侣不可通约轴（M6）**：控制论工具优化范式（接受价值压缩换取可验证边界）与技术个体化装置政治范式（接受治理迟缓换取民主可争辩性）之间不存在无痛 50/50 折中点。
 ```
 
 #### (5) `wiki/reframings/contestable-human-machine-coupling.md` (`type: reframing`)
@@ -359,7 +359,7 @@ tags:
    - `> [!note]`：结构诊断与中介机制摘要
    - `> [!question]`：开放式启发思辨提问（绝非封闭测验）
    - `> [!warning]`：反前现代滑落预警或新框架自身盲区提示
-   - `> [!abstract]-`：可折叠的双电僧隔离卷宗或文献核验明细
+   - `> [!abstract]-`：可折叠的双电子僧侣隔离卷宗或文献核验明细
 6. **四级认识论标签对齐**：正文及来源卡片中的所有外部引用，必须严格采用 [`sourcing-protocol.md`](sourcing-protocol.md) 定义的四类标签之一：`[VERIFIED-QUOTE]`、`[VERIFIED-PARAPHRASE]`、`[MEMORY-CONCEPTUAL]`、`[WORKING-ANALOGY]`。
 
 下表示范了符合上述全部 Obsidian 卫生规范（表前空行 + 表格内 `\|` 转义 + 文件名链接）的五类页面速查表：
@@ -411,11 +411,11 @@ tags:
 | 透镜 1 · 符号与语用解包（`L1`） | `"3"` | 黄色（Yellow） | `#B5432A` |
 | 透镜 2 · 条件化与中介追踪（`L2`） | `"2"` | 橙色（Orange） | `#9A6515` |
 | 透镜 3 · 内在批判 / 裂隙（`L3` / Aporia） | `"1"` | 红色（Red） | `#256B52` |
-| 透镜 4 · 二阶观察（`L4`）与双电僧分组（`M6`） | `"6"` | 紫色（Purple） | `#2B547E` |
+| 透镜 4 · 二阶观察（`L4`）与双电子僧侣分组（`M6`） | `"6"` | 紫色（Purple） | `#2B547E` |
 | 透镜 5 · 问题域重构与概念工程（`L5`） | `"4"` | 绿色（Green） | `#7A355B` |
 | 原始材料 / 一手来源（`file` / `link` / Source） | `"5"` | 青色（Cyan） | — |
-| 双电僧甲 · 隔离范式卡（Monk A，位于 M6 分组内） | `"#8C4A27"` | 锻铜褐（Burnished Bronze） | `#8C4A27` |
-| 双电僧乙 · 隔离范式卡（Monk B，位于 M6 分组内） | `"#2C4D75"` | 深钴蓝（Deep Cobalt） | `#2C4D75` |
+| 电子僧侣甲 · 隔离范式卡（Monk A，位于 M6 分组内） | `"#8C4A27"` | 锻铜褐（Burnished Bronze） | `#8C4A27` |
+| 电子僧侣乙 · 隔离范式卡（Monk B，位于 M6 分组内） | `"#2C4D75"` | 深钴蓝（Deep Cobalt） | `#2C4D75` |
 
 ### 7.4 四类型节点最小合规 JSON Canvas 1.0 嵌入示范
 
@@ -523,7 +523,7 @@ tags:
 ### 8.1 首选可视化降级：零外链交互式「思辨显影画布」HTML
 
 直接生成或加载自包含单文件 [`../templates/dialectical-lens.html`](../templates/dialectical-lens.html)（100% 零 CDN 内联 HTML/CSS/JS，可在 Antigravity Artifact 侧边栏或任意浏览器离线 `file://` 打开）：
-- 同步呈现五阶多透镜重叠高亮、交互式 SVG 张力中介图、双电僧 M6 隔离对撞面板；
+- 同步呈现五阶多透镜重叠高亮、交互式 SVG 张力中介图、双电子僧侣 M6 隔离对撞面板；
 - 内置一键导出 Karpathy Wiki `.md` 与 JSON Canvas 1.0 `.canvas`，并在沙箱 iframe 禁止 Blob 下载时自动弹出「预览与一键复制弹窗」。
 
 ### 8.2 纯终端 / 纯 Markdown 降级：Mermaid `graph TD` + 相对路径摘要表
@@ -546,9 +546,9 @@ graph TD
     T_L5["L5 · 问题域重构与概念工程"]
   end
 
-  subgraph G3["双电僧隔离对撞 · Dual Electric Monks (M6)"]
-    T_MONK_A["电僧甲 · 控制论工具优化范式"]
-    T_MONK_B["电僧乙 · 技术个体化与装置政治范式"]
+  subgraph G3["双电子僧侣隔离对撞 · Dual Electric Monks (M6)"]
+    T_MONK_A["电子僧侣甲 · 控制论工具优化范式"]
+    T_MONK_B["电子僧侣乙 · 技术个体化与装置政治范式"]
     T_COLLISION["Phase 3 · 非折中碰撞综合"]
   end
 
@@ -605,7 +605,7 @@ Dialectica 不仅记录客观思辨知识图谱，也支持跨会话持续追踪
 严禁在任何历史档案中写入数值分数、段位、胜率或能力星级（`RL-2`）。历史追踪以轻量级 Markdown 档案 `wiki/profile.md` 为中心，仅记录四类可演化的结构化线索：
 
 1. **思维盲点与前现代滑落谱系**：按 `RL-1`–`RL-6` 归纳用户在历次对话中反复浮现的默认框架或本质化惯性，每条附日期、议题与具体原句锚点。
-2. **思辨仪器掌握脉络**：记录用户在 `L1`（符号解包）至 `L5`（问题域重构）及 `M6`（双电僧对撞）中表现出的敏锐切口与尚待打磨的动作（纯质性描述，绝不评级）。
+2. **思辨仪器掌握脉络**：记录用户在 `L1`（符号解包）至 `L5`（问题域重构）及 `M6`（双电子僧侣对撞）中表现出的敏锐切口与尚待打磨的动作（纯质性描述，绝不评级）。
 3. **跨领域概念与裂隙索引**：指向用户历次沉淀的核心 `wiki/concepts/`、`wiki/aporias/` 与 `wiki/reframings/` 条目，方便下次 `S7` 开场直接跨议题互照。
 4. **同步偏好与主库锚点 (`Sync Target`)**：记录用户确认的主同步后端（如 `Google Drive` / `Notion` / `Local Git`）、云端根路径或 Database 名称，以及最近一次同步日期与摘要。
 
@@ -659,7 +659,7 @@ Dialectica 不仅记录客观思辨知识图谱，也支持跨会话持续追踪
 | `created` / `updated` | `Created` / `Updated` | Date | ISO 日期 `YYYY-MM-DD` |
 | `tags` | `Tags` | Multi-select | 必含 `dialectica`，不含纯数字标签 |
 
-正文 Markdown（含 Callout、双电僧折叠记录与来源锚点）直接写入该 Notion 页面的区块内容；`wiki/profile.md`、`wiki/index.md` 与 `wiki/log.md` 同步为同级独立页面（`Thinking Genealogy`、`Wiki Index`、`Audit Log`）。
+正文 Markdown（含 Callout、双电子僧侣折叠记录与来源锚点）直接写入该 Notion 页面的区块内容；`wiki/profile.md`、`wiki/index.md` 与 `wiki/log.md` 同步为同级独立页面（`Thinking Genealogy`、`Wiki Index`、`Audit Log`）。
 
 ### 9.4 显式同意、幂等主键与非前现代冲突处理
 

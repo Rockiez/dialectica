@@ -456,7 +456,7 @@ def validate_wiki_markdown(
     tc.assertIn("[[", body)
     tc.assertIn("]]", body)
     if expect_monks:
-        tc.assertIn("## 双电僧隔离对撞", body)
+        tc.assertIn("## 双电子僧侣隔离对撞", body)
         tc.assertIn("第三阶段", body)
     tc.assertRegex(body, r"## \[\d{4}-\d{2}-\d{2}\] (?:ingest|query|lint) \| ")
 
@@ -742,10 +742,10 @@ def validate_json_canvas(
         tc.assertEqual(find_color_by_prefix("### L3 ·"), "1")
         tc.assertEqual(find_color_by_prefix("### L4 ·"), "6")
         tc.assertEqual(find_color_by_prefix("### L5 ·"), "4")
-        tc.assertEqual(find_color_by_prefix("电僧甲"), "#8C4A27")
-        tc.assertEqual(find_color_by_prefix("电僧乙"), "#2C4D75")
+        tc.assertEqual(find_color_by_prefix("电子僧侣甲"), "#8C4A27")
+        tc.assertEqual(find_color_by_prefix("电子僧侣乙"), "#2C4D75")
         tc.assertEqual(find_color_by_prefix("### 第三阶段"), "6")
-        monk_groups = [g for _, g in groups if "双电僧" in g.get("label", "")]
+        monk_groups = [g for _, g in groups if "双电子僧侣" in g.get("label", "")]
         tc.assertEqual(len(monk_groups), 1)
         tc.assertEqual(monk_groups[0].get("color"), "6")
 
@@ -1088,7 +1088,7 @@ class TestM4PlaywrightE2E(unittest.TestCase):
             page.get_by_test_id("tab-map").click()
             self.assertGreaterEqual(page.locator('[data-testid="tension-map-svg"] g.dl-map-node').count(), 5)
             page.get_by_test_id("tab-monks").click()
-            self.assertIn("电僧甲", page.get_by_test_id("electric-monks-panel").inner_text())
+            self.assertIn("电子僧侣甲", page.get_by_test_id("electric-monks-panel").inner_text())
             page.get_by_test_id("tab-studio").click()
             self.assertTrue(page.get_by_test_id("studio-panel").is_visible())
             self._assert_clean(tr, "template standalone")
@@ -1222,8 +1222,8 @@ class TestM4PlaywrightE2E(unittest.TestCase):
             panel = page.get_by_test_id("electric-monks-panel")
             txt = panel.inner_text()
             self.assertIn("密封原题", txt)
-            self.assertIn("电僧甲", txt)
-            self.assertIn("电僧乙", txt)
+            self.assertIn("电子僧侣甲", txt)
+            self.assertIn("电子僧侣乙", txt)
             self.assertIn("显性承担的代价", txt)
             self.assertIn("逻辑承压边界", txt)
             self.assertIn("不可通约冲突轴", txt)
@@ -1432,7 +1432,7 @@ class TestM4PlaywrightE2E(unittest.TestCase):
             # Minimal custom Studio case omitting electricMonks and reframePrompts
             page.get_by_test_id("tab-studio").click()
             page.get_by_test_id("studio-title-input").fill("极简自定义画布验证")
-            page.get_by_test_id("studio-text-input").fill("这是一段不包含双电僧与重构列表的极简案例原文。")
+            page.get_by_test_id("studio-text-input").fill("这是一段不包含双电子僧侣与重构列表的极简案例原文。")
             page.get_by_test_id("studio-quote-input").fill("极简案例原文")
             page.get_by_test_id("studio-lens-select").select_option("2")
             page.get_by_test_id("studio-summary-input").fill("验证极简案例导出画布无空组、无悬空边、坐标严格整数。")
@@ -2028,7 +2028,7 @@ class TestM4PlaywrightE2E(unittest.TestCase):
                         "isolationMode": "hermetic-subagent-protocol",
                         "isolationNotice": "隔离说明第一行\n隔离说明第二行",
                         "monkA": {
-                            "name": "电僧甲\n标题",
+                            "name": "电子僧侣甲\n标题",
                             "paradigm": "Paradigm A",
                             "coreThesis": "立场甲第一行\n立场甲第二行",
                             "steelmanMoves": ["推演甲一\n换行"],
@@ -2036,7 +2036,7 @@ class TestM4PlaywrightE2E(unittest.TestCase):
                             "stressBoundary": "边界甲\n换行",
                         },
                         "monkB": {
-                            "name": "电僧乙\n标题",
+                            "name": "电子僧侣乙\n标题",
                             "paradigm": "Paradigm B",
                             "coreThesis": "立场乙第一行\n立场乙第二行",
                             "steelmanMoves": ["推演乙一\n换行"],
@@ -2833,13 +2833,13 @@ class TestM4PlaywrightE2E(unittest.TestCase):
                     "electricMonks": {
                         "seedQuestion": "次级字段 NEL 清洗种子问题",
                         "monkA": {
-                            "name": "电僧甲",
+                            "name": "电子僧侣甲",
                             "coreThesis": "立场甲核心论点",
                             "steelmanMoves": ["钢化推进甲"],
                             "acceptedCosts": ["自承代价甲"],
                         },
                         "monkB": {
-                            "name": "电僧乙",
+                            "name": "电子僧侣乙",
                             "coreThesis": "立场乙核心论点",
                             "steelmanMoves": ["钢化推进乙"],
                             "acceptedCosts": ["自承代价乙"],

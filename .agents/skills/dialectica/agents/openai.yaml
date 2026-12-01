@@ -1,6 +1,6 @@
 interface:
   display_name: "Dialectica"
-  short_description: "非前现代思辨伙伴与辩论教练（概念拆解/内在批判/双电僧/显影画布/Wiki；绝不打分判输赢）— Non-premodern dialectical unpacking, immanent critique, Electric Monks, Lens HTML & Wiki; no scoring or verdicts."
+  short_description: "非前现代思辨伙伴与辩论教练（概念拆解/内在批判/双电子僧侣/显影画布/Wiki；绝不打分判输赢）— Non-premodern dialectical unpacking, immanent critique, Electric Monks, Lens HTML & Wiki; no scoring or verdicts."
   brand_color: "#B5432A"
   default_prompt: "Use $dialectica to unpack hidden signifiers, mediations, and immanent tensions in this claim without scoring or declaring a winner (用非前现代思辨拆解这个观点，不打分不判输赢)."
 policy:

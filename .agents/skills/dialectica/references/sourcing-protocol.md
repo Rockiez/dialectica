@@ -45,7 +45,7 @@ Dialectica 严格执行「两层解耦」架构：
 | **C6** | **分析哲学概念工程与社会认识论**<br>Analytic Conceptual Engineering & Social Epistemology | Rudolf Carnap (阐释 *explication*)、W. V. O. Quine (信念之网)、John Dewey (探究与问题情境)、Sally Haslanger (改善性分析)、Herman Cappelen (概念工程)、Miranda Fricker (证言与诠释认识不公)、Elizabeth Anderson (关系平等)、C. Thi Nguyen (价值捕获/回声室) | [`05-reframe-engine.md`](instruments/05-reframe-engine.md)、[`04-second-order.md`](instruments/04-second-order.md) | SEP `feminist-social-epistemology`、`epistemology-social`、`pragmatism`；IEP `epistemic-injustice`；CrossRef / OpenAlex（Fricker `10.1093/acprof:oso/9780198237907.001.0001`、Haslanger `10.1093/acprof:oso/9780199892631.001.0001`、Cappelen `10.1093/oso/9780198814719.001.0001`）；PhilArchive / OpenAlex `"conceptual engineering"` |
 | **C7** | **政治经济学、法哲学与制度理论**<br>Political Economy, Law & Institutional Theory | Karl Polanyi (双向运动与虚拟商品)、Elinor Ostrom (多中心公地治理)、Albert O. Hirschman (退出/呼吁/忠诚)、Katharina Pistor (资本的法典)、Robert Cover (*Nomos* 与叙事)、Amartya Sen (可行能力与比较正义)、Charles Goodhart (指标博弈) | [`02-mediation-trace.md`](instruments/02-mediation-trace.md)、[`03-immanent-break.md`](instruments/03-immanent-break.md)、[`05-reframe-engine.md`](instruments/05-reframe-engine.md) | CrossRef / OpenAlex（按作者与机制关键词检索） |
 | **C8** | **认知科学、AI/复杂性与比较/非西方思想**<br>Cognitive Science, AI/Complexity & Comparative/Non-Western Thought | 具身生成认知 (Varela/Thompson/Rosch)、预测加工、多智能体认识论与 AI 安全（`arXiv:1805.00899` *AI safety via debate*，未经同行评审预印本；`arXiv:2305.19118` *Encouraging Divergent Thinking in Large Language Models through Multi-Agent Debate*，EMNLP 2024 已发表；`arXiv:2509.23055` *Peacemaker or Troublemaker: How Sycophancy Shapes Multi-Agent Debate*，未经同行评审预印本）、龙树/中观（缘起性空反自性——须经门禁一）、庄子（视角转换——须经门禁一）、京都学派（须经门禁一）、后殖民批判 (Spivak/Mbembe) | [`06-electric-monks.md`](instruments/06-electric-monks.md)、[`04-second-order.md`](instruments/04-second-order.md)、[`01-semiotic-unpack.md`](instruments/01-semiotic-unpack.md)、[`05-reframe-engine.md`](instruments/05-reframe-engine.md) | SEP `artificial-intelligence`、`ethics-ai`、`nagarjuna`、`zhuangzi`、`kyoto-school`；IEP `artificial-intelligence`；arXiv (`cs.AI`, `cs.CL`, `cs.CY`, `cs.MA`) |
-| **C∞** | **未列明学科与跨界前沿动态接入**<br>Unlisted Disciplines & Frontier Intake | *完全开放通配域*：生态学（营养级联）、分布式系统（CAP/拜占庭容错）、宪法判例、流行病学、建筑媒介、人类学民族志、文学与电影（如 Douglas Adams 的「电僧」隐喻）、实证统计报告 | 任一具备真实结构杠杆的仪器（`01`–`06`） | 见 2.2 节四步接入法 + Tier 2–4 检索 |
+| **C∞** | **未列明学科与跨界前沿动态接入**<br>Unlisted Disciplines & Frontier Intake | *完全开放通配域*：生态学（营养级联）、分布式系统（CAP/拜占庭容错）、宪法判例、流行病学、建筑媒介、人类学民族志、文学与电影（如 Douglas Adams 的「电子僧侣」隐喻）、实证统计报告 | 任一具备真实结构杠杆的仪器（`01`–`06`） | 见 2.2 节四步接入法 + Tier 2–4 检索 |
 
 ### 2.2 未列明学科动态接入四步法 (4-Step Unlisted Intake Procedure)
 
@@ -102,7 +102,7 @@ ADMIT  <==>  Gate 1 (PASS)  AND  Gate 2 (PASS)  AND  Gate 3 (PASS)
   - [`03-immanent-break.md`](instruments/03-immanent-break.md)：限定否定、二元颠倒与位移、正反馈回路/双重束缚/必备多样性赤字。
   - [`04-second-order.md`](instruments/04-second-order.md)：操作区分与盲区、陈述/陈述行为分裂、四话语拓扑、恋物式否认、边缘症状与认识不公。
   - [`05-reframe-engine.md`](instruments/05-reframe-engine.md)：问题化、改善性概念拆分与工程、分析单位尺度迁移、循环效应压力测试。
-  - [`06-electric-monks.md`](instruments/06-electric-monks.md)：为隔离双电僧提供公理自洽、且明确自承代价与压力边界的强范式引擎。
+  - [`06-electric-monks.md`](instruments/06-electric-monks.md)：为隔离双电子僧侣提供公理自洽、且明确自承代价与压力边界的强范式引擎。
 - **`G2-2` 非冗余解析增量**：必须打开常识尚未说清的结构机制、隐性耦合或概念裂隙，而非给显而易见的感想贴高级标签。
 - **`G2-3` 删除测试（The Deletion Test）**：把草稿中的**思想家姓名、著作名、学术专名全部删去**。若剩余平实中文句子依然构成一道锋利、自洽、能改变讨论走向的结构切口，判定 **`PASS`**；若删去专名后瞬间塌缩为空洞陈词或逻辑断裂，判定 **`FAIL`**。
 
@@ -172,7 +172,7 @@ ADMIT  <==>  Gate 1 (PASS)  AND  Gate 2 (PASS)  AND  Gate 3 (PASS)
 | **`[VERIFIED-QUOTE]`** | `"VERIFIED-QUOTE"` | 逐字原文在**当前会话**经 Tier 1–4 实时读取或本地 `raw/sources/` 直接观测确认 | 精确原文串、`author`、`work`、`year`、已核验 `url`/`doi` 或本地 `raw/` 路径（仅在直接观测到时附节号/页码） | 严禁擅自改字；严禁猜页码；严禁把搜索摘要拼凑升级为直引；离线无本地原件时严禁签发 |
 | **`[VERIFIED-PARAPHRASE]`** | `"VERIFIED-PARAPHRASE"` | 核心论证、机制或实证结论经 Tier 1–4 权威页面或核验元数据确认后，用己语准确转述 | `author`、`work`、`year`、结构化 `note`、可选已核验 `url`/`doi`（若为 Tier 3 未发表预印本须写明 preprint） | 严禁用引号包裹转述内容；严禁把未审预印本洗白为同行评审共识 |
 | **`[MEMORY-CONCEPTUAL]`** | `"MEMORY-CONCEPTUAL"` | 当前会话未做实时核验（离线/沙箱/轻量概念援引），仅凭模型参数记忆调用成熟理论结构 | `author`、概念机制 `note`、透明提示（如「概念性援引，当前会话未实时核验一手文献」） | **零容忍禁令**：严禁出现逐字引号直引、严禁页码、严禁 DOI、严禁 arXiv ID、严禁臆测 URL、严禁无把握年份 |
-| **`[WORKING-ANALOGY]`** | `"WORKING-ANALOGY"` | 跨学科结构同构或文学/科学启发模型（如电僧隐喻、控制论多样性、生态级联） | `author` 或来源领域、`note` 中同时写明**借用的结构同构点**与**类比失效边界** | 严禁伪装为因果实证证明或本质论断言（RL-1） |
+| **`[WORKING-ANALOGY]`** | `"WORKING-ANALOGY"` | 跨学科结构同构或文学/科学启发模型（如电子僧侣隐喻、控制论多样性、生态级联） | `author` 或来源领域、`note` 中同时写明**借用的结构同构点**与**类比失效边界** | 严禁伪装为因果实证证明或本质论断言（RL-1） |
 
 ### 5.2 两层认识论字段严格区分 (`wiki-schema.md` ↔ `sourcing-protocol.md`)
 
@@ -259,7 +259,7 @@ ADMIT  <==>  Gate 1 (PASS)  AND  Gate 2 (PASS)  AND  Gate 3 (PASS)
 - 思辨仪器 3（内在批判与系统反馈）：[`instruments/03-immanent-break.md`](instruments/03-immanent-break.md)
 - 思辨仪器 4（二阶观察与陈述位置）：[`instruments/04-second-order.md`](instruments/04-second-order.md)
 - 思辨仪器 5（问题域重构与概念工程）：[`instruments/05-reframe-engine.md`](instruments/05-reframe-engine.md)
-- 思辨仪器 6（双电僧隔离对撞协议）：[`instruments/06-electric-monks.md`](instruments/06-electric-monks.md)
+- 思辨仪器 6（双电子僧侣隔离对撞协议）：[`instruments/06-electric-monks.md`](instruments/06-electric-monks.md)
 - LLM Wiki 与 Canvas 规范：[`wiki-schema.md`](wiki-schema.md)
 - 伴生交互显影画布模板：[`../templates/dialectical-lens.html`](../templates/dialectical-lens.html)
 - JSON Canvas 1.0 示范画布：[`../demo/sample-dialectica.canvas`](../demo/sample-dialectica.canvas)

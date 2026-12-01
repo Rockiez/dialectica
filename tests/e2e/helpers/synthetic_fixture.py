@@ -21,12 +21,12 @@ from typing import Any, Callable
 
 SYNTHETIC_SKILL_MD = """---
 name: dialectica
-description: "Dialectica 非前现代五阶结构化思辨与辩论教练，采用球童隐形路由与双电僧隔离对撞，拒绝打分判输赢。Non-premodern 5-stage dialectical inquiry coach with zero scoring or win-loss verdicts."
+description: "Dialectica 非前现代五阶结构化思辨与辩论教练，采用球童隐形路由与双电子僧侣隔离对撞，拒绝打分判输赢。Non-premodern 5-stage dialectical inquiry coach with zero scoring or win-loss verdicts."
 license: MIT
 metadata:
   author: "dialectica-project"
   version: "1.0.0"
-  short-description: "Dialectica 非前现代五阶思辨教练，球童隐形路由、双电僧对撞、不打分不判输赢。Non-premodern dialectical skill."
+  short-description: "Dialectica 非前现代五阶思辨教练，球童隐形路由、双电子僧侣对撞、不打分不判输赢。Non-premodern dialectical skill."
 ---
 
 # Dialectica — 非前现代五阶结构化思辨教练
@@ -52,7 +52,7 @@ Dialectica 旨在培养结构化思辨能力而非裁判对错。本技能遵循
 |---|---|---|---|
 | **S1 开场 (Opening)** | 首次抛出命题或直觉判断 | 仪器 01 / 02 | 温和解包关键词与前提，避免压迫感 |
 | **S2 对抗与深化 (Provocation / Sparring)** | 立场清晰并愿意接受钢人质询 | 仪器 02 / 03 | 进行内在对抗与条件化反事实追问 |
-| **S3 僵局与独断循环 (Stuck / Dogmatic Loop)** | 反复兜圈或陷入固定二元站队 | 仪器 06 (双电僧) + 04 | 启动双电僧隔离对撞或二阶观察破局 |
+| **S3 僵局与独断循环 (Stuck / Dogmatic Loop)** | 反复兜圈或陷入固定二元站队 | 仪器 06 (双电子僧侣) + 04 | 启动双电子僧侣隔离对撞或二阶观察破局 |
 | **S4 概念塌缩与困惑 (Conceptual Collapse)** | 原概念失效、讨论失焦 | 仪器 05 (问题域重构) | 重新框定问题域与概念工程切换尺度 |
 | **S5 复盘与反观 (Reflection)** | 阶段性总结或请求可视化沉淀 | 仪器 04 + Wiki + 画布 | 结构诊断、盲区追踪，写入 Wiki 或显影画布 |
 | **S6 刻意练习 (Deliberate Practice)** | 用户请求针对性微练习 (micro-drill) | 按弱项选 1 张仪器卡 | 设计无打分单项思维微练习与盲点反馈 |
@@ -71,19 +71,19 @@ Dialectica 旨在培养结构化思辨能力而非裁判对错。本技能遵循
 - 仅当需内在批判与系统反馈分析时读取：[03-immanent-break.md](references/instruments/03-immanent-break.md)
 - 仅当需二阶观察与陈述位置反观时读取：[04-second-order.md](references/instruments/04-second-order.md)
 - 仅当需问题域重构与概念工程时读取：[05-reframe-engine.md](references/instruments/05-reframe-engine.md)
-- 仅当陷入 S3 僵局需双电僧对撞时读取：[06-electric-monks.md](references/instruments/06-electric-monks.md)
+- 仅当陷入 S3 僵局需双电子僧侣对撞时读取：[06-electric-monks.md](references/instruments/06-electric-monks.md)
 - 仅当引入外部理论或核验引文时读取：[sourcing-protocol.md](references/sourcing-protocol.md)
 - 仅当沉淀跨会话知识库或导出画布时读取：[wiki-schema.md](references/wiki-schema.md)
 - 仅当生成交互式思辨显影画布时读取：[dialectical-lens.html](templates/dialectical-lens.html)
 
 ## 平台适配与优雅降级
 
-在离线、无联网搜索、无子代理或无 Obsidian 环境下自动优雅降级：不中断思辨对话，不编造引文，双电僧降级为单上下文盲协议，知识图谱降级为 Mermaid 与单文件 HTML。
+在离线、无联网搜索、无子代理或无 Obsidian 环境下自动优雅降级：不中断思辨对话，不编造引文，双电子僧侣降级为单上下文盲协议，知识图谱降级为 Mermaid 与单文件 HTML。
 """
 
 SYNTHETIC_OPENAI_YAML = """interface:
   display_name: "Dialectica"
-  short_description: "Dialectica 非前现代五阶结构化思辨教练：球童隐形路由、双电僧隔离对撞、不打分不判输赢。Non-premodern dialectical inquiry skill."
+  short_description: "Dialectica 非前现代五阶结构化思辨教练：球童隐形路由、双电子僧侣隔离对撞、不打分不判输赢。Non-premodern dialectical inquiry skill."
   brand_color: "#B5432A"
   default_prompt: "Use $dialectica to unpack hidden premises, mediations, and tensions without scoring."
 policy:
@@ -344,15 +344,15 @@ load_condition: "当旧二元问题已解体或进入 S4 概念塌缩需要开�
     "06-electric-monks.md": """---
 instrument_id: "I06"
 slug: "06-electric-monks"
-stage_label: "仪器 6 · 双电僧隔离对撞协议"
+stage_label: "仪器 6 · 双电子僧侣隔离对撞协议"
 lens_id: "monks"
 lens_color_hex: "#8C4A27 / #2C4D75"
 canvas_color: "6"
-primary_operation: "非对称范式拆分、双电僧隔离平行推演、非折中对撞提炼不可化约轴与共享隐含前提"
+primary_operation: "非对称范式拆分、双电子僧侣隔离平行推演、非折中对撞提炼不可化约轴与共享隐含前提"
 load_condition: "当对话陷入 S3 僵局、独断循环或需要异质范式深度碰撞时加载"
 ---
 
-# 仪器 6：双电僧隔离对撞协议（Dual Electric Monks）
+# 仪器 6：双电子僧侣隔离对撞协议（Dual Electric Monks）
 
 ## 1. 触发信号 (Trigger Signals)
 当讨论锁死在单一框架内的伪对立或陷入 S3 独断循环时触发。
@@ -360,30 +360,30 @@ load_condition: "当对话陷入 S3 僵局、独断循环或需要异质范式�
 ## 2. 核心操作 (Core Operation)
 严格执行三阶段隔离对撞：
 - **Phase 1 非对称范式拆分（Asymmetric Paradigm Splitting）**：将议题拆分为两个真正异质的理论范式，而非同一功利框架内的正反方（Pro/Con）。
-- **Phase 2 密封隔离平行推演（Hermetically Isolated Parallel Execution）**：电僧甲与电僧乙在互不可见的独立上下文中分别钢人化（steelman）推演。强制**反对其对冲密封（anti-hedging seal）**，严禁出现“另一方面 / on the other hand / 双方都有道理 / 折中”。每位电僧必须完整填写四项槽位：核心论点（`coreThesis`）、钢人推演步骤（`steelmanMoves`）、**明确接受的代价（`acceptedCosts`）**、压力边界（`stressBoundary`）。
+- **Phase 2 密封隔离平行推演（Hermetically Isolated Parallel Execution）**：电子僧侣甲与电子僧侣乙在互不可见的独立上下文中分别钢人化（steelman）推演。强制**反对其对冲密封（anti-hedging seal）**，严禁出现“另一方面 / on the other hand / 双方都有道理 / 折中”。每位电子僧侣必须完整填写四项槽位：核心论点（`coreThesis`）、钢人推演步骤（`steelmanMoves`）、**明确接受的代价（`acceptedCosts`）**、压力边界（`stressBoundary`）。
 - **Phase 3 非折中对撞综合（Non-Compromise Collision）**：主代理汇总双稿，禁止判胜负（RL-2）与 50/50 折中调和（RL-6），提炼**不可化约张力轴（irreducible axes）**、**共享隐含前提（shared hidden premises）**、内在裂缝与重构问题。
 
 ## 3. 反前现代滑落陷阱 (Anti-Premodern Failure Traps)
-- 严禁把双电僧退化为同一框架内的正反方假辩论（same-frame Pro/Con fake debate）。
-- Phase 2 一旦检测到跨电僧对冲污染（contaminated hedging），必须立即驳回并隔离重跑。
-- Phase 3 严禁宣布哪位电僧获胜（RL-2 winner）或把双方搅成 50/50 庸俗折中（RL-6 compromise）。
+- 严禁把双电子僧侣退化为同一框架内的正反方假辩论（same-frame Pro/Con fake debate）。
+- Phase 2 一旦检测到跨电子僧侣对冲污染（contaminated hedging），必须立即驳回并隔离重跑。
+- Phase 3 严禁宣布哪位电子僧侣获胜（RL-2 winner）或把双方搅成 50/50 庸俗折中（RL-6 compromise）。
 
 ## 4. 分步解剖动作 (Step-by-Step Analytical Moves)
 1. **主代理先行读取原则（Codex Main-Agent Reads First）**：主代理必须先自行读取本卡，构造两份自包含密封简报后分别派发，严禁让子代理去读取技能文档。
-2. 独立回收电僧甲、电僧乙四槽位报告并检查是否出现对冲污染。
+2. 独立回收电子僧侣甲、电子僧侣乙四槽位报告并检查是否出现对冲污染。
 3. 执行 Phase 3 对撞提炼不可化约轴、共享隐含前提与新问题。
 
 ## 5. 启发式思辨提问模板 (Guided Socratic & Dialectical Prompts)
-- 这两位电僧各自明确愿意承担哪项不可回避的代价？
-- 在针锋相对的表象之下，电僧甲与电僧乙暗中共享了哪个未经审查的前提？
+- 这两位电子僧侣各自明确愿意承担哪项不可回避的代价？
+- 在针锋相对的表象之下，电子僧侣甲与电子僧侣乙暗中共享了哪个未经审查的前提？
 - Which irreducible tension axis survives even after both paradigms are steelmanned to their limit?
 
 ## 6. 开放思想资源钩子 (Open Intellectual Resource Hooks)
-双电僧的范式来源完全开放、非穷尽（non-exhaustive），按 [sourcing-protocol.md](references/sourcing-protocol.md) 三道门禁动态选取并核验。
+双电子僧侣的范式来源完全开放、非穷尽（non-exhaustive），按 [sourcing-protocol.md](references/sourcing-protocol.md) 三道门禁动态选取并核验。
 
 ## 7. 显影画布与 Wiki 映射协议 (Lens & Wiki Mapping Schema)
 - `dialectica-lens/v1`: `electricMonks` 对象（含 `seedQuestion`、`isolationMode`、`isolationNotice`、`monkA`、`monkB`、`collision`）。
-- `wiki-schema.md`: JSON Canvas 中置于紫色分组 `canvas_color = "6"` 内，电僧甲色标 `#8C4A27`，电僧乙色标 `#2C4D75`。
+- `wiki-schema.md`: JSON Canvas 中置于紫色分组 `canvas_color = "6"` 内，电子僧侣甲色标 `#8C4A27`，电子僧侣乙色标 `#2C4D75`。
 
 ## 8. 平台适配与优雅降级 (Platform Compatibility & Graceful Degradation)
 严格遵循三层优雅降级阶梯：
@@ -517,10 +517,10 @@ tags:
   - `"3"`：L1 符号解包 (`#B5432A`)
   - `"2"`：L2 中介追踪 (`#9A6515`)
   - `"1"`：L3 内在批判/悖论 (`#256B52`)
-  - `"6"`：L4 二阶观察 (`#2B547E`) 与 M6 双电僧分组
+  - `"6"`：L4 二阶观察 (`#2B547E`) 与 M6 双电子僧侣分组
   - `"4"`：L5 问题重构 (`#7A355B`)
   - `"5"`：一手源文本
-  - `"#8C4A27"`（电僧甲）与 `"#2C4D75"`（电僧乙）
+  - `"#8C4A27"`（电子僧侣甲）与 `"#2C4D75"`（电子僧侣乙）
 
 ## 7. 无 Obsidian 环境的优雅降级（No-Obsidian Fallback）
 
@@ -543,7 +543,7 @@ SYNTHETIC_SAMPLE_CANVAS: dict[str, Any] = {
             "width": 1460,
             "height": 760,
             "color": "6",
-            "label": "五阶思辨显影与双电僧对撞总览",
+            "label": "五阶思辨显影与双电子僧侣对撞总览",
         },
         {
             "id": "1000000000000002",
@@ -553,7 +553,7 @@ SYNTHETIC_SAMPLE_CANVAS: dict[str, Any] = {
             "width": 470,
             "height": 660,
             "color": "6",
-            "label": "M6 双电僧隔离对撞区",
+            "label": "M6 双电子僧侣隔离对撞区",
         },
         {
             "id": "1000000000000010",
@@ -624,7 +624,7 @@ SYNTHETIC_SAMPLE_CANVAS: dict[str, Any] = {
             "width": 420,
             "height": 240,
             "color": "#8C4A27",
-            "text": "【电僧甲 · 制度可审计派】\n主张可公开核验的形式规则优于隐蔽裁量，明确接受指标粗糙遗漏情境细微差异的制度代价。",
+            "text": "【电子僧侣甲 · 制度可审计派】\n主张可公开核验的形式规则优于隐蔽裁量，明确接受指标粗糙遗漏情境细微差异的制度代价。",
         },
         {
             "id": "1000000000000017",
@@ -634,7 +634,7 @@ SYNTHETIC_SAMPLE_CANVAS: dict[str, Any] = {
             "width": 420,
             "height": 240,
             "color": "#2C4D75",
-            "text": "【电僧乙 · 境遇中介批判派】\n主张统一指标必然诱发反身性异化与主体扁平化，明确接受持续多元协商的高昂制度摩擦代价。",
+            "text": "【电子僧侣乙 · 境遇中介批判派】\n主张统一指标必然诱发反身性异化与主体扁平化，明确接受持续多元协商的高昂制度摩擦代价。",
         },
     ],
     "edges": [
@@ -780,7 +780,7 @@ def _make_preset(
         "electricMonks": {
             "seedQuestion": monk_seed,
             "isolationMode": "parallel-subagent-isolated",
-            "isolationNotice": "电僧甲与电僧乙在隔离上下文独立推演，互不可见且禁用对冲。",
+            "isolationNotice": "电子僧侣甲与电子僧侣乙在隔离上下文独立推演，互不可见且禁用对冲。",
             "monkA": monk_a,
             "monkB": monk_b,
             "collision": collision,
@@ -820,7 +820,7 @@ def _build_demo_payload() -> dict[str, Any]:
         ],
         monk_seed="AI 安全对齐应当由前沿工程共同体先定标准，还是必须交由多元公共政治协商？",
         monk_a={
-            "name": "电僧甲 · 工程形式安全派",
+            "name": "电子僧侣甲 · 工程形式安全派",
             "paradigm": "可验证形式安全与风险控制",
             "coreThesis": "高能力模型风险具有不可逆性，必须由具备形式验证与红队能力的技术共同体设定刚性安全边界。",
             "steelmanMoves": ["技术机理的失效窗口远快于议会立法周期。", "可复现的评测阈值能提供最低硬约束防线。"],
@@ -828,7 +828,7 @@ def _build_demo_payload() -> dict[str, Any]:
             "stressBoundary": "当安全定义本身涉及不可通约的价值分配时形式验证失效。",
         },
         monk_b={
-            "name": "电僧乙 · 民主可争议治理派",
+            "name": "电子僧侣乙 · 民主可争议治理派",
             "paradigm": "公共理性与制度反身性批判",
             "coreThesis": "所谓价值对齐本质上是政治制宪问题，任何由少数实验室闭门定义的通用价值都会系统性殖民公共生活。",
             "steelmanMoves": ["将不可量化的地方经验纳入持续质疑程序。", "揭露技术中立话语背后的商业与地缘偏向。"],
@@ -875,7 +875,7 @@ def _build_demo_payload() -> dict[str, Any]:
         ],
         monk_seed="现代社会应坚持单轴标准化优绩选拔，还是重构多元分散的分配与承认制度？",
         monk_a={
-            "name": "电僧甲 · 透明程序选拔派",
+            "name": "电子僧侣甲 · 透明程序选拔派",
             "paradigm": "反庇护主义与可核查筛选程序",
             "coreThesis": "尽管标准化选拔存在偏差，但它仍是打破血缘庇护与暗箱人情关系最具约束力的公开标尺。",
             "steelmanMoves": ["匿名统一评分压缩了直接关系寻租空间。", "明确预期使弱势群体拥有可规划的上升路径。"],
@@ -883,7 +883,7 @@ def _build_demo_payload() -> dict[str, Any]:
             "stressBoundary": "当家庭资本能完全垄断备考渠道时反庇护功能失效。",
         },
         monk_b={
-            "name": "电僧乙 · 结构解耦承认派",
+            "name": "电子僧侣乙 · 结构解耦承认派",
             "paradigm": "关系平等与多元领域批判",
             "coreThesis": "将全部尊严与资源押注在单轴优绩阶梯上，必然制造世袭化焦虑与对非市场贡献的结构性贬低。",
             "steelmanMoves": ["将岗位胜任力与基本社会保障彻底脱钩。", "为照护、艺术与公共协作建立独立承认领域。"],
@@ -930,7 +930,7 @@ def _build_demo_payload() -> dict[str, Any]:
         ],
         monk_seed="注意力经济中的沉浸与极化，根源在于个体偏好表达还是平台环境架构干预？",
         monk_a={
-            "name": "电僧甲 · 显露偏好与自主退出派",
+            "name": "电子僧侣甲 · 显露偏好与自主退出派",
             "paradigm": "反家长制与个体选择自主性",
             "coreThesis": "任何由外部权威替公民区分“真偏好”与“假偏好”的做法都极具父权风险，尊重显露选择并强化退出透明才是底线。",
             "steelmanMoves": ["警惕精英以保护注意力为名行内容规训之实。", "通过清晰的时间提醒与一键导出增强个体工具掌控感。"],
@@ -938,7 +938,7 @@ def _build_demo_payload() -> dict[str, Any]:
             "stressBoundary": "当平台形成垄断锁定并针对未成年人神经弱点优化时退出前提失效。",
         },
         monk_b={
-            "name": "电僧乙 · 认知生态与中介治理派",
+            "name": "电子僧侣乙 · 认知生态与中介治理派",
             "paradigm": "技术环境批判与公共生态设计",
             "coreThesis": "当千人工程团队以毫秒级实验重塑界面时，偏好不再是先在的心理事实而是环境产品，必须治理界面装置本身。",
             "steelmanMoves": ["将暗黑模式与无限滚动视为环境污染而非中立表达。", "推动协议解耦与默认按时间线/多元发现排序。"],
@@ -1554,18 +1554,18 @@ SHARED_JS = r"""
     var c = activeCase();
     var em = c && c.electricMonks;
     if (!em || typeof em !== "object") {
-      panel.appendChild(el("p", null, "当前案例尚未运行双电僧隔离对撞（可在完整案例或对话陷入 S3 僵局时生成）。"));
+      panel.appendChild(el("p", null, "当前案例尚未运行双电子僧侣隔离对撞（可在完整案例或对话陷入 S3 僵局时生成）。"));
       return;
     }
 
-    panel.appendChild(el("h2", null, "双电僧隔离对撞（Dual Electric Monks）"));
+    panel.appendChild(el("h2", null, "双电子僧侣隔离对撞（Dual Electric Monks）"));
     if (em.seedQuestion) panel.appendChild(el("p", null, "种子问题：" + em.seedQuestion));
     if (em.isolationNotice) panel.appendChild(el("p", null, "隔离声明：" + em.isolationNotice));
 
     var grid = el("div", { class: "dl-monks-grid" });
     [
-      { key: "monkA", cls: "dl-card dl-monk-a", fallback: "电僧甲" },
-      { key: "monkB", cls: "dl-card dl-monk-b", fallback: "电僧乙" }
+      { key: "monkA", cls: "dl-card dl-monk-a", fallback: "电子僧侣甲" },
+      { key: "monkB", cls: "dl-card dl-monk-b", fallback: "电子僧侣乙" }
     ].forEach(function (cfg) {
       var m = em[cfg.key];
       var card = el("section", { class: cfg.cls });
@@ -1679,7 +1679,7 @@ SHARED_JS = r"""
     lines.push("关联概念：[[" + slug + "]]");
     if (c.electricMonks && c.electricMonks.monkA && c.electricMonks.monkB) {
       lines.push("");
-      lines.push("## 双电僧隔离对撞");
+      lines.push("## 双电子僧侣隔离对撞");
       lines.push("- " + c.electricMonks.monkA.name + "：" + c.electricMonks.monkA.coreThesis);
       lines.push("- " + c.electricMonks.monkB.name + "：" + c.electricMonks.monkB.coreThesis);
     }
@@ -1739,7 +1739,7 @@ SHARED_JS = r"""
         width: 520,
         height: 680,
         color: "6",
-        label: "M6 双电僧隔离对撞"
+        label: "M6 双电子僧侣隔离对撞"
       });
     }
 
@@ -2193,7 +2193,7 @@ def _render_lens_html(title: str, payload: dict[str, Any]) -> str:
   <nav class="dl-nav" aria-label="视图切换" role="tablist">
     <button type="button" role="tab" data-testid="tab-lens" aria-selected="true">思辨显影</button>
     <button type="button" role="tab" data-testid="tab-map" aria-selected="false">张力图谱</button>
-    <button type="button" role="tab" data-testid="tab-monks" aria-selected="false">双电僧对撞</button>
+    <button type="button" role="tab" data-testid="tab-monks" aria-selected="false">双电子僧侣对撞</button>
     <button type="button" role="tab" data-testid="tab-studio" aria-selected="false">创作与导入工作台</button>
   </nav>
 

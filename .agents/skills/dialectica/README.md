@@ -143,6 +143,6 @@ Drop `demo/sample-dialectica.canvas` into any Obsidian vault to inspect Dialecti
 
 1. **Opening Unpacking (`S1`):** `/dialectica` or `$dialectica` — *"有人说「优绩制虽然残酷，但至少是最公平的筛选机制」，帮我拆开看看这里面藏了什么前提。"*
 2. **Immanent Stress-Testing (`S2`):** *"Challenge my claim immanently without scoring: AI alignment is ultimately just a technical optimization problem."*
-3. **Dual Electric Monks Collision (`S3`):** *"这场关于「算法推荐是否剥夺自由意志」的争论陷入僵局了，启动双电僧隔离对撞，不要折中。"*
+3. **Dual Electric Monks Collision (`S3`):** *"这场关于「算法推荐是否剥夺自由意志」的争论陷入僵局了，启动双电子僧侣隔离对撞，不要折中。"*
 4. **Dialectical Lens HTML + Wiki Capture (`S5`):** *"把刚才的讨论整理成 Karpathy LLM Wiki 笔记，并生成一个可交互的思辨显影画布 HTML。"*
 5. **Cross-Session Cloud History Sync (`S5` / `S7`):** *"从我的 Google Drive / Notion 同步拉取之前的思辨谱系和未决裂隙，接着上次聊；复盘完再按 slug 同步回去。"*

@@ -8,7 +8,7 @@
 
 <p>
   <strong>别再让 AI 用「有利有弊、需要平衡」敷衍你。</strong><br/>
-  把你的 Agent 变成<strong>不打分、不端水、不掉书袋</strong>的深度思辨对手——内置<strong>双电僧隔离对撞</strong>、<strong>零 CDN 交互式显影画布</strong>与<strong>跨会话 Karpathy LLM Wiki</strong>。
+  把你的 Agent 变成<strong>不打分、不端水、不掉书袋</strong>的深度思辨对手——内置<strong>双电子僧侣隔离对撞</strong>、<strong>零 CDN 交互式显影画布</strong>与<strong>跨会话 Karpathy LLM Wiki</strong>。
 </p>
 
 <p>
@@ -34,7 +34,7 @@
   </picture>
 </a>
 
-<sub><em>点击图片直接打开零 CDN 交互式显影画布 Demo：内置 3 套哲学/社会议题预设、5 镜重叠高亮、SVG 张力图谱、双电僧对撞面板与一键导出 Wiki / Obsidian Canvas。页面自动跟随 GitHub 深浅主题切换。</em></sub>
+<sub><em>点击图片直接打开零 CDN 交互式显影画布 Demo：内置 3 套哲学/社会议题预设、5 镜重叠高亮、SVG 张力图谱、双电子僧侣对撞面板与一键导出 Wiki / Obsidian Canvas。页面自动跟随 GitHub 深浅主题切换。</em></sub>
 
 </div>
 
@@ -46,7 +46,7 @@
 
 | 普通 LLM（Without Dialectica） | 开启 Dialectica（With Dialectica） |
 | :--- | :--- |
-| *「这个观点很有洞察力！一方面，AI 确实像锤子一样取决于使用者；另一方面，安全工程也很关键。综合来看，我们需要在技术创新与伦理安全之间找到平衡……**（逻辑严谨度：8/10）**」* | **先别急着在「工具」这个词里辩论。**「中立工具」把两件正在互相咬合的事悄悄缝平了：谁定义了训练目标里的「人类偏好」？如果 RLHF 标注指南与商业指标本身就在重塑人们的表达节奏与问题视野，那么所谓「对齐」就不是在给一把中立的锤子装护栏，而是在用工程参数替公共治理拍板。<br><br>**接下来你想往哪边切？**<br>1. **顺着你自己的前提往下推**：如果它真是「中立工具」，为什么需要对齐的恰恰是「价值」而不是「故障率」？<br>2. **直接拉起双电僧隔离对撞**：让「控制论安全工程派」与「技术装置政治派」在互不可见的状态下各自推演到底，把真正无法折中的断裂带撞出来。 |
+| *「这个观点很有洞察力！一方面，AI 确实像锤子一样取决于使用者；另一方面，安全工程也很关键。综合来看，我们需要在技术创新与伦理安全之间找到平衡……**（逻辑严谨度：8/10）**」* | **先别急着在「工具」这个词里辩论。**「中立工具」把两件正在互相咬合的事悄悄缝平了：谁定义了训练目标里的「人类偏好」？如果 RLHF 标注指南与商业指标本身就在重塑人们的表达节奏与问题视野，那么所谓「对齐」就不是在给一把中立的锤子装护栏，而是在用工程参数替公共治理拍板。<br><br>**接下来你想往哪边切？**<br>1. **顺着你自己的前提往下推**：如果它真是「中立工具」，为什么需要对齐的恰恰是「价值」而不是「故障率」？<br>2. **直接拉起双电子僧侣隔离对撞**：让「控制论安全工程派」与「技术装置政治派」在互不可见的状态下各自推演到底，把真正无法折中的断裂带撞出来。 |
 
 整段对话**一个哲学家名字都没掉**，背后却已经静默完成了「符号解包 + 中介追踪 + 内在批判」的第一刀，并把思考主动权完整交还给你。
 
@@ -80,25 +80,25 @@ flowchart LR
     U["你的论点、僵局<br/>或复盘请求"] --> C{"球童隐形路由<br/>(S1 – S7)"}
     C -->|"S1 开场立题"| I1["01 符号语用解包<br/>02 条件中介追踪"]
     C -->|"S2 对抗追问"| I3["03 内在批判<br/>(前提自撞)"]
-    C -->|"S3 僵局死循环"| I6["06 双电僧隔离对撞<br/>(互盲平行钢化)"]
+    C -->|"S3 僵局死循环"| I6["06 双电子僧侣隔离对撞<br/>(互盲平行钢化)"]
     C -->|"S4 概念塌缩"| I5["05 问题域重构<br/>(概念工程)"]
     C -->|"S5 / S7 复盘与延续"| W["04 二阶观察 +<br/>显影画布 · Wiki · 云同步"]
 ```
 
-### 2. 双电僧隔离对撞（Dual Electric Monks）——专破多 Agent 谄媚坍缩
+### 2. 双电子僧侣隔离对撞（Dual Electric Monks）——专破多 Agent 谄媚坍缩
 
 普通「让 AI 左右互搏」存在两类已有论文实证的失效：单上下文自我反思会迅速陷入「思想退化」（*Degeneration-of-Thought*, Liang et al., EMNLP 2024）；而能让辩手互看草稿的多智能体辩论，则会因「智能体间谄媚」迅速坍缩成温吞的过早共识（*Inter-Agent Sycophancy*, Yao et al., 2025）。
 
-Dialectica 的**仪器 6** 将道格拉斯·亚当斯的「电动僧侣」反讽改造为三阶段隔离对撞引擎：
+Dialectica 的**仪器 6** 将道格拉斯·亚当斯的「电子僧侣」反讽改造为三阶段隔离对撞引擎：
 1. **非对称范式切分**：把中性原题拆成两套真正不可通约的底层范式（绝非同一把尺子里的正方 vs. 反方）。
-2. **密闭隔离平行推演**：电僧甲（Monk A）与电僧乙（Monk B）在**物理零交叉可见性**与硬性**反骑墙封印**下各自推演到极致，必须明码标价认领自身立场的「明确接受代价」。
+2. **密闭隔离平行推演**：电子僧侣甲（Monk A）与电子僧侣乙（Monk B）在**物理零交叉可见性**与硬性**反骑墙封印**下各自推演到极致，必须明码标价认领自身立场的「明确接受代价」。
 3. **无折中结构对撞**：主 Agent 收齐两份密闭稿件后正面碰撞，只输出**不可化约冲突轴**、**双方暗中共享的隐蔽前提**与**重构后的开放问题**——零投票、零打分、零端水。
 
 <a href="https://rockiez.github.io/dialectica/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/electric-monks-dark.png">
     <source media="(prefers-color-scheme: light)" srcset="assets/electric-monks-light.png">
-    <img alt="Dialectica 双电僧隔离对撞面板——电僧甲与电僧乙密闭并行推演" src="assets/electric-monks-light.png" width="100%">
+    <img alt="Dialectica 双电子僧侣隔离对撞面板——电子僧侣甲与电子僧侣乙密闭并行推演" src="assets/electric-monks-light.png" width="100%">
   </picture>
 </a>
 
@@ -106,7 +106,7 @@ Dialectica 的**仪器 6** 将道格拉斯·亚当斯的「电动僧侣」反讽
 
 ### 3. 交互式显影画布 + Karpathy LLM Wiki + 跨会话云端谱系同步
 
-- **100% 零 CDN 交互式显影画布（Dialectical Lens HTML）**：生成独立单文件 `.html`（在 Antigravity 侧栏直接渲染，或在任意浏览器离线双击即开），支持 5 镜矿物颜料重叠高亮、交互式内联 SVG 张力图谱、双电僧面板、自定义文本/JSON 工坊，以及一键导出 Wiki `.md` 与 Obsidian `.canvas`。
+- **100% 零 CDN 交互式显影画布（Dialectical Lens HTML）**：生成独立单文件 `.html`（在 Antigravity 侧栏直接渲染，或在任意浏览器离线双击即开），支持 5 镜矿物颜料重叠高亮、交互式内联 SVG 张力图谱、双电子僧侣面板、自定义文本/JSON 工坊，以及一键导出 Wiki `.md` 与 Obsidian `.canvas`。
 - **非前现代 Karpathy LLM Wiki 与 Obsidian JSON Canvas 1.0**：严格遵循 `raw/` 只读不可变 + `wiki/` 由 LLM 持续编译复利（`wiki/index.md` 索引 + 可 `grep` 的只追加 `wiki/log.md`），并把悬而未决的内在矛盾提升为一等公民目录 **`wiki/aporias/`**（严禁社区变体里的量化置信度打分），原生导出符合 Spec 1.0 的 Obsidian 画布（[sample-dialectica.canvas](dialectica/demo/sample-dialectica.canvas)）。
 - **跨会话个人思辨谱系与云端自动适配**：自动探测当前 Harness 已连接的 **Google Drive**、**Notion** 或 **Git / 本地 Obsidian Vault**，维护非量化的个人思维演化档案（`wiki/profile.md`）。当你在不同时间对同一 `slug` 议题出现立场迁移或认知冲突时，**绝不静默覆盖旧观点**，而是保留时间轨迹并把跨期张力显影至 `wiki/aporias/`。
 
@@ -191,8 +191,8 @@ cp -R dialectica ~/.claude/skills/dialectica
 1. 拆开偷渡了前提的常见论断：
    /dialectica 有人说「优绩制虽然残酷，但至少是最公平的筛选机制」，帮我拆开看看这里面藏了什么前提，别打分也别端水。
 
-2. 用双电僧撞开争论僵局：
-   关于「算法推荐到底在赋能还是驯化人的自由意志」，启动双电僧隔离对撞，不要折中。
+2. 用双电子僧侣撞开争论僵局：
+   关于「算法推荐到底在赋能还是驯化人的自由意志」，启动双电子僧侣隔离对撞，不要折中。
 
 3. 复盘沉淀为显影画布与持久化知识库：
    把刚才的讨论整理成 Karpathy LLM Wiki，同步到我的 Notion / Google Drive，并生成交互式思辨显影画布 HTML。
@@ -227,7 +227,7 @@ dialectica/
 │   │   ├── 03-immanent-break.md              # 仪器 03：内在批判与系统反馈
 │   │   ├── 04-second-order.md                # 仪器 04：二阶观察与陈述位置
 │   │   ├── 05-reframe-engine.md              # 仪器 05：问题域重构与概念工程
-│   │   └── 06-electric-monks.md              # 仪器 06：双电僧隔离对撞协议
+│   │   └── 06-electric-monks.md              # 仪器 06：双电子僧侣隔离对撞协议
 │   ├── sourcing-protocol.md                  # 开放思想溯源协议（3 道准入闸门 + 4 级认识论标签）
 │   └── wiki-schema.md                        # Karpathy LLM Wiki、跨会话云端同步 (§9) 与 Canvas 1.0
 ├── templates/dialectical-lens.html           # 零 CDN 交互式思辨显影画布模板

@@ -46,7 +46,7 @@ def _minimal_valid_skill(
 def _minimal_openai_yaml(
     *,
     display_name: str = "Dialectica",
-    short_description: str = "Dialectica 非前现代五阶结构化思辨与辩论教练，球童隐形路由与双电僧隔离对撞，不打分不判输赢。Non-premodern dialectical skill.",
+    short_description: str = "Dialectica 非前现代五阶结构化思辨与辩论教练，球童隐形路由与双电子僧侣隔离对撞，不打分不判输赢。Non-premodern dialectical skill.",
     brand_color: str = "#B5432A",
     default_prompt: str = "Use $dialectica to run a non-premodern dialectical analysis.",
     allow_implicit: str = "true",
@@ -332,7 +332,7 @@ class TestTier2KernelBoundaries(unittest.TestCase):
         _, text = read_utf8_no_bom(self.paths.skill_md)
         s3_block = _extract_state_blocks(text, r"\bS3\b|僵局|独断循环|stuck")
         self.assertTrue(s3_block.strip(), "SKILL.md missing S3 / stuck-loop block")
-        self.assertRegex(s3_block, r"(?i)06|I06|electric-monks|电僧|04|I04|second-order|二阶")
+        self.assertRegex(s3_block, r"(?i)06|I06|electric-monks|电子僧侣|04|I04|second-order|二阶")
 
     def test_f03_boundary_collapse_routes_to_reframe_engine(self) -> None:
         _, text = read_utf8_no_bom(self.paths.skill_md)

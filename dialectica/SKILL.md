@@ -1,6 +1,6 @@
 ---
 name: dialectica
-description: "Non-premodern dialectical thinking coach (非前现代思辨教练). Use to stress-test claims, unpack loaded concepts, trace technical/historical mediations, run immanent critique, second-order observation, problematization, Dual Electric Monks collision, Dialectical Lens HTML, or LLM Wiki/Canvas synthesis (思辨训练、概念解包、中介追踪、内在批判、二阶观察、问题域重构、双电僧对撞、显影画布与知识库). Do not use for debate scoring, rubrics, or win/loss verdicts (不打分不判输赢)."
+description: "Non-premodern dialectical thinking coach (非前现代思辨教练). Use to stress-test claims, unpack loaded concepts, trace technical/historical mediations, run immanent critique, second-order observation, problematization, Dual Electric Monks collision, Dialectical Lens HTML, or LLM Wiki/Canvas synthesis (思辨训练、概念解包、中介追踪、内在批判、二阶观察、问题域重构、双电子僧侣对撞、显影画布与知识库). Do not use for debate scoring, rubrics, or win/loss verdicts (不打分不判输赢)."
 license: MIT
 metadata:
   author: "Dialectica"
@@ -65,7 +65,7 @@ Load instrument cards **on demand** via direct 1-hop relative links from the ski
 | **03 内在批判与系统反馈** | Adopt a claim's own standard to drive determinate negation (self-collision), dissolve A-vs-B binaries via shared premises, and trace feedback loops / double binds / variety deficits. | Adversarial sparring, rigid binaries, or backfiring prescriptions: [03-immanent-break.md](references/instruments/03-immanent-break.md) |
 | **04 二阶观察与陈述位置** | Observe the observer's distinction and blind spot; split enunciated content from enunciative seat/discourse; detect cynical disavowal ("I know, yet still...") and marginal symptoms. | "Objective/neutral" pedestals, blind spots, or reflection: [04-second-order.md](references/instruments/04-second-order.md) |
 | **05 问题域重构与概念工程** | Pivot from rigged questions to problematization; split/engineer overloaded concepts, shift the unit of analysis, and flag the new frame's own blind spot. | Exhausted binaries, disorientation, or deadlocked trade-offs: [05-reframe-engine.md](references/instruments/05-reframe-engine.md) |
-| **06 双电僧隔离对撞** | Split a neutral seed across two incompatible paradigms (never pro/con in one frame), run hermetically isolated steelmen owning accepted costs, then collide for irreducible axes & shared premises. | Deep paradigm deadlock, sycophancy risk, or explicit collision request: [06-electric-monks.md](references/instruments/06-electric-monks.md) |
+| **06 双电子僧侣隔离对撞** | Split a neutral seed across two incompatible paradigms (never pro/con in one frame), run hermetically isolated steelmen owning accepted costs, then collide for irreducible axes & shared premises. | Deep paradigm deadlock, sycophancy risk, or explicit collision request: [06-electric-monks.md](references/instruments/06-electric-monks.md) |
 
 ## 4. Caddie Invisible Routing (`球童隐形路由`)
 

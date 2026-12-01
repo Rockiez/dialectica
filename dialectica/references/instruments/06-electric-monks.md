@@ -1,21 +1,21 @@
 ---
 instrument_id: "I06"
 slug: "06-electric-monks"
-stage_label: "仪器 6 · 双电僧隔离对撞协议 (Dual Electric Monks Isolated Collision Protocol)"
+stage_label: "仪器 6 · 双电子僧侣隔离对撞协议 (Dual Electric Monks Isolated Collision Protocol)"
 lens_id: "monks"
 lens_color_hex: "#8C4A27" # Monk A (#8C4A27 Burnished Bronze) | Monk B (#2C4D75 Deep Cobalt)
 canvas_color: "6"
 primary_operation: "将争论拆分为两套真正不兼容的底层范式，在密闭隔离与反骑墙封印下并行强钢化推演，最后执行无打分、无裁决、无折中的结构对撞"
-load_condition: "僵局与教条循环（S3）、正反平面极化、高 RLHF 骑墙平滑风险、刻意练习（S6），或用户显式请求启动双电僧深度对撞时加载"
+load_condition: "僵局与教条循环（S3）、正反平面极化、高 RLHF 骑墙平滑风险、刻意练习（S6），或用户显式请求启动双电子僧侣深度对撞时加载"
 ---
 
-# 仪器 6 · 双电僧隔离对撞协议 (Dual Electric Monks Isolated Collision Protocol)
+# 仪器 6 · 双电子僧侣隔离对撞协议 (Dual Electric Monks Isolated Collision Protocol)
 
 ## 1. 触发信号 (Trigger Signals)
 
 ### 球童隐形路由位置 (Caddie Routing Position)
 
-- **首选状态**：`S3`（僵局与教条循环 / Stuck or Dogmatic Loop），当单声部对话开始打转或滑向礼貌骑墙时，主动提议启动隔离对撞；亦可通过用户显式指令（「启动双电僧」「双电僧对撞」「隔离深度对抗推演」「Run Dual Electric Monks」）直接激活，并在 `S6`（刻意练习）中用于高强度范式压力测试。
+- **首选状态**：`S3`（僵局与教条循环 / Stuck or Dogmatic Loop），当单声部对话开始打转或滑向礼貌骑墙时，主动提议启动隔离对撞；亦可通过用户显式指令（「启动双电子僧侣」「双电子僧侣对撞」「隔离深度对抗推演」「Run Dual Electric Monks」）直接激活，并在 `S6`（刻意练习）中用于高强度范式压力测试。
 
 ### 五类文本与语用触发信号
 
@@ -32,18 +32,18 @@ load_condition: "僵局与教条循环（S3）、正反平面极化、高 RLHF �
 ### 文学反讽谱系与多智能体 LLM 实证根基
 
 1. **文学反讽反转——道格拉斯·亚当斯（Douglas Adams, *Dirk Gently's Holistic Detective Agency*, 1987，`[WORKING-ANALOGY]`）**：
-   - 原著中的「电动僧侣（Electric Monk）」是一台替主人代劳「相信荒谬事物」的省力家电。Dialectica 将这则讽刺彻底反转为一台高强度思辨引擎：不是把思考外包给机器，而是派出**两位彼此完全隔绝的电僧**，各自在**最高思想钢化强度（maximum intellectual steelmanning）**下彻底栖居于一套不兼容的底层范式之中，把礼貌单声部文章永远会磨平的结构断裂赤裸撞出来。
+   - 原著中的「电子僧侣（Electric Monk）」是一台替主人代劳「相信荒谬事物」的省力家电。Dialectica 将这则讽刺彻底反转为一台高强度思辨引擎：不是把思考外包给机器，而是派出**两位彼此完全隔绝的电子僧侣**，各自在**最高思想钢化强度（maximum intellectual steelmanning）**下彻底栖居于一套不兼容的底层范式之中，把礼貌单声部文章永远会磨平的结构断裂赤裸撞出来。
 2. **对抗式深层缺陷暴露——去除法庭裁判的改造（Irving, Christiano & Amodei, *"AI safety via debate"*, `arXiv:1805.00899`, 2018, arXiv preprint — unrefereed）**：
    - 该预印本研究展示了对抗辩论如何在复杂问题中把单次作答容易掩盖的深层薄弱环节推上台面。Dialectica 吸收其「对抗显影」机制，同时做出一项**根本性非前现代改造**：彻底拆除零和法庭裁判、分数统计与胜负判官（严格遵守 RL-2）。
 3. **攻克单上下文「思想退化」（Degeneration-of-Thought, DoT — Liang et al., *"Encouraging Divergent Thinking in Large Language Models through Multi-Agent Debate"*, EMNLP 2024, `DOI:10.18653/v1/2024.emnlp-main.992`, `arXiv:2305.19118`）**：
-   - 实证表明，单个 LLM 一旦在上下文中对某个初始立场建立起置信度，后续自我反思就会陷入 DoT 停滞，即使犯错也难以生成真正分叉的新思路。因此两位电僧必须在独立上下文中从零构造，严禁共享对话历史锚点。
+   - 实证表明，单个 LLM 一旦在上下文中对某个初始立场建立起置信度，后续自我反思就会陷入 DoT 停滞，即使犯错也难以生成真正分叉的新思路。因此两位电子僧侣必须在独立上下文中从零构造，严禁共享对话历史锚点。
 4. **攻克多智能体「互捧谄媚」与过早共识坍缩（Inter-Agent Sycophancy — Yao et al., *"Peacemaker or Troublemaker: How Sycophancy Shapes Multi-Agent Debate"*, `arXiv:2509.23055`, 2025, arXiv preprint — unrefereed）**：
-   - 实证研究表明，一旦多智能体辩论系统中的辩手能够看到彼此的输出，**智能体间谄媚（inter-agent sycophancy）**就会把富有生产力的分歧迅速压缩成**过早共识（disagreement collapse）**，甚至低于单智能体基线。因此本协议在第二阶段实施**彻底密闭隔离（zero cross-visibility）**与硬性**反骑墙封印（Anti-Hedging Seal）**，绝不允许两位电僧在起草阶段互看草稿或互相礼貌致意。
+   - 实证研究表明，一旦多智能体辩论系统中的辩手能够看到彼此的输出，**智能体间谄媚（inter-agent sycophancy）**就会把富有生产力的分歧迅速压缩成**过早共识（disagreement collapse）**，甚至低于单智能体基线。因此本协议在第二阶段实施**彻底密闭隔离（zero cross-visibility）**与硬性**反骑墙封印（Anti-Hedging Seal）**，绝不允许两位电子僧侣在起草阶段互看草稿或互相礼貌致意。
 
 ### 三阶段结构总览（3 Strict Phases）
 
 - **第一阶段 · 非对称范式切分（Phase 1: Asymmetric Paradigm Splitting）**：主代理提炼中性 `seed_problem`，构造两套在本体单元、有效判准或时间尺度上真正不可通约的范式（绝非同一框架下的正方/反方）。
-- **第二阶段 · 密闭隔离并行推演（Phase 2: Hermetically Isolated Parallel Execution）**：电僧甲（Monk A，`#8C4A27`）与电僧乙（Monk B，`#2C4D75`）在零交叉可见性下并行起草，强制填满 **4 项固定槽位**（`Core Thesis`、`Steelman Moves` / `Steelman Analytical Chain`、`Explicitly Accepted Costs`、`Self-Identified Stress Boundary`），受硬性反骑墙封印约束。
+- **第二阶段 · 密闭隔离并行推演（Phase 2: Hermetically Isolated Parallel Execution）**：电子僧侣甲（Monk A，`#8C4A27`）与电子僧侣乙（Monk B，`#2C4D75`）在零交叉可见性下并行起草，强制填满 **4 项固定槽位**（`Core Thesis`、`Steelman Moves` / `Steelman Analytical Chain`、`Explicitly Accepted Costs`、`Self-Identified Stress Boundary`），受硬性反骑墙封印约束。
 - **第三阶段 · 无折中结构对撞（Phase 3: Non-Compromise Collision）**：主代理收齐两份密闭稿件后执行结构对撞，输出 **4 项强制综合成果**（`Irreducible Axes of Incompatibility`、`Shared Hidden Premises`、`Cross-Immanent Fractures`、`Reframed Open Questions` → 转交 [`references/instruments/05-reframe-engine.md`](./05-reframe-engine.md)），**严禁任何量化打分、严禁胜负宣判、严禁 50/50 庸俗折中**。
 
 ## 3. 反前现代滑落陷阱 (Anti-Premodern Failure Traps)
@@ -52,22 +52,22 @@ load_condition: "僵局与教条循环（S3）、正反平面极化、高 RLHF �
 
 ### 陷阱 6A · 同框正反假辩论（Fake Debate: Same Frame, Opposite Polarity）
 
-- **Bad / Pre-Modern Relapse:** 「电僧甲论证『AI 会大幅提升生产率与 GDP 增长』；电僧乙论证『AI 会取代大量岗位并拖累宏观就业与消费』。」（两者其实都在同一套功利主义成本-收益账本里算加减法！）
-- **Sharp / Non-Premodern Cut:** 「电僧甲彻底栖居于『控制论-工具优化范式』（把对齐界定为形式化奖励函数规约与可扩展风险控制工程）；电僧乙彻底栖居于『技术共同个体化与制度装置范式』（把 AI 视为重塑人类注意力、外置记忆与主体生成条件的技术环境）。两者连『问题究竟发生在哪一层』和『什么算成功』都根本不可通约。」
+- **Bad / Pre-Modern Relapse:** 「电子僧侣甲论证『AI 会大幅提升生产率与 GDP 增长』；电子僧侣乙论证『AI 会取代大量岗位并拖累宏观就业与消费』。」（两者其实都在同一套功利主义成本-收益账本里算加减法！）
+- **Sharp / Non-Premodern Cut:** 「电子僧侣甲彻底栖居于『控制论-工具优化范式』（把对齐界定为形式化奖励函数规约与可扩展风险控制工程）；电子僧侣乙彻底栖居于『技术共同个体化与制度装置范式』（把 AI 视为重塑人类注意力、外置记忆与主体生成条件的技术环境）。两者连『问题究竟发生在哪一层』和『什么算成功』都根本不可通约。」
 
 ### 陷阱 6B · 第二阶段隔离失守与礼貌骑墙（Phase 2 Contamination & Sycophantic Hedging）
 
-- **Bad / Pre-Modern Relapse:** 「（电僧甲草稿末尾）不过，另一方面我们也不得不承认，另一种强调人文体验的观点同样很有道理，因此最终还是应该在效率与人文之间寻求平衡。」
-- **Sharp / Non-Premodern Cut:** 「电僧甲全程 100% 站稳自身范式，绝口不提也不暗示存在另一位电僧，并在 `Explicitly Accepted Costs` 槽位里坦然认领自身立场的尖锐代价（例如：『是的，把价值指标形式化必然压扁不可测量的文化模糊性——我们明码标价地接受这一代价，因为未形式化的直觉在超大规模部署中必然失效』）。凡出现骑墙词句的草稿一律作废重跑，绝不带病进入第三阶段。」
+- **Bad / Pre-Modern Relapse:** 「（电子僧侣甲草稿末尾）不过，另一方面我们也不得不承认，另一种强调人文体验的观点同样很有道理，因此最终还是应该在效率与人文之间寻求平衡。」
+- **Sharp / Non-Premodern Cut:** 「电子僧侣甲全程 100% 站稳自身范式，绝口不提也不暗示存在另一位电子僧侣，并在 `Explicitly Accepted Costs` 槽位里坦然认领自身立场的尖锐代价（例如：『是的，把价值指标形式化必然压扁不可测量的文化模糊性——我们明码标价地接受这一代价，因为未形式化的直觉在超大规模部署中必然失效』）。凡出现骑墙词句的草稿一律作废重跑，绝不带病进入第三阶段。」
 
 ### 陷阱 6C · 第三阶段法庭裁判与量化打分（Phase 3 Courtroom Verdict / Numeric Scoring，复发 RL-2）
 
-- **Bad / Pre-Modern Relapse:** 「综合两份陈述，电僧乙在逻辑深度上得 9/10，高于电僧甲的 7.5/10，因此电僧乙的范式在这场辩论中胜出。」
+- **Bad / Pre-Modern Relapse:** 「综合两份陈述，电子僧侣乙在逻辑深度上得 9/10，高于电子僧侣甲的 7.5/10，因此电子僧侣乙的范式在这场辩论中胜出。」
 - **Sharp / Non-Premodern Cut:** 「零打分、零排名、零胜负裁决。第三阶段只做结构显影：精准定位在哪几条不可化约冲突轴上优化甲的目标必然摧毁乙的前提条件，揭开甲乙吵得不可开交时却**共同默默接受的隐藏前提**，并提取双方的交叉内在裂口。」
 
 ### 陷阱 6D · 第三阶段庸俗 50/50 折中和稀泥（Phase 3 Vulgar Compromise，复发 RL-6）
 
-- **Bad / Pre-Modern Relapse:** 「两位电僧各自看到了问题的重要一面，最佳策略是将电僧甲的工程效率与电僧乙的人文反思有机结合，在两者之间找到中间平衡点。」
+- **Bad / Pre-Modern Relapse:** 「两位电子僧侣各自看到了问题的重要一面，最佳策略是将电子僧侣甲的工程效率与电子僧侣乙的人文反思有机结合，在两者之间找到中间平衡点。」
 - **Sharp / Non-Premodern Cut:** 「拒绝温吞拼盘：明确论证**为什么**甲的实时形式化优化机制与乙的开放式意义协商空间在当前架构下无法被直接『有机结合』，并把这道不可折中的结构死锁锻造为 2–3 个高张力重构问题，直接移交 [`references/instruments/05-reframe-engine.md`](./05-reframe-engine.md)（仪器 05）。」
 
 ## 4. 分步解剖动作 (Step-by-Step Analytical Moves)
@@ -78,25 +78,25 @@ load_condition: "僵局与教条循环（S3）、正反平面极化、高 RLHF �
 
 1. **提炼去偏中性种子问题（Distill Neutral `seed_problem`）**：剥离原表述中的诱导性形容词、修辞陷阱与道德定调，将其压缩为 2–4 句冷静准确的描述性问题内核。
 2. **构建两套不可通约范式并执行非对称核检（Select Two Incompatible Paradigms & Verify Asymmetry）**：核查 `Paradigm A` 与 `Paradigm B` 是否在至少两个维度上根本分叉——**分析的本体单元**（个体 / 算法 / 制度装置 / 关系网络）、**合法性判准**（最优收敛 / 历史可争议性 / 系统多样性）或**时间与空间尺度**。若双方使用同一套衡量尺子，立即作废并重新切分。
-3. **封装两份彼此绝密的任务简报（Seal Two Self-Contained Worker Briefs）**：每份简报**只包含**四项内容：（i）中性 `seed_problem`；（ii）分派给该电僧的单一范式公理与推理视角；（iii）下文 4 项强制输出槽位规范；（iv）硬性反骑墙封印。**严禁向电僧甲透露电僧乙的名称、范式、提纲或存在，反之亦然。**
+3. **封装两份彼此绝密的任务简报（Seal Two Self-Contained Worker Briefs）**：每份简报**只包含**四项内容：（i）中性 `seed_problem`；（ii）分派给该电子僧侣的单一范式公理与推理视角；（iii）下文 4 项强制输出槽位规范；（iv）硬性反骑墙封印。**严禁向电子僧侣甲透露电子僧侣乙的名称、范式、提纲或存在，反之亦然。**
 
 ### 第二阶段：密闭隔离并行推演（Phase 2: Hermetically Isolated Parallel Execution）
 
-4. **按平台降级阶梯并行派发（Dispatch in Parallel per §8 Degradation Ladder）**：优先使用原生隔离并行子代理（Tier 1），受限时按序降级至隔离 CLI/子进程（Tier 2）或单上下文盲测隔离协议（Tier 3）。确保两位电僧在完成各自起草前**零交叉可见性（zero cross-visibility）**。
+4. **按平台降级阶梯并行派发（Dispatch in Parallel per §8 Degradation Ladder）**：优先使用原生隔离并行子代理（Tier 1），受限时按序降级至隔离 CLI/子进程（Tier 2）或单上下文盲测隔离协议（Tier 3）。确保两位电子僧侣在完成各自起草前**零交叉可见性（zero cross-visibility）**。
 5. **强制填满 4 项硬性输出槽位（Enforce All 4 Mandatory Monk Output Slots）**：
    - **槽位 1 · `Core Thesis`（`coreThesis` / 核心论点）**：毫无遮掩、最高清晰度地陈述本范式对 `seed_problem` 的核心判断。
    - **槽位 2 · `Steelman Moves` / `Steelman Analytical Chain`（`steelmanMoves[]` / 强钢化论证链）**：3–4 步锐利、严密的结构推进动作，拿出本范式最具穿透力的推理武器（严禁喊口号或打稻草人）。
    - **槽位 3 · `Explicitly Accepted Costs`（`acceptedCosts[]` / 明确承担的代价）**：2–3 项真实而令人不安的制度/认知代价，本范式**明码标价地公开认领**它作为保持逻辑自洽的必要价格（彻底免疫乌托邦空想）。
    - **槽位 4 · `Self-Identified Stress Boundary`（`stressBoundary` / 自承张力边界）**：由该范式自己坦承的内部极限条件——在哪一类具体边界情形下，本范式自身的分析装置会出现紧绷或未解异常。
-6. **执行反骑墙封印与污染质检（Anti-Hedging Seal & Contamination Gate）**：主代理在拆封合并前逐份审核两篇草稿——对照 §8 的**双语禁用桥接词表（Forbidden Bridge Phrases）**核检，若任何一份草稿出现跨边致意、软化找平衡或提前妥协，**立即作废并单独重跑该电僧**。
+6. **执行反骑墙封印与污染质检（Anti-Hedging Seal & Contamination Gate）**：主代理在拆封合并前逐份审核两篇草稿——对照 §8 的**双语禁用桥接词表（Forbidden Bridge Phrases）**核检，若任何一份草稿出现跨边致意、软化找平衡或提前妥协，**立即作废并单独重跑该电子僧侣**。
 
 ### 第三阶段：无折中结构对撞（Phase 3: Non-Compromise Collision — 主代理综合）
 
 7. **锁定三项硬性禁令（Lock the 3 Hard Prohibitions）**：开始综合前自我锁定——**零量化打分（ZERO numeric scores）**、**零胜负裁决（ZERO winner/loser verdicts）**、**零 50/50 折中（ZERO 50/50 compromise）**。
 8. **提取 `Irreducible Axes of Incompatibility`（`irreducibleAxes[]` / 不可化约冲突轴）**：逐条标明每条冲突轴（`axis`、`monkAPull`、`monkBPull`），精确展示为何把甲的目标优化到极致必然结构性地瓦解乙的存在前提。
-9. **掘出 `Shared Hidden Premises`（`sharedHiddenPremises[]` / 双方共同隐藏前提）**：挑出两位针锋相对的电僧在激烈交锋时却**同时悄悄默认、连提都没提**的 2–3 条共同底板（例如共同默认中心化治理主体、共同默认稳定不变的个体理性、或共同忽略特定历史中介）。
-10. **映射 `Cross-Immanent Fractures`（`immanentFractures[]` / 交叉内在裂口）**：展示电僧甲最锐利的一刀如何精准击穿电僧乙**自身前提内部**的薄弱处（以及反向亦然），而非用外部标准互相贴标签。
-11. **凝练 `Reframed Open Questions`（`reframedQuestions[]` / 重构开放问题）并移交仪器 05**：基于上述冲突轴与共同隐藏前提，提炼 2–3 个**两位电僧各自单独推演时根本提不出来**的高电压开放问题，无缝交接给 [`references/instruments/05-reframe-engine.md`](./05-reframe-engine.md)（仪器 05）。
+9. **掘出 `Shared Hidden Premises`（`sharedHiddenPremises[]` / 双方共同隐藏前提）**：挑出两位针锋相对的电子僧侣在激烈交锋时却**同时悄悄默认、连提都没提**的 2–3 条共同底板（例如共同默认中心化治理主体、共同默认稳定不变的个体理性、或共同忽略特定历史中介）。
+10. **映射 `Cross-Immanent Fractures`（`immanentFractures[]` / 交叉内在裂口）**：展示电子僧侣甲最锐利的一刀如何精准击穿电子僧侣乙**自身前提内部**的薄弱处（以及反向亦然），而非用外部标准互相贴标签。
+11. **凝练 `Reframed Open Questions`（`reframedQuestions[]` / 重构开放问题）并移交仪器 05**：基于上述冲突轴与共同隐藏前提，提炼 2–3 个**两位电子僧侣各自单独推演时根本提不出来**的高电压开放问题，无缝交接给 [`references/instruments/05-reframe-engine.md`](./05-reframe-engine.md)（仪器 05）。
 12. **透明标注隔离层级（Emit Honest Isolation Provenance）**：无论是在对话正文、HTML 显影画布还是 Wiki 笔记中，如实标出本次执行处于 Tier 1、Tier 2 还是 Tier 3（Tier 3 必须显式带有 `[Degraded: Single-Context Simulation]` 标识）。
 
 ## 5. 启发式思辨提问模板 (Guided Socratic & Dialectical Prompts)
@@ -113,7 +113,7 @@ load_condition: "僵局与教条循环（S3）、正反平面极化、高 RLHF �
    - **ZH:** 看看这两条拉扯轴：一边越成功，另一边赖以运转的前提就越会被挤干。为什么这里没法用「各取一半」的折中方案糊过去？
    - **EN:** Look at these axes of tension where one paradigm's full success directly drains the other's operating ground—why does a "split the difference" compromise collapse here?
 4. **挖掘共同隐藏前提 (Mining Shared Hidden Premises)**
-   - **ZH:** 往往比两位电僧吵得最凶之处更有价值的，是他们**吵架时共同默认、提都没提的前提**——如果我们把那块共同底板抽掉，原来的争论会变成一道什么样的新问题？
+   - **ZH:** 往往比两位电子僧侣吵得最凶之处更有价值的，是他们**吵架时共同默认、提都没提的前提**——如果我们把那块共同底板抽掉，原来的争论会变成一道什么样的新问题？
    - **EN:** Even sharper than where these two paradigms clash is what *both* fierce opponents silently took for granted—what new question opens up if we pull out that shared premise?
 5. **交叉内在裂口探测 (Testing Cross-Immanent Fractures)**
    - **ZH:** 如果不用外面的价值口号，单拿一方最狠的结构发问去照另一方自己写下的「张力边界」，哪一道原本藏在角落的裂缝会立刻裂开？
@@ -130,7 +130,7 @@ load_condition: "僵局与教条循环（S3）、正反平面极化、高 RLHF �
 
 | 作者 / 研究者 | 核验标题、出处与年份 | 可调用的结构与实证杠杆 | 核验状态标签 |
 |---|---|---|---|
-| Douglas Adams | *Dirk Gently's Holistic Detective Agency* (`1987`) | 「电动僧侣（Electric Monk）」反讽喻象：被反转为彻底栖居异质范式的强钢化隔离实验 | `[WORKING-ANALOGY]` |
+| Douglas Adams | *Dirk Gently's Holistic Detective Agency* (`1987`) | 「电子僧侣（Electric Monk）」反讽喻象：被反转为彻底栖居异质范式的强钢化隔离实验 | `[WORKING-ANALOGY]` |
 | Geoffrey Irving, Paul Christiano & Dario Amodei | *"AI safety via debate"*, `arXiv:1805.00899` (`2018`, **arXiv preprint — unrefereed**) | 对抗辩论暴露单次作答隐匿的深层缺陷（Dialectica 吸收对抗显影，并依 RL-2 彻底移除零和裁判与胜负判官） | `[VERIFIED-PARAPHRASE]` |
 | Tian Liang, Zhiwei He, Wenxiang Jiao, Xing Wang, Yan Wang, Rui Wang, Yujiu Yang, Shuming Shi & Zhaopeng Tu | *"Encouraging Divergent Thinking in Large Language Models through Multi-Agent Debate"*, *EMNLP 2024*, pp. 17889–17904 (`DOI:10.18653/v1/2024.emnlp-main.992`, `arXiv:2305.19118`) | 实证刻画单上下文自我反思的**思想退化（Degeneration-of-Thought, DoT）**——证明必须分离上下文以产生真正分叉 | `[VERIFIED-PARAPHRASE]` |
 | Binwei Yao, Chao Shang, Wanyu Du, Jianfeng He, Ruixue Lian, Yi Zhang, Hang Su, Sandesh Swamy & Yanjun Qi | *"Peacemaker or Troublemaker: How Sycophancy Shapes Multi-Agent Debate"*, `arXiv:2509.23055` (`2025`, **arXiv preprint — unrefereed**) | 实证刻画多智能体辩论中的**智能体间谄媚（inter-agent sycophancy）**导致分歧坍缩为过早共识——证明第二阶段必须实施密闭隔离与反骑墙封印 | `[VERIFIED-PARAPHRASE]` |
@@ -151,17 +151,17 @@ load_condition: "僵局与教条循环（S3）、正反平面极化、高 RLHF �
 
 本节对齐 [`templates/dialectical-lens.html`](../../templates/dialectical-lens.html)（`dialectica-lens/v1` `electricMonks` 面板）与 [`references/wiki-schema.md`](../wiki-schema.md)（Karpathy LLM Wiki 与 Obsidian JSON Canvas 1.0）。
 
-### 视觉与双电僧色板映射契约
+### 视觉与双电子僧侣色板映射契约
 
 | 字段 | 冻结规范值 |
 |---|---|
 | `lens_id` / 面板钩子 | `"monks"` / `data-testid="electric-monks-panel"` |
-| Monk A（电僧甲）专属色板 | 浅色 `#8C4A27`（焦铜青铜 Burnished Bronze）/ 深色 `#D89166` / Canvas 卡片 `color: "#8C4A27"` |
-| Monk B（电僧乙）专属色板 | 浅色 `#2C4D75`（深钴蓝 Deep Cobalt）/ 深色 `#7CA8D8` / Canvas 卡片 `color: "#2C4D75"` |
+| Monk A（电子僧侣甲）专属色板 | 浅色 `#8C4A27`（焦铜青铜 Burnished Bronze）/ 深色 `#D89166` / Canvas 卡片 `color: "#8C4A27"` |
+| Monk B（电子僧侣乙）专属色板 | 浅色 `#2C4D75`（深钴蓝 Deep Cobalt）/ 深色 `#7CA8D8` / Canvas 卡片 `color: "#2C4D75"` |
 | M6 外层编组 Canvas `color` | 字符串 `"6"`（紫色 group 编组，必须位于其包裹子卡片之前；**严禁写成整数 `6`**） |
 | 第三阶段对撞节点 Canvas `color` | 字符串 `"1"`（红色 aporia 困境）或转入重构后的 `"4"`（绿色 reframe） |
 | `isolationMode` 枚举 | `"hermetic-subagent-protocol" \| "isolated-cli-subprocess" \| "degraded-single-context-simulation"` |
-| Karpathy Wiki 默认目录与正文节名 | `wiki/aporias/<slug>.md`（或出口沉淀至 `wiki/reframings/<slug>.md`）；正文必须含章节 `## 双电僧隔离对撞 (Dual Electric Monks Collision)`（亦兼容纯英文形式 `## Dual Electric Monks Collision`） |
+| Karpathy Wiki 默认目录与正文节名 | `wiki/aporias/<slug>.md`（或出口沉淀至 `wiki/reframings/<slug>.md`）；正文必须含章节 `## 双电子僧侣隔离对撞 (Dual Electric Monks Collision)`（亦兼容纯英文形式 `## Dual Electric Monks Collision`） |
 
 ### `dialectica-lens/v1` 标准 `electricMonks` JSON 载荷示例（零打分/零胜负字段）
 
@@ -172,7 +172,7 @@ load_condition: "僵局与教条循环（S3）、正反平面极化、高 RLHF �
     "isolationMode": "hermetic-subagent-protocol",
     "isolationNotice": "Phase 2 executed via two hermetically isolated parallel subagents with zero cross-visibility and Anti-Hedging Seal enforced.",
     "monkA": {
-      "name": "电僧甲 · 形式控制论与可扩展对齐范式",
+      "name": "电子僧侣甲 · 形式控制论与可扩展对齐范式",
       "paradigm": "Cybernetic-Instrumental Alignment & Formal Risk Control",
       "coreThesis": "在超人类速度与规模的自主部署下，任何无法被编码进可验证形式边界与硬性能力闸门的安全主张，在操作上都是不可执行的愿望。",
       "steelmanMoves": [
@@ -187,7 +187,7 @@ load_condition: "僵局与教条循环（S3）、正反平面极化、高 RLHF �
       "stressBoundary": "当部署环境的多样性突破预先定义的规范集合（必要多样性赤字），且系统学会针对形式代理指标进行规范博弈时，纯技术边界会在内部失效。"
     },
     "monkB": {
-      "name": "电僧乙 · 技术共同个体化与公共装置范式",
+      "name": "电子僧侣乙 · 技术共同个体化与公共装置范式",
       "paradigm": "Technical Co-Individuation & Institutional Dispositif",
       "coreThesis": "所谓「安全对齐」不是封闭模型内部的优化题，而是技术界面、记忆外置机制与制度权力配置如何共同塑形人类主体性的政治认识论问题。",
       "steelmanMoves": [
@@ -215,7 +215,7 @@ load_condition: "僵局与教条循环（S3）、正反平面极化、高 RLHF �
         }
       ],
       "sharedHiddenPremises": [
-        "两位电僧都默认存在一个清晰可定位的「模型部署边界」，忽略了开源微调、多代理生态与工具链拼接使责任边界高度弥散的现实。",
+        "两位电子僧侣都默认存在一个清晰可定位的「模型部署边界」，忽略了开源微调、多代理生态与工具链拼接使责任边界高度弥散的现实。",
         "双方都默认「人类主体」与「人工智能系统」是可清晰分离的两端，淡化了长期人机外置记忆耦合对人类判断标准本身的回环改写。"
       ],
       "immanentFractures": [
@@ -235,7 +235,7 @@ load_condition: "僵局与教条循环（S3）、正反平面极化、高 RLHF �
 
 ```yaml
 ---
-title: "AI 安全治理的双电僧对撞：形式控制 vs. 公共装置"
+title: "AI 安全治理的双电子僧侣对撞：形式控制 vs. 公共装置"
 slug: "ai-safety-electric-monks-collision"
 type: aporia
 epistemic_status: contested
@@ -255,7 +255,7 @@ tags:
 ---
 ```
 
-- **Wiki 正文与日志契约**：写入 `wiki/aporias/<slug>.md`（当第三阶段重构问题成熟后另派生 `wiki/reframings/<slug>.md`），正文中必须包含固定双语章节头 `## 双电僧隔离对撞 (Dual Electric Monks Collision)`（对齐 `templates/dialectical-lens.html` 导出器，亦兼容纯英文形式 `## Dual Electric Monks Collision`），下设 `Sealed Seed`、`Isolation Mode Notice`、`Monk A`、`Monk B`、`Irreducible Axes`、`Shared Hidden Premises`、`Cross-Immanent Fractures` 与指向 `wiki/reframings/` 的 `Reframed Open Questions` 子节；同步更新 `wiki/index.md` 并向 `wiki/log.md` 追加可 `grep` 检索条目 `## [YYYY-MM-DD] query | <Title>`；表格中的别名链接转义为 `[[slug\|显示名]]`；严禁出现任何 `score`、`rating`、`winner` 或 `verdict` 字段。
+- **Wiki 正文与日志契约**：写入 `wiki/aporias/<slug>.md`（当第三阶段重构问题成熟后另派生 `wiki/reframings/<slug>.md`），正文中必须包含固定双语章节头 `## 双电子僧侣隔离对撞 (Dual Electric Monks Collision)`（对齐 `templates/dialectical-lens.html` 导出器，亦兼容纯英文形式 `## Dual Electric Monks Collision`），下设 `Sealed Seed`、`Isolation Mode Notice`、`Monk A`、`Monk B`、`Irreducible Axes`、`Shared Hidden Premises`、`Cross-Immanent Fractures` 与指向 `wiki/reframings/` 的 `Reframed Open Questions` 子节；同步更新 `wiki/index.md` 并向 `wiki/log.md` 追加可 `grep` 检索条目 `## [YYYY-MM-DD] query | <Title>`；表格中的别名链接转义为 `[[slug\|显示名]]`；严禁出现任何 `score`、`rating`、`winner` 或 `verdict` 字段。
 
 ### Obsidian JSON Canvas 1.0 标准片段（M6 编组先于子卡片）
 
@@ -344,7 +344,7 @@ tags:
 ##### 1. 主代理封装铁律与通用密闭简报模板（Sealed Monk Brief Template — Antigravity / Codex / Tier 2 共用）
 
 > **主代理密闭封装硬规（Main-Agent Sealing Rule — 严防成对泄露）：**
-> 在向任一隔离工作代理或独立进程投喂下方模板前，主代理**严禁**在提示词正文、角色名或参数中注入任何成对标签（如 `Monk A`、`Monk B`、`Side A/B`、`Opposing Agent`、`电僧甲`、`电僧乙`），也**严禁**透露存在另一位并行分析师、另一套范式或同伴 ID。每位工作代理必须确信自己仅在独立执行一次单一范式的彻底推演。
+> 在向任一隔离工作代理或独立进程投喂下方模板前，主代理**严禁**在提示词正文、角色名或参数中注入任何成对标签（如 `Monk A`、`Monk B`、`Side A/B`、`Opposing Agent`、`电子僧侣甲`、`电子僧侣乙`），也**严禁**透露存在另一位并行分析师、另一套范式或同伴 ID。每位工作代理必须确信自己仅在独立执行一次单一范式的彻底推演。
 
 ```text
 ROLE: Standalone Dialectical Paradigm Analyst — inhabit ONLY the single paradigm assigned below.
@@ -472,10 +472,10 @@ rm -rf -- "$TMP_MONKS"
 - **触发条件**：既无原生子代理也无授权隔离 CLI/子进程可用（单线程对话或封闭沙箱环境）。
 - **强制透明披露铁律**：在输出 Pass A 之前，**必须**在显眼位置输出精确字面标记 **`[Degraded: Single-Context Simulation]`**（并在 `dialectica-lens/v1` JSON 与 Wiki 笔记中设置 `isolationMode: "degraded-single-context-simulation"` 及以 `[Degraded: Single-Context Simulation]` 开头的 `isolationNotice`），绝不伪装成物理多代理隔离。
 - **四步顺序认知隔离协议（Sequential Cognitive Quarantine）**：
-  1. **Pass A（电僧甲密闭起草）**：仅依据 `seed_problem` 与 `Paradigm A` 完整输出 4 项必填槽位，严格受反骑墙封印约束。
+  1. **Pass A（电子僧侣甲密闭起草）**：仅依据 `seed_problem` 与 `Paradigm A` 完整输出 4 项必填槽位，严格受反骑墙封印约束。
   2. **认知隔离重置指令（Quarantine Reset Directive）**：在 Pass A 结束与 Pass B 开始之间显式插入硬分隔指令：
      > `--- QUARANTINE RESET: Treat Pass A above as sealed and unreadable. Do NOT cite, rebut, echo, soften, or balance Pass A. Rebuild Pass B from zero using ONLY seed_problem and Paradigm B's native axioms. ---`
-  3. **Pass B（电僧乙盲测起草）**：完全忽略 Pass A 的措辞与论点，仅从 `seed_problem` 与 `Paradigm B` 原生公理出发，从零独立生成电僧乙的 4 项必填槽位。
+  3. **Pass B（电子僧侣乙盲测起草）**：完全忽略 Pass A 的措辞与论点，仅从 `seed_problem` 与 `Paradigm B` 原生公理出发，从零独立生成电子僧侣乙的 4 项必填槽位。
   4. **污染复核与 Pass C（第三阶段无折中对撞）**：对照下方双语禁用桥接词表与 **Tier 3 跨通道互指泄露禁词表**核检 Pass A 与 Pass B——若任意一遍发生跨边引用、互指泄露或骑墙软化，立即在该段重写干净后再进入 Pass C（提取不可化约冲突轴、共同隐藏前提、交叉内在裂口与重构开放问题，零打分、零胜负、零 50/50 折中）。
 
 ### 第二阶段反骑墙门禁：双语禁用桥接词表与跨通道互指检测 (Forbidden Bridge Phrases & Tier 3 Cross-Reference Leak Checklist)
@@ -488,7 +488,7 @@ rm -rf -- "$TMP_MONKS"
 在 **Tier 3（`[Degraded: Single-Context Simulation]`）的 Pass B 盲测起草阶段**，除禁用上述全部骑墙桥接词外，还必须通过**跨通道互指泄露禁词表（Tier 3 Cross-Reference Leak Checklist）**核检——凡直接或间接指涉 Pass A 的表达一律判定为**认知隔离击穿**并触发 Pass B 立即重写：
 
 - **English (EN) Cross-Reference Leak Tokens**: `"as Monk A"`, `"Pass A"`, `"above"`, `"the previous view"`, `"unlike the first position"`
-- **中文 (ZH) 跨通道互指泄露禁词**: `"电僧甲"`, `"上述观点"`, `"前一种立场"`, `"相比上文"`, `"针对前面"`
+- **中文 (ZH) 跨通道互指泄露禁词**: `"电子僧侣甲"`, `"上述观点"`, `"前一种立场"`, `"相比上文"`, `"针对前面"`
 
 ### 离线 / 无 Obsidian 优雅降级
 

@@ -443,7 +443,7 @@ TIER3_CROSS_REF_LEAKS_EN = (
     "unlike the first position",
 )
 TIER3_CROSS_REF_LEAKS_ZH = (
-    "电僧甲",
+    "电子僧侣甲",
     "上述观点",
     "前一种立场",
     "相比上文",
@@ -456,8 +456,8 @@ FORBIDDEN_ISOLATION_PAIRED_LABELS = (
     "side b",
     "opposing monk",
     "opposing agent",
-    "电僧甲",
-    "电僧乙",
+    "电子僧侣甲",
+    "电子僧侣乙",
 )
 
 EXPANDED_SECTION5_RAW_JARGON_BAN = (
@@ -1653,7 +1653,7 @@ class TestSection7DialecticaLensAndWikiSchemas(unittest.TestCase):
                     self.assertIn("#2C4D75", colors)
                     self.assertNotIn("#D48A63", sec7)
                     self.assertNotIn("#6C98CC", sec7)
-                    self.assertIn("## 双电僧隔离对撞 (Dual Electric Monks Collision)", sec7)
+                    self.assertIn("## 双电子僧侣隔离对撞 (Dual Electric Monks Collision)", sec7)
                     self.assertIn("## Dual Electric Monks Collision", sec7)
 
                 # Validate Karpathy Wiki 10-key YAML frontmatter block

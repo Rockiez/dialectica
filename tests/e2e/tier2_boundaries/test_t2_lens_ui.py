@@ -709,7 +709,7 @@ class TestTier2LensUIBoundaries(unittest.TestCase):
         rendered_partial = "PARTIAL_SEED_QUESTION" in txt and "PARTIAL_MONK_A_THESIS" in txt
         rendered_fallback = bool(
             re.search(
-                r"未配置|暂无|未提供|尚未配置|补充\s*electricMonks|无双电僧|未启用|"
+                r"未配置|暂无|未提供|尚未配置|补充\s*electricMonks|无双电子僧侣|未启用|"
                 r"no\s+electric\s+monks|not\s+configured|empty|unavailable|incomplete|missing",
                 txt,
                 re.IGNORECASE,
@@ -757,9 +757,9 @@ class TestTier2LensUIBoundaries(unittest.TestCase):
     def test_f21_t2_quick_created_studio_case_monks_tab_clean(self) -> None:
         page, trap = self._open_demo()
         switch_tab(page, "tab-studio")
-        page.locator('[data-testid="studio-title-input"]').first.fill("快速新建无电僧案例")
-        page.locator('[data-testid="studio-text-input"]').first.fill("测试快速新建案例进入电僧面板不报错。")
-        page.locator('[data-testid="studio-quote-input"]').first.fill("电僧面板")
+        page.locator('[data-testid="studio-title-input"]').first.fill("快速新建无电子僧侣案例")
+        page.locator('[data-testid="studio-text-input"]').first.fill("测试快速新建案例进入电子僧侣面板不报错。")
+        page.locator('[data-testid="studio-quote-input"]').first.fill("电子僧侣面板")
         page.locator('[data-testid="studio-lens-select"]').first.select_option("3")
         page.locator('[data-testid="studio-summary-input"]').first.fill("检验优雅降级")
         page.locator('[data-testid="studio-create-btn"]').first.click()
@@ -951,7 +951,7 @@ class TestTier2LensUIBoundaries(unittest.TestCase):
         page, trap = self._open_demo()
         switch_tab(page, "tab-studio")
         page.locator('[data-testid="studio-title-input"]').first.fill("极简导出案例")
-        page.locator('[data-testid="studio-text-input"]').first.fill("这是一段没有电僧与张力图的极简中文思辨测试文本。")
+        page.locator('[data-testid="studio-text-input"]').first.fill("这是一段没有电子僧侣与张力图的极简中文思辨测试文本。")
         page.locator('[data-testid="studio-quote-input"]').first.fill("极简中文")
         page.locator('[data-testid="studio-lens-select"]').first.select_option("5")
         page.locator('[data-testid="studio-summary-input"]').first.fill("验证极简案例无崩溃导出")
