@@ -30,7 +30,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/lens-hero-dark.png">
     <source media="(prefers-color-scheme: light)" srcset="assets/lens-hero-light.png">
-    <img alt="Dialectica Interactive Dialectical Lens — 5-lens mineral-pigment dissection and inspector" src="assets/lens-hero-light.png" width="100%">
+    <img alt="Dialectica Interactive Dialectical Lens — Linear-inspired 5-lens dissection and inspector" src="assets/lens-hero-light.png" width="100%">
   </picture>
 </a>
 
@@ -106,7 +106,7 @@ Dialectica's **Instrument 6** flips Douglas Adams's *Electric Monk* into a three
 
 ### 3. Interactive Dialectical Lens + Karpathy LLM Wiki + Cloud Genealogy Sync
 
-- **Zero-CDN Dialectical Lens HTML:** Generates a self-contained `.html` artifact (opens natively in Antigravity's side pane or offline via `file://` in any browser) with 5 overlapping mineral-pigment highlights, an interactive inline SVG Tension & Mediation Map, a Dual Electric Monks view, a Live Custom JSON Studio, and 1-click `.md` / `.canvas` export.
+- **Zero-CDN Dialectical Lens HTML:** Generates a self-contained `.html` artifact (opens natively in Antigravity's side pane or offline via `file://` in any browser) with a Linear-inspired dual-theme UI, 5 overlapping semantic lenses, an interactive SVG Tension & Mediation Map with causal flow highlighting, a Dual Electric Monks view, a Live Custom JSON Studio, and 1-click `.md` / `.canvas` export.
 - **Non-Premodern Karpathy LLM Wiki & Obsidian Canvas 1.0:** Compiles sessions into a three-layer vault (`raw/` strictly immutable, `wiki/` LLM-maintained with `wiki/index.md` + grep-able `wiki/log.md`, and **`wiki/aporias/`** treating unresolved contradictions as first-class citizens — zero numeric confidence scores). Exports valid **Obsidian JSON Canvas Spec 1.0** graphs ([sample-dialectica.canvas](dialectica/demo/sample-dialectica.canvas)).
 - **Harness-Adaptive Cross-Session Cloud Sync:** Auto-detects connected **Google Drive**, **Notion**, or **Git / local Obsidian Vault** interfaces to maintain your non-scored thinking genealogy (`wiki/profile.md`) across sessions. When your thinking evolves or contradicts an earlier note on the same `slug`, Dialectica never silently overwrites the old view — it tracks the drift and routes unresolved tension into `wiki/aporias/`.
 
@@ -238,7 +238,7 @@ dialectica/
 
 - `.agents/skills/dialectica/` — Byte-identical physical mirror (zero symlinks) for automatic workspace discovery.
 - `tests/` — `170` unit tests + `346` Tiers 1–5 E2E & adversarial tests + `30`-case anti-vacuity mutation harness.
-- Architecture & test docs: [`PROJECT.md`](PROJECT.md) · [`TEST_INFRA.md`](TEST_INFRA.md) · [`TEST_READY.md`](TEST_READY.md).
+- Architecture, design & test docs: [`DESIGN.md`](DESIGN.md) · [`PROJECT.md`](PROJECT.md) · [`TEST_INFRA.md`](TEST_INFRA.md) · [`TEST_READY.md`](TEST_READY.md).
 
 </details>
 

@@ -30,7 +30,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/lens-hero-dark.png">
     <source media="(prefers-color-scheme: light)" srcset="assets/lens-hero-light.png">
-    <img alt="Dialectica 交互式思辨显影画布——五镜矿物颜料高亮与思辨检视器" src="assets/lens-hero-light.png" width="100%">
+    <img alt="Dialectica 交互式思辨显影画布——Linear 风格五阶显影与思辨检视器" src="assets/lens-hero-light.png" width="100%">
   </picture>
 </a>
 
@@ -106,7 +106,7 @@ Dialectica 的**仪器 6** 将道格拉斯·亚当斯的「电子僧侣」反讽
 
 ### 3. 交互式显影画布 + Karpathy LLM Wiki + 跨会话云端谱系同步
 
-- **100% 零 CDN 交互式显影画布（Dialectical Lens HTML）**：生成独立单文件 `.html`（在 Antigravity 侧栏直接渲染，或在任意浏览器离线双击即开），支持 5 镜矿物颜料重叠高亮、交互式内联 SVG 张力图谱、双电子僧侣面板、自定义文本/JSON 工坊，以及一键导出 Wiki `.md` 与 Obsidian `.canvas`。
+- **100% 零 CDN 交互式显影画布（Dialectical Lens HTML）**：生成独立单文件 `.html`（在 Antigravity 侧栏直接渲染，或在任意浏览器离线双击即开），采用 Linear 风格明暗双主题与光学微动效，支持 5 阶重叠显影、带因果流光的交互式 SVG 张力图谱、双电子僧侣冷暖对撞面板、自定义工坊，以及一键导出 Wiki `.md` 与 Obsidian `.canvas`。
 - **非前现代 Karpathy LLM Wiki 与 Obsidian JSON Canvas 1.0**：严格遵循 `raw/` 只读不可变 + `wiki/` 由 LLM 持续编译复利（`wiki/index.md` 索引 + 可 `grep` 的只追加 `wiki/log.md`），并把悬而未决的内在矛盾提升为一等公民目录 **`wiki/aporias/`**（严禁社区变体里的量化置信度打分），原生导出符合 Spec 1.0 的 Obsidian 画布（[sample-dialectica.canvas](dialectica/demo/sample-dialectica.canvas)）。
 - **跨会话个人思辨谱系与云端自动适配**：自动探测当前 Harness 已连接的 **Google Drive**、**Notion** 或 **Git / 本地 Obsidian Vault**，维护非量化的个人思维演化档案（`wiki/profile.md`）。当你在不同时间对同一 `slug` 议题出现立场迁移或认知冲突时，**绝不静默覆盖旧观点**，而是保留时间轨迹并把跨期张力显影至 `wiki/aporias/`。
 
@@ -238,7 +238,7 @@ dialectica/
 
 - `.agents/skills/dialectica/` — 与 `dialectica/` 逐字节一致的物理镜像（零软链接），供工作区自动发现。
 - `tests/` — `170` 项单元测试 + `346` 项 Tiers 1–5 端到端与对抗测试 + `30` 项防空转变异验证套件。
-- 架构与契约文档：[`PROJECT.md`](PROJECT.md) · [`TEST_INFRA.md`](TEST_INFRA.md) · [`TEST_READY.md`](TEST_READY.md)。
+- 设计规范与架构契约：[`DESIGN.md`](DESIGN.md) · [`PROJECT.md`](PROJECT.md) · [`TEST_INFRA.md`](TEST_INFRA.md) · [`TEST_READY.md`](TEST_READY.md)。
 
 </details>
 
