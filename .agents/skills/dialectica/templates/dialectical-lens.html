@@ -11,27 +11,33 @@
 
     html {
       -webkit-text-size-adjust: 100%;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      text-rendering: optimizeLegibility;
     }
 
     body {
       margin: 0;
       padding: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Segoe UI", "Liberation Sans", system-ui, sans-serif;
-      font-size: 15px;
-      line-height: 1.72;
-      background-color: #F6F2EA;
-      color: #1F1D1A;
-      transition: background-color 180ms ease, color 180ms ease;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Segoe UI", system-ui, sans-serif;
+      font-size: 14px;
+      line-height: 1.65;
+      background-color: #FAFAFB;
+      color: #111317;
+      color-scheme: light;
+      transition: background-color 160ms cubic-bezier(0.16, 1, 0.3, 1), color 160ms cubic-bezier(0.16, 1, 0.3, 1);
     }
 
     body[data-dl-theme="light"] {
-      background-color: #F6F2EA;
-      color: #1F1D1A;
+      background-color: #FAFAFB;
+      color: #111317;
+      color-scheme: light;
     }
 
     body[data-dl-theme="dark"] {
-      background-color: #161513;
-      color: #EDE8DF;
+      background-color: #08090A;
+      color: #F2F3F5;
+      color-scheme: dark;
     }
 
     [hidden] {
@@ -50,117 +56,150 @@
       border: 0;
     }
 
+    /* =====================================================================
+     * Linear-Caliber Neutral Surface & Semantic Token System
+     * ===================================================================== */
     .dl-app,
     .dl-app[data-theme="light"] {
-      --dl-paper: #F6F2EA;
-      --dl-surface: #FFFDF9;
-      --dl-subtle: #EFE9DC;
-      --dl-border: #DDD5C7;
-      --dl-border-strong: #C2B69F;
-      --dl-ink: #1F1D1A;
-      --dl-muted: #5E574D;
-      --dl-focus: #2B547E;
-      --dl-shadow: 0 2px 10px rgba(31, 29, 26, 0.05);
-      --dl-modal-backdrop: rgba(24, 22, 19, 0.56);
+      --dl-paper: #FAFAFB;
+      --dl-surface: #FFFFFF;
+      --dl-subtle: #F3F4F6;
+      --dl-elevated: #ECEEF2;
+      --dl-glass: rgba(250, 250, 251, 0.86);
+      --dl-border: rgba(17, 19, 23, 0.085);
+      --dl-border-strong: rgba(17, 19, 23, 0.16);
+      --dl-ink: #111317;
+      --dl-ink-secondary: #2C313A;
+      --dl-muted: #525866;
+      --dl-accent: #4E5AC6;
+      --dl-focus: #4E5AC6;
+      --dl-focus-ring: rgba(78, 90, 198, 0.22);
+      --dl-selection: rgba(78, 90, 198, 0.18);
+      --dl-dot-grid: rgba(17, 19, 23, 0.09);
+      --dl-modal-backdrop: rgba(10, 12, 16, 0.48);
 
-      --dl-l1: #B5432A;
-      --dl-l1-ink: #922E19;
-      --dl-l1-tint: rgba(181, 67, 42, 0.11);
-      --dl-l1-active: rgba(181, 67, 42, 0.22);
+      /* 5 Semantic Lenses — calibrated >= 6.1:1 WCAG AA */
+      --dl-l1: #C9372C;
+      --dl-l1-ink: #A12017;
+      --dl-l1-tint: rgba(201, 55, 44, 0.085);
+      --dl-l1-active: rgba(201, 55, 44, 0.17);
+      --dl-l1-border: rgba(201, 55, 44, 0.30);
 
-      --dl-l2: #9A6515;
-      --dl-l2-ink: #704708;
-      --dl-l2-tint: rgba(154, 101, 21, 0.12);
-      --dl-l2-active: rgba(154, 101, 21, 0.23);
+      --dl-l2: #B45309;
+      --dl-l2-ink: #873B04;
+      --dl-l2-tint: rgba(180, 83, 9, 0.09);
+      --dl-l2-active: rgba(180, 83, 9, 0.18);
+      --dl-l2-border: rgba(180, 83, 9, 0.30);
 
-      --dl-l3: #256B52;
-      --dl-l3-ink: #1D5A44;
-      --dl-l3-tint: rgba(37, 107, 82, 0.11);
-      --dl-l3-active: rgba(37, 107, 82, 0.22);
+      --dl-l3: #0D7A5F;
+      --dl-l3-ink: #095E48;
+      --dl-l3-tint: rgba(13, 122, 95, 0.085);
+      --dl-l3-active: rgba(13, 122, 95, 0.17);
+      --dl-l3-border: rgba(13, 122, 95, 0.30);
 
-      --dl-l4: #2B547E;
-      --dl-l4-ink: #2B547E;
-      --dl-l4-tint: rgba(43, 84, 126, 0.11);
-      --dl-l4-active: rgba(43, 84, 126, 0.22);
+      --dl-l4: #3B5BDB;
+      --dl-l4-ink: #2941AD;
+      --dl-l4-tint: rgba(59, 91, 219, 0.085);
+      --dl-l4-active: rgba(59, 91, 219, 0.17);
+      --dl-l4-border: rgba(59, 91, 219, 0.30);
 
-      --dl-l5: #7A355B;
-      --dl-l5-ink: #7A355B;
-      --dl-l5-tint: rgba(122, 53, 91, 0.11);
-      --dl-l5-active: rgba(122, 53, 91, 0.22);
+      --dl-l5: #7C3AED;
+      --dl-l5-ink: #5D21C7;
+      --dl-l5-tint: rgba(124, 58, 237, 0.085);
+      --dl-l5-active: rgba(124, 58, 237, 0.17);
+      --dl-l5-border: rgba(124, 58, 237, 0.30);
 
-      --dl-multi-tint: rgba(122, 95, 62, 0.11);
-      --dl-multi-active: rgba(122, 95, 62, 0.24);
+      --dl-multi-tint: rgba(78, 90, 198, 0.075);
+      --dl-multi-active: rgba(78, 90, 198, 0.16);
 
-      --dl-monk-a: #8C4A27;
-      --dl-monk-a-ink: #8C4A27;
-      --dl-monk-a-tint: rgba(140, 74, 39, 0.08);
-      --dl-monk-b: #2C4D75;
-      --dl-monk-b-ink: #2C4D75;
-      --dl-monk-b-tint: rgba(44, 77, 117, 0.08);
+      --dl-monk-a: #C2410C;
+      --dl-monk-a-ink: #9A3412;
+      --dl-monk-a-tint: rgba(194, 65, 12, 0.055);
+      --dl-monk-a-border: rgba(194, 65, 12, 0.22);
 
-      --dl-error: #9F2B1D;
-      --dl-error-bg: rgba(181, 67, 42, 0.10);
-      --dl-error-border: rgba(181, 67, 42, 0.36);
-      --dl-ok: #1D5A44;
-      --dl-ok-bg: rgba(37, 107, 82, 0.10);
+      --dl-monk-b: #1D4ED8;
+      --dl-monk-b-ink: #1D4ED8;
+      --dl-monk-b-tint: rgba(29, 78, 216, 0.055);
+      --dl-monk-b-border: rgba(29, 78, 216, 0.22);
 
-      --dl-font-serif: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", "Liberation Serif", Georgia, serif;
-      --dl-font-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Segoe UI", "Liberation Sans", system-ui, sans-serif;
-      --dl-font-mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, "Noto Sans Mono CJK SC", "Liberation Mono", monospace;
+      --dl-error: #B91C1C;
+      --dl-error-bg: rgba(220, 38, 38, 0.075);
+      --dl-error-border: rgba(220, 38, 38, 0.28);
+      --dl-ok: #095E48;
+      --dl-ok-bg: rgba(13, 122, 95, 0.08);
+      --dl-ok-border: rgba(13, 122, 95, 0.24);
+
+      --dl-font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Segoe UI", system-ui, sans-serif;
+      --dl-font-mono: ui-monospace, "SFMono-Regular", "JetBrains Mono", Menlo, Consolas, "Noto Sans Mono CJK SC", monospace;
     }
 
     .dl-app[data-theme="dark"] {
-      --dl-paper: #161513;
-      --dl-surface: #201E1B;
-      --dl-subtle: #2A2723;
-      --dl-border: #3A352E;
-      --dl-border-strong: #554D42;
-      --dl-ink: #EDE8DF;
-      --dl-muted: #ACA395;
-      --dl-focus: #6A9BC7;
-      --dl-shadow: 0 2px 14px rgba(0, 0, 0, 0.32);
-      --dl-modal-backdrop: rgba(8, 7, 6, 0.72);
+      --dl-paper: #08090A;
+      --dl-surface: #0F1012;
+      --dl-subtle: #16181C;
+      --dl-elevated: #1E2026;
+      --dl-glass: rgba(8, 9, 10, 0.82);
+      --dl-border: rgba(255, 255, 255, 0.085);
+      --dl-border-strong: rgba(255, 255, 255, 0.15);
+      --dl-ink: #F2F3F5;
+      --dl-ink-secondary: #D0D4DC;
+      --dl-muted: #989EA8;
+      --dl-accent: #6E7BF2;
+      --dl-focus: #6E7BF2;
+      --dl-focus-ring: rgba(110, 123, 242, 0.28);
+      --dl-selection: rgba(110, 123, 242, 0.28);
+      --dl-dot-grid: rgba(255, 255, 255, 0.075);
+      --dl-modal-backdrop: rgba(0, 0, 0, 0.72);
 
-      --dl-l1: #E07A5F;
-      --dl-l1-ink: #F2A089;
-      --dl-l1-tint: rgba(224, 122, 95, 0.18);
-      --dl-l1-active: rgba(224, 122, 95, 0.32);
+      --dl-l1: #F87171;
+      --dl-l1-ink: #FCA5A5;
+      --dl-l1-tint: rgba(248, 113, 113, 0.14);
+      --dl-l1-active: rgba(248, 113, 113, 0.25);
+      --dl-l1-border: rgba(248, 113, 113, 0.34);
 
-      --dl-l2: #D9A046;
-      --dl-l2-ink: #E5B763;
-      --dl-l2-tint: rgba(217, 160, 70, 0.18);
-      --dl-l2-active: rgba(217, 160, 70, 0.32);
+      --dl-l2: #F59E0B;
+      --dl-l2-ink: #FCD34D;
+      --dl-l2-tint: rgba(245, 158, 11, 0.14);
+      --dl-l2-active: rgba(245, 158, 11, 0.25);
+      --dl-l2-border: rgba(245, 158, 11, 0.34);
 
-      --dl-l3: #52A687;
-      --dl-l3-ink: #7CCBB0;
-      --dl-l3-tint: rgba(82, 166, 135, 0.18);
-      --dl-l3-active: rgba(82, 166, 135, 0.32);
+      --dl-l3: #34D399;
+      --dl-l3-ink: #6EE7B7;
+      --dl-l3-tint: rgba(52, 211, 153, 0.13);
+      --dl-l3-active: rgba(52, 211, 153, 0.24);
+      --dl-l3-border: rgba(52, 211, 153, 0.34);
 
-      --dl-l4: #6A9BC7;
-      --dl-l4-ink: #94BFE6;
-      --dl-l4-tint: rgba(106, 155, 199, 0.18);
-      --dl-l4-active: rgba(106, 155, 199, 0.32);
+      --dl-l4: #818CF8;
+      --dl-l4-ink: #B4BCFD;
+      --dl-l4-tint: rgba(129, 140, 248, 0.15);
+      --dl-l4-active: rgba(129, 140, 248, 0.27);
+      --dl-l4-border: rgba(129, 140, 248, 0.36);
 
-      --dl-l5: #C0739E;
-      --dl-l5-ink: #DF9DC2;
-      --dl-l5-tint: rgba(192, 115, 158, 0.18);
-      --dl-l5-active: rgba(192, 115, 158, 0.32);
+      --dl-l5: #C084FC;
+      --dl-l5-ink: #DFB8FE;
+      --dl-l5-tint: rgba(192, 132, 252, 0.15);
+      --dl-l5-active: rgba(192, 132, 252, 0.27);
+      --dl-l5-border: rgba(192, 132, 252, 0.36);
 
-      --dl-multi-tint: rgba(217, 184, 130, 0.16);
-      --dl-multi-active: rgba(217, 184, 130, 0.30);
+      --dl-multi-tint: rgba(129, 140, 248, 0.12);
+      --dl-multi-active: rgba(129, 140, 248, 0.24);
 
-      --dl-monk-a: #8C4A27;
-      --dl-monk-a-ink: #D89166;
-      --dl-monk-a-tint: rgba(216, 145, 102, 0.12);
-      --dl-monk-b: #2C4D75;
-      --dl-monk-b-ink: #7CA8D8;
-      --dl-monk-b-tint: rgba(124, 168, 216, 0.12);
+      --dl-monk-a: #FB923C;
+      --dl-monk-a-ink: #FDBA74;
+      --dl-monk-a-tint: rgba(251, 146, 60, 0.08);
+      --dl-monk-a-border: rgba(251, 146, 60, 0.26);
 
-      --dl-error: #F49E92;
-      --dl-error-bg: rgba(224, 122, 95, 0.16);
-      --dl-error-border: rgba(240, 138, 123, 0.44);
-      --dl-ok: #7CCBB0;
-      --dl-ok-bg: rgba(82, 166, 135, 0.16);
+      --dl-monk-b: #60A5FA;
+      --dl-monk-b-ink: #93C5FD;
+      --dl-monk-b-tint: rgba(96, 165, 250, 0.08);
+      --dl-monk-b-border: rgba(96, 165, 250, 0.26);
+
+      --dl-error: #FCA5A5;
+      --dl-error-bg: rgba(248, 113, 113, 0.13);
+      --dl-error-border: rgba(248, 113, 113, 0.35);
+      --dl-ok: #6EE7B7;
+      --dl-ok-bg: rgba(52, 211, 153, 0.12);
+      --dl-ok-border: rgba(52, 211, 153, 0.28);
     }
 
     .dl-app {
@@ -170,11 +209,17 @@
       width: 100%;
       max-width: 100%;
       min-width: 0;
+      min-height: 100%;
+    }
+
+    .dl-app ::selection {
+      background: var(--dl-selection);
+      color: var(--dl-ink);
     }
 
     :where(.dl-app) :where(button, input, select, textarea) {
       font-family: inherit;
-      font-size: 14px;
+      font-size: 13px;
       color: var(--dl-ink);
     }
 
@@ -183,22 +228,24 @@
       outline-offset: 2px;
     }
 
-    /* Editorial Pigment Ribbon */
-    .dl-pigment-bar {
-      display: grid;
-      grid-template-columns: repeat(5, 1fr);
-      height: 3px;
-      width: 100%;
+    .dl-icon {
+      width: 14px;
+      height: 14px;
+      flex-shrink: 0;
+      display: inline-block;
+      vertical-align: middle;
     }
-    .dl-pigment-bar span:nth-child(1) { background: var(--dl-l1); }
-    .dl-pigment-bar span:nth-child(2) { background: var(--dl-l2); }
-    .dl-pigment-bar span:nth-child(3) { background: var(--dl-l3); }
-    .dl-pigment-bar span:nth-child(4) { background: var(--dl-l4); }
-    .dl-pigment-bar span:nth-child(5) { background: var(--dl-l5); }
 
-    /* Header Masthead */
+    /* =====================================================================
+     * Unified 52px Linear Sticky Topbar
+     * ===================================================================== */
     .dl-header {
-      background: var(--dl-surface);
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--dl-glass);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--dl-border);
       width: 100%;
       max-width: 100%;
@@ -206,7 +253,7 @@
 
     .dl-container {
       width: 100%;
-      max-width: 1320px;
+      max-width: 1360px;
       margin: 0 auto;
       padding: 0 16px;
       min-width: 0;
@@ -218,39 +265,99 @@
       }
     }
 
-    .dl-header-top {
+    .dl-header-bar {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
-      padding: 14px 0 12px;
-      border-bottom: 1px solid var(--dl-border);
+      gap: 10px 16px;
+      min-height: 52px;
+      padding: 8px 0;
       min-width: 0;
     }
 
-    .dl-brand {
+    .dl-header-left {
       display: flex;
-      align-items: baseline;
-      gap: 10px;
-      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
       min-width: 0;
+      flex-wrap: wrap;
+    }
+
+    .dl-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+      user-select: none;
+    }
+
+    .dl-brand-mark {
+      width: 18px;
+      height: 18px;
+      color: var(--dl-ink);
+      flex-shrink: 0;
     }
 
     .dl-brand-title {
       margin: 0;
-      font-family: var(--dl-font-serif);
-      font-size: 20px;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: -0.02em;
       color: var(--dl-ink);
     }
 
-    .dl-brand-sub {
-      font-size: 13px;
+    .dl-vdiv {
+      width: 1px;
+      height: 16px;
+      background: var(--dl-border-strong);
+      display: none;
+    }
+
+    @media (min-width: 640px) {
+      .dl-vdiv {
+        display: inline-block;
+      }
+    }
+
+    /* Segmented Linear Tabbar */
+    .dl-tabbar {
+      display: inline-flex;
+      align-items: center;
+      gap: 2px;
+      overflow-x: auto;
+      max-width: 100%;
+      padding: 2px;
+      border-radius: 8px;
+      background: var(--dl-subtle);
+      border: 1px solid var(--dl-border);
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .dl-tab {
+      flex: 0 0 auto;
+      white-space: nowrap;
+      padding: 5px 11px;
+      border: 0;
+      border-radius: 6px;
+      background: transparent;
       color: var(--dl-muted);
-      letter-spacing: 0.02em;
+      font-size: 13px;
+      font-weight: 500;
+      line-height: 1.3;
+      cursor: pointer;
+      transition: background-color 140ms cubic-bezier(0.16, 1, 0.3, 1), color 140ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .dl-tab:hover {
+      color: var(--dl-ink);
+    }
+
+    .dl-tab[aria-selected="true"] {
+      background: var(--dl-surface);
+      color: var(--dl-ink);
+      font-weight: 600;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
     }
 
     .dl-header-controls {
@@ -258,7 +365,7 @@
       flex-wrap: wrap;
       align-items: center;
       gap: 8px;
-      flex: 1 1 320px;
+      flex: 1 1 260px;
       justify-content: flex-end;
       min-width: 0;
       max-width: 100%;
@@ -267,15 +374,14 @@
     .dl-case-wrap {
       display: flex;
       align-items: center;
-      gap: 6px;
-      flex: 1 1 200px;
+      flex: 1 1 180px;
       min-width: 0;
       max-width: 100%;
     }
 
     @media (min-width: 960px) {
       .dl-case-wrap {
-        max-width: 420px;
+        max-width: 300px;
       }
     }
 
@@ -283,18 +389,25 @@
       width: 100%;
       max-width: 100%;
       min-width: 0;
-      padding: 7px 10px;
+      height: 30px;
+      padding: 0 10px;
       border: 1px solid var(--dl-border-strong);
       border-radius: 6px;
-      background-color: var(--dl-paper);
+      background-color: var(--dl-surface);
       color: var(--dl-ink);
-      font-size: 14px;
-      line-height: 1.4;
+      font-size: 12.5px;
+      font-weight: 500;
+      line-height: 1.3;
       cursor: pointer;
+      transition: border-color 140ms ease, background-color 140ms ease;
+    }
+
+    .dl-select:hover:not(:disabled) {
+      border-color: var(--dl-muted);
     }
 
     .dl-utility-group {
-      display: flex;
+      display: inline-flex;
       flex-wrap: wrap;
       align-items: center;
       gap: 6px;
@@ -305,27 +418,29 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 6px;
-      padding: 7px 12px;
+      gap: 5px;
+      height: 30px;
+      padding: 0 10px;
       border: 1px solid var(--dl-border-strong);
       border-radius: 6px;
       background: var(--dl-surface);
       color: var(--dl-ink);
-      font-size: 13px;
+      font-size: 12.5px;
       font-weight: 500;
-      line-height: 1.35;
+      line-height: 1.3;
       cursor: pointer;
-      transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease;
+      white-space: nowrap;
+      transition: background-color 140ms cubic-bezier(0.16, 1, 0.3, 1), border-color 140ms cubic-bezier(0.16, 1, 0.3, 1), color 140ms cubic-bezier(0.16, 1, 0.3, 1);
       max-width: 100%;
     }
 
     .dl-btn:hover:not(:disabled) {
       background: var(--dl-subtle);
-      border-color: var(--dl-ink);
+      border-color: var(--dl-muted);
     }
 
     .dl-btn:disabled {
-      opacity: 0.48;
+      opacity: 0.42;
       cursor: not-allowed;
     }
 
@@ -333,127 +448,91 @@
       background: var(--dl-ink);
       color: var(--dl-surface);
       border-color: var(--dl-ink);
+      font-weight: 600;
     }
 
     .dl-btn-primary:hover:not(:disabled) {
-      background: var(--dl-muted);
-      border-color: var(--dl-muted);
+      background: var(--dl-ink-secondary);
+      border-color: var(--dl-ink-secondary);
       color: var(--dl-surface);
     }
 
-    .dl-btn-subtle {
-      background: var(--dl-subtle);
+    .dl-btn-mini {
+      height: 26px;
+      padding: 0 9px;
+      font-size: 12px;
+      border-radius: 6px;
       border-color: var(--dl-border);
-    }
-
-    /* Tabbar */
-    .dl-tabbar {
-      display: flex;
-      align-items: stretch;
-      gap: 4px;
-      overflow-x: auto;
-      max-width: 100%;
-      padding-top: 4px;
-      -webkit-overflow-scrolling: touch;
-    }
-
-    .dl-tab {
-      flex: 0 0 auto;
-      white-space: nowrap;
-      padding: 10px 14px;
-      border: 0;
-      border-bottom: 2.5px solid transparent;
       background: transparent;
-      color: var(--dl-muted);
-      font-size: 14px;
-      font-weight: 500;
-      cursor: pointer;
-      transition: color 140ms ease, border-color 140ms ease, background-color 140ms ease;
-    }
-
-    .dl-tab:hover {
       color: var(--dl-ink);
-      background: var(--dl-subtle);
     }
 
-    .dl-tab[aria-selected="true"] {
-      color: var(--dl-ink);
-      font-weight: 600;
-      border-bottom-color: var(--dl-ink);
+    .dl-btn-mini:hover:not(:disabled) {
+      background: var(--dl-elevated);
+      border-color: var(--dl-border-strong);
     }
 
-    /* Boot Warning Banner */
-    .dl-boot-banner {
-      margin-top: 14px;
-      padding: 11px 14px;
-      border: 1px solid var(--dl-error-border);
-      border-radius: 8px;
-      background: var(--dl-error-bg);
-      color: var(--dl-error);
-      font-size: 13.5px;
-      overflow-wrap: anywhere;
-    }
-
-    /* Shared Lens Filter Strip */
+    /* =====================================================================
+     * Slim Filter Toolbar (38px, Self-Explanatory)
+     * ===================================================================== */
     .dl-lens-bar-wrap {
-      background: var(--dl-subtle);
+      background: var(--dl-paper);
       border-bottom: 1px solid var(--dl-border);
-      padding: 10px 0;
+      padding: 7px 0;
     }
 
     .dl-lens-bar {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
-      gap: 7px;
+      gap: 6px;
       min-width: 0;
-    }
-
-    .dl-lens-bar-label {
-      font-family: var(--dl-font-mono);
-      font-size: 12px;
-      color: var(--dl-muted);
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-      margin-right: 4px;
     }
 
     .dl-lens-chip {
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      padding: 5px 10px;
-      border-radius: 999px;
-      border: 1.5px solid var(--dl-border-strong);
+      height: 26px;
+      padding: 0 9px;
+      border-radius: 6px;
+      border: 1px solid var(--dl-border-strong);
       background: var(--dl-surface);
       color: var(--dl-muted);
       font-size: 12.5px;
       font-weight: 500;
-      line-height: 1.3;
+      line-height: 1.2;
       cursor: pointer;
-      transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease, opacity 140ms ease;
+      transition: background-color 140ms cubic-bezier(0.16, 1, 0.3, 1), border-color 140ms cubic-bezier(0.16, 1, 0.3, 1), color 140ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .dl-lens-chip:hover {
+      border-color: var(--dl-muted);
     }
 
     .dl-lens-chip .dl-chip-dot {
-      width: 8px;
-      height: 8px;
+      width: 6px;
+      height: 6px;
       border-radius: 50%;
       flex-shrink: 0;
     }
 
     .dl-lens-chip .dl-chip-count {
-      font-family: var(--dl-font-mono);
-      font-size: 12px;
+      font-variant-numeric: tabular-nums;
+      font-size: 11.5px;
+      font-weight: 600;
     }
 
     .dl-lens-chip[aria-pressed="false"] {
       background: var(--dl-surface);
       color: var(--dl-muted);
       border-style: dashed;
+      border-color: var(--dl-border-strong);
     }
 
     .dl-lens-chip[aria-pressed="false"] .dl-chip-dot {
-      opacity: 0.42;
+      background: transparent !important;
+      border: 1.5px solid currentColor;
     }
 
     .dl-lens-chip[data-lens="1"] .dl-chip-dot { background: var(--dl-l1); }
@@ -463,27 +542,27 @@
     .dl-lens-chip[data-lens="5"] .dl-chip-dot { background: var(--dl-l5); }
 
     .dl-lens-chip[data-lens="1"][aria-pressed="true"] {
-      border-color: var(--dl-l1);
+      border-color: var(--dl-l1-border);
       background: var(--dl-l1-tint);
       color: var(--dl-l1-ink);
     }
     .dl-lens-chip[data-lens="2"][aria-pressed="true"] {
-      border-color: var(--dl-l2);
+      border-color: var(--dl-l2-border);
       background: var(--dl-l2-tint);
       color: var(--dl-l2-ink);
     }
     .dl-lens-chip[data-lens="3"][aria-pressed="true"] {
-      border-color: var(--dl-l3);
+      border-color: var(--dl-l3-border);
       background: var(--dl-l3-tint);
       color: var(--dl-l3-ink);
     }
     .dl-lens-chip[data-lens="4"][aria-pressed="true"] {
-      border-color: var(--dl-l4);
+      border-color: var(--dl-l4-border);
       background: var(--dl-l4-tint);
       color: var(--dl-l4-ink);
     }
     .dl-lens-chip[data-lens="5"][aria-pressed="true"] {
-      border-color: var(--dl-l5);
+      border-color: var(--dl-l5-border);
       background: var(--dl-l5-tint);
       color: var(--dl-l5-ink);
     }
@@ -491,29 +570,34 @@
     .dl-lens-actions {
       display: inline-flex;
       align-items: center;
-      gap: 6px;
+      gap: 4px;
       margin-left: auto;
       flex-wrap: wrap;
     }
 
-    .dl-btn-mini {
-      padding: 5px 10px;
-      font-size: 12px;
-      border-radius: 6px;
-    }
-
-    /* Main Workspace */
+    /* =====================================================================
+     * Main Workspace & Case Header
+     * ===================================================================== */
     .dl-main {
-      padding: 20px 0 44px;
+      padding: 20px 0 48px;
       width: 100%;
       max-width: 100%;
       min-width: 0;
     }
 
+    .dl-boot-banner {
+      margin-bottom: 16px;
+      padding: 10px 14px;
+      border: 1px solid var(--dl-error-border);
+      border-radius: 8px;
+      background: var(--dl-error-bg);
+      color: var(--dl-error);
+      font-size: 13px;
+      overflow-wrap: anywhere;
+    }
+
     .dl-case-masthead {
-      margin-bottom: 18px;
-      padding-bottom: 14px;
-      border-bottom: 1px solid var(--dl-border);
+      margin-bottom: 20px;
       min-width: 0;
     }
 
@@ -521,60 +605,69 @@
       display: flex;
       flex-wrap: wrap;
       align-items: center;
-      gap: 8px;
+      gap: 6px;
       margin-bottom: 6px;
+      font-size: 12px;
+      font-variant-numeric: tabular-nums;
+      color: var(--dl-muted);
+    }
+
+    .dl-meta-sep {
+      color: var(--dl-border-strong);
+      user-select: none;
     }
 
     .dl-tag-pill {
       display: inline-flex;
       align-items: center;
-      padding: 2px 9px;
-      border-radius: 4px;
+      padding: 2px 7px;
+      border-radius: 5px;
       background: var(--dl-subtle);
-      border: 1px solid var(--dl-border);
-      font-family: var(--dl-font-mono);
       font-size: 12px;
+      font-weight: 500;
       color: var(--dl-muted);
       max-width: 100%;
       overflow-wrap: anywhere;
     }
 
     .dl-case-title {
-      margin: 0 0 6px;
-      font-family: var(--dl-font-serif);
-      font-size: 22px;
-      font-weight: 700;
-      line-height: 1.38;
+      margin: 0 0 4px;
+      font-size: 20px;
+      font-weight: 600;
+      letter-spacing: -0.025em;
+      line-height: 1.32;
       color: var(--dl-ink);
       overflow-wrap: anywhere;
     }
 
     @media (min-width: 768px) {
       .dl-case-title {
-        font-size: 26px;
+        font-size: 23px;
       }
     }
 
     .dl-case-subtitle {
       margin: 0;
-      font-size: 14px;
+      font-size: 13.5px;
       color: var(--dl-muted);
       overflow-wrap: anywhere;
     }
 
-    /* Panel 1: Lens Studio 2-Column Layout */
+    /* =====================================================================
+     * Panel 1: Split-Pane Reading Canvas + Sticky Inspector
+     * ===================================================================== */
     .dl-lens-grid {
       display: grid;
       grid-template-columns: minmax(0, 1fr);
-      gap: 18px;
+      gap: 16px;
       align-items: start;
       min-width: 0;
     }
 
     @media (min-width: 960px) {
       .dl-lens-grid {
-        grid-template-columns: minmax(0, 1.38fr) minmax(0, 1fr);
-        gap: 24px;
+        grid-template-columns: minmax(0, 1.32fr) minmax(0, 1fr);
+        gap: 20px;
       }
     }
 
@@ -582,41 +675,38 @@
       background: var(--dl-surface);
       border: 1px solid var(--dl-border);
       border-radius: 10px;
-      box-shadow: var(--dl-shadow);
       min-width: 0;
       max-width: 100%;
     }
 
     .dl-passage-card {
-      padding: 20px 18px;
+      padding: 22px 20px;
     }
 
     @media (min-width: 768px) {
       .dl-passage-card {
-        padding: 26px 30px;
+        padding: 28px 32px;
       }
     }
 
     .dl-context-note {
-      margin: 0 0 18px;
-      padding: 10px 14px;
-      border-left: 3px solid var(--dl-border-strong);
-      background: var(--dl-subtle);
-      border-radius: 0 6px 6px 0;
-      font-size: 13.5px;
+      margin: 0 0 20px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--dl-border);
+      font-size: 13px;
+      line-height: 1.6;
       color: var(--dl-muted);
       overflow-wrap: anywhere;
     }
 
     .dl-passage-body {
       min-width: 0;
-      max-width: 100%;
+      max-width: 68ch;
     }
 
     .dl-paragraph {
       margin: 0 0 20px;
-      font-family: var(--dl-font-serif);
-      font-size: 16px;
+      font-size: 15.5px;
       line-height: 1.98;
       color: var(--dl-ink);
       overflow-wrap: anywhere;
@@ -625,97 +715,73 @@
 
     @media (min-width: 768px) {
       .dl-paragraph {
-        font-size: 17px;
+        font-size: 16px;
       }
     }
 
     .dl-paragraph:last-of-type {
-      margin-bottom: 6px;
+      margin-bottom: 0;
     }
 
-    .dl-para-num {
-      display: inline-block;
-      margin-right: 8px;
-      font-family: var(--dl-font-mono);
-      font-size: 12px;
-      color: var(--dl-muted);
-      user-select: none;
-    }
-
-    /* Multi-Lens Span Highlights */
+    /* Surgical Linear Span Highlights (clean tinted bands + bottom hairline) */
     mark.dl-span {
       background: transparent;
       color: inherit;
-      padding: 1px 2px 2px;
-      border-radius: 3px;
+      padding: 2px 3px 3px;
+      border-radius: 4px;
       cursor: pointer;
-      text-underline-offset: 4px;
-      text-decoration-skip-ink: none;
-      transition: background-color 140ms ease, box-shadow 140ms ease;
+      text-decoration: none;
+      transition: background-color 140ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 140ms cubic-bezier(0.16, 1, 0.3, 1);
     }
 
     mark.dl-span.dl-lens-1 {
       background: var(--dl-l1-tint);
-      text-decoration: underline solid var(--dl-l1) 2px;
+      box-shadow: inset 0 -1.5px 0 var(--dl-l1);
     }
     mark.dl-span.dl-lens-2 {
       background: var(--dl-l2-tint);
-      text-decoration: underline dashed var(--dl-l2) 2px;
+      box-shadow: inset 0 -1.5px 0 var(--dl-l2);
     }
     mark.dl-span.dl-lens-3 {
       background: var(--dl-l3-tint);
-      text-decoration: underline double var(--dl-l3) 2px;
+      box-shadow: inset 0 -1.5px 0 var(--dl-l3);
     }
     mark.dl-span.dl-lens-4 {
       background: var(--dl-l4-tint);
-      text-decoration: underline dotted var(--dl-l4) 2.5px;
+      box-shadow: inset 0 -1.5px 0 var(--dl-l4);
     }
     mark.dl-span.dl-lens-5 {
       background: var(--dl-l5-tint);
-      text-decoration: underline wavy var(--dl-l5) 1.5px;
+      box-shadow: inset 0 -1.5px 0 var(--dl-l5);
     }
 
     mark.dl-span.dl-span-multi {
       background-color: var(--dl-multi-tint);
       background-image: var(--dl-multi-grad);
       background-position: 0 100%;
-      background-size: 100% 3px;
+      background-size: 100% 2px;
       background-repeat: no-repeat;
       padding-bottom: 4px;
-      text-decoration: none;
     }
 
     mark.dl-span.dl-lens-1.is-active,
-    mark.dl-span.dl-lens-1:hover {
-      background: var(--dl-l1-active);
-    }
+    mark.dl-span.dl-lens-1:hover { background: var(--dl-l1-active); }
     mark.dl-span.dl-lens-2.is-active,
-    mark.dl-span.dl-lens-2:hover {
-      background: var(--dl-l2-active);
-    }
+    mark.dl-span.dl-lens-2:hover { background: var(--dl-l2-active); }
     mark.dl-span.dl-lens-3.is-active,
-    mark.dl-span.dl-lens-3:hover {
-      background: var(--dl-l3-active);
-    }
+    mark.dl-span.dl-lens-3:hover { background: var(--dl-l3-active); }
     mark.dl-span.dl-lens-4.is-active,
-    mark.dl-span.dl-lens-4:hover {
-      background: var(--dl-l4-active);
-    }
+    mark.dl-span.dl-lens-4:hover { background: var(--dl-l4-active); }
     mark.dl-span.dl-lens-5.is-active,
-    mark.dl-span.dl-lens-5:hover {
-      background: var(--dl-l5-active);
-    }
-
+    mark.dl-span.dl-lens-5:hover { background: var(--dl-l5-active); }
     mark.dl-span.dl-span-multi.is-active,
-    mark.dl-span.dl-span-multi:hover {
-      background-color: var(--dl-multi-active);
-    }
+    mark.dl-span.dl-span-multi:hover { background-color: var(--dl-multi-active); }
 
     mark.dl-span.is-active {
-      box-shadow: 0 0 0 2px var(--dl-focus);
+      box-shadow: 0 0 0 1.5px var(--dl-focus);
     }
 
-    /* Empty-span CSS pigment dots (zero text nodes) */
+    /* Multi-lens micro pigment indicators */
     .dl-span-dots {
       display: inline-flex;
       align-items: center;
@@ -728,8 +794,8 @@
 
     .dl-dot {
       display: inline-block;
-      width: 6px;
-      height: 6px;
+      width: 5px;
+      height: 5px;
       border-radius: 50%;
     }
     .dl-dot-1 { background: var(--dl-l1); }
@@ -740,34 +806,34 @@
 
     /* Unanchored Notes Tray */
     .dl-unanchored-tray {
-      margin-top: 18px;
+      margin-top: 20px;
       padding-top: 14px;
       border-top: 1px dashed var(--dl-border-strong);
     }
 
     .dl-unanchored-title {
       margin: 0 0 8px;
-      font-family: var(--dl-font-mono);
       font-size: 12px;
+      font-weight: 500;
       color: var(--dl-muted);
     }
 
     .dl-unanchored-list {
       display: flex;
       flex-wrap: wrap;
-      gap: 8px;
+      gap: 6px;
     }
 
     .dl-unanchored-chip {
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      padding: 6px 10px;
+      padding: 5px 9px;
       border: 1px solid var(--dl-border-strong);
       border-radius: 6px;
       background: var(--dl-subtle);
       color: var(--dl-ink);
-      font-size: 13px;
+      font-size: 12.5px;
       cursor: pointer;
       max-width: 100%;
       text-align: left;
@@ -775,66 +841,67 @@
     }
 
     .dl-unanchored-chip.is-active {
-      box-shadow: 0 0 0 2px var(--dl-focus);
+      box-shadow: 0 0 0 1.5px var(--dl-focus);
     }
 
-    /* Reframe Prompts Section */
+    /* Reframe Section — Clean Hairline List */
     .dl-reframe-section {
-      margin-top: 18px;
-      padding: 20px 18px;
-    }
-
-    @media (min-width: 768px) {
-      .dl-reframe-section {
-        padding: 22px 26px;
-      }
-    }
-
-    .dl-section-kicker {
-      margin: 0 0 4px;
-      font-family: var(--dl-font-mono);
-      font-size: 12px;
-      letter-spacing: 0.05em;
-      text-transform: uppercase;
-      color: var(--dl-muted);
+      margin-top: 16px;
+      padding: 20px 22px;
     }
 
     .dl-section-heading {
       margin: 0 0 14px;
-      font-family: var(--dl-font-serif);
-      font-size: 18px;
-      font-weight: 700;
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
       color: var(--dl-ink);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .dl-section-count {
+      font-size: 12px;
+      font-weight: 500;
+      font-variant-numeric: tabular-nums;
+      color: var(--dl-muted);
     }
 
     .dl-reframe-list {
-      display: grid;
-      gap: 12px;
+      display: flex;
+      flex-direction: column;
     }
 
     .dl-reframe-item {
-      padding: 14px 16px;
-      border: 1px solid var(--dl-border);
-      border-left: 3.5px solid var(--dl-l5);
-      border-radius: 8px;
-      background: var(--dl-paper);
+      padding: 14px 0;
+      border-top: 1px solid var(--dl-border);
       min-width: 0;
     }
 
+    .dl-reframe-item:first-child {
+      padding-top: 0;
+      border-top: 0;
+    }
+
+    .dl-reframe-item:last-child {
+      padding-bottom: 0;
+    }
+
     .dl-reframe-old {
-      margin: 0 0 6px;
-      font-size: 13px;
+      margin: 0 0 5px;
+      font-size: 12.5px;
       color: var(--dl-muted);
       text-decoration: line-through;
       overflow-wrap: anywhere;
     }
 
     .dl-reframe-new {
-      margin: 0 0 8px;
-      font-family: var(--dl-font-serif);
-      font-size: 15.5px;
+      margin: 0 0 6px;
+      font-size: 14.5px;
       font-weight: 600;
-      line-height: 1.6;
+      line-height: 1.55;
       color: var(--dl-ink);
       overflow-wrap: anywhere;
     }
@@ -842,11 +909,12 @@
     .dl-reframe-move {
       margin: 0;
       font-size: 12.5px;
+      font-weight: 500;
       color: var(--dl-l5-ink);
       overflow-wrap: anywhere;
     }
 
-    /* Inspector Panel */
+    /* Sticky Inspector Panel — Flat Layered, Zero Nested Card-in-Card */
     .dl-inspector {
       position: static;
       min-width: 0;
@@ -856,7 +924,7 @@
     @media (min-width: 960px) {
       .dl-inspector {
         position: sticky;
-        top: 16px;
+        top: 66px;
       }
     }
 
@@ -866,85 +934,79 @@
       align-items: center;
       justify-content: space-between;
       gap: 8px;
-      padding: 14px 16px;
+      padding: 10px 16px;
       border-bottom: 1px solid var(--dl-border);
-      background: var(--dl-subtle);
-      border-radius: 10px 10px 0 0;
     }
 
     .dl-inspector-title-wrap {
       display: flex;
       align-items: center;
       gap: 8px;
-      flex-wrap: wrap;
       min-width: 0;
     }
 
     .dl-inspector-heading {
       margin: 0;
-      font-size: 14px;
+      font-size: 13px;
       font-weight: 600;
       color: var(--dl-ink);
     }
 
     .dl-inspector-counter {
-      font-family: var(--dl-font-mono);
       font-size: 12px;
+      font-variant-numeric: tabular-nums;
       color: var(--dl-muted);
     }
 
     .dl-inspector-nav {
       display: inline-flex;
       align-items: center;
-      gap: 6px;
+      gap: 4px;
     }
 
     .dl-inspector-body {
-      padding: 16px;
-      display: grid;
-      gap: 14px;
+      padding: 16px 18px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
       min-width: 0;
     }
 
     .dl-overlap-banner {
-      padding: 8px 12px;
+      padding: 7px 10px;
       border-radius: 6px;
       background: var(--dl-multi-tint);
-      border: 1px solid var(--dl-border-strong);
-      font-size: 12.5px;
+      border: 1px solid var(--dl-border);
+      font-size: 12px;
       font-weight: 500;
       color: var(--dl-ink);
     }
 
     .dl-ann-card {
-      padding: 14px 15px;
-      border: 1px solid var(--dl-border);
-      border-left-width: 4px;
-      border-radius: 8px;
-      background: var(--dl-paper);
+      padding-top: 16px;
+      border-top: 1px solid var(--dl-border);
       min-width: 0;
     }
 
-    .dl-ann-card[data-lens="1"] { border-left-color: var(--dl-l1); }
-    .dl-ann-card[data-lens="2"] { border-left-color: var(--dl-l2); }
-    .dl-ann-card[data-lens="3"] { border-left-color: var(--dl-l3); }
-    .dl-ann-card[data-lens="4"] { border-left-color: var(--dl-l4); }
-    .dl-ann-card[data-lens="5"] { border-left-color: var(--dl-l5); }
+    .dl-ann-card:first-of-type {
+      padding-top: 0;
+      border-top: 0;
+    }
 
     .dl-ann-badges {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       gap: 6px;
-      margin-bottom: 8px;
+      margin-bottom: 10px;
     }
 
     .dl-lens-badge {
       display: inline-flex;
       align-items: center;
+      gap: 5px;
       padding: 2px 8px;
-      border-radius: 4px;
-      font-family: var(--dl-font-mono);
+      border-radius: 5px;
       font-size: 12px;
       font-weight: 600;
     }
@@ -956,73 +1018,73 @@
     .dl-lens-badge[data-lens="5"] { background: var(--dl-l5-tint); color: var(--dl-l5-ink); }
 
     .dl-mech-badge {
-      padding: 2px 8px;
-      border-radius: 4px;
+      padding: 2px 7px;
+      border-radius: 5px;
       background: var(--dl-subtle);
-      border: 1px solid var(--dl-border);
       font-family: var(--dl-font-mono);
-      font-size: 12px;
+      font-size: 11.5px;
       color: var(--dl-muted);
       overflow-wrap: anywhere;
     }
 
     .dl-ann-title {
-      margin: 0 0 8px;
-      font-family: var(--dl-font-serif);
-      font-size: 16px;
-      font-weight: 700;
-      line-height: 1.45;
+      margin: 0 0 10px;
+      font-size: 15.5px;
+      font-weight: 600;
+      letter-spacing: -0.015em;
+      line-height: 1.4;
       color: var(--dl-ink);
       overflow-wrap: anywhere;
     }
 
     .dl-ann-quote {
-      margin: 0 0 10px;
-      padding: 6px 10px;
-      border-left: 2px solid var(--dl-border-strong);
-      background: var(--dl-surface);
-      font-family: var(--dl-font-serif);
-      font-size: 13.5px;
+      margin: 0 0 12px;
+      padding: 8px 11px;
+      border-radius: 6px;
+      background: var(--dl-subtle);
+      font-size: 13px;
+      line-height: 1.55;
       color: var(--dl-muted);
       overflow-wrap: anywhere;
     }
 
-    .dl-ann-summary,
-    .dl-ann-deepcut {
+    .dl-ann-summary {
       margin: 0 0 10px;
-      font-size: 14px;
+      font-size: 13.8px;
       line-height: 1.72;
       color: var(--dl-ink);
       overflow-wrap: anywhere;
     }
 
     .dl-ann-deepcut {
+      margin: 0 0 12px;
+      font-size: 13px;
+      line-height: 1.68;
       color: var(--dl-muted);
-      font-size: 13.5px;
+      overflow-wrap: anywhere;
     }
 
     .dl-prompt-box {
-      margin: 10px 0;
-      padding: 10px 12px;
-      border-radius: 6px;
-      background: var(--dl-surface);
-      border: 1px solid var(--dl-border-strong);
+      margin: 12px 0;
+      padding: 11px 13px;
+      border-radius: 8px;
+      background: var(--dl-subtle);
+      border: 1px solid var(--dl-border);
       min-width: 0;
     }
 
     .dl-prompt-label {
       display: block;
       margin-bottom: 4px;
-      font-family: var(--dl-font-mono);
-      font-size: 12px;
+      font-size: 11.5px;
+      font-weight: 600;
       color: var(--dl-muted);
     }
 
     .dl-prompt-text {
       margin: 0;
-      font-family: var(--dl-font-serif);
-      font-size: 14.5px;
-      font-weight: 600;
+      font-size: 13.8px;
+      font-weight: 500;
       line-height: 1.6;
       color: var(--dl-ink);
       overflow-wrap: anywhere;
@@ -1031,26 +1093,26 @@
     .dl-concept-tags {
       display: flex;
       flex-wrap: wrap;
-      gap: 6px;
-      margin: 10px 0 8px;
+      gap: 5px;
+      margin: 10px 0 4px;
     }
 
     .dl-sources-block {
-      margin-top: 10px;
-      padding-top: 8px;
+      margin-top: 12px;
+      padding-top: 10px;
       border-top: 1px solid var(--dl-border);
     }
 
     .dl-sources-title {
-      margin: 0 0 6px;
-      font-family: var(--dl-font-mono);
-      font-size: 12px;
+      margin: 0 0 7px;
+      font-size: 11.5px;
+      font-weight: 600;
       color: var(--dl-muted);
     }
 
     .dl-source-list {
       margin: 0;
-      padding-left: 16px;
+      padding-left: 15px;
       display: grid;
       gap: 6px;
     }
@@ -1058,48 +1120,48 @@
     .dl-source-item {
       font-size: 12.5px;
       line-height: 1.55;
-      color: var(--dl-ink);
+      color: var(--dl-muted);
       overflow-wrap: anywhere;
     }
 
     .dl-status-pill {
       display: inline-block;
-      margin-left: 4px;
-      padding: 1px 6px;
+      margin-left: 5px;
+      padding: 1px 5px;
       border-radius: 4px;
       background: var(--dl-subtle);
-      border: 1px solid var(--dl-border);
       font-family: var(--dl-font-mono);
-      font-size: 12px;
+      font-size: 11px;
       color: var(--dl-muted);
     }
 
     .dl-source-link {
       color: var(--dl-l4-ink);
       text-decoration: underline;
+      text-underline-offset: 2px;
       margin-left: 6px;
       overflow-wrap: anywhere;
     }
 
-    /* Panel 2: Inline SVG Tension Map */
+    /* =====================================================================
+     * Panel 2: Inline SVG Tension & Mediation Map
+     * ===================================================================== */
     .dl-map-toolbar {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
       gap: 10px;
-      padding: 12px 16px;
+      padding: 10px 16px;
       border-bottom: 1px solid var(--dl-border);
-      background: var(--dl-subtle);
-      border-radius: 10px 10px 0 0;
     }
 
     .dl-map-legend {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
-      gap: 10px;
-      font-size: 12.5px;
+      gap: 12px;
+      font-size: 12px;
       color: var(--dl-muted);
     }
 
@@ -1110,8 +1172,8 @@
     }
 
     .dl-legend-swatch {
-      width: 16px;
-      height: 3px;
+      width: 10px;
+      height: 2.5px;
       border-radius: 2px;
       display: inline-block;
     }
@@ -1119,15 +1181,15 @@
     .dl-map-zoom-controls {
       display: inline-flex;
       align-items: center;
-      gap: 6px;
+      gap: 4px;
       flex-wrap: wrap;
     }
 
     .dl-zoom-readout {
-      font-family: var(--dl-font-mono);
-      font-size: 12.5px;
+      font-size: 12px;
+      font-variant-numeric: tabular-nums;
       color: var(--dl-muted);
-      min-width: 44px;
+      min-width: 42px;
       text-align: center;
     }
 
@@ -1136,82 +1198,88 @@
       max-width: 100%;
       overflow: auto;
       -webkit-overflow-scrolling: touch;
-      background: var(--dl-surface);
-      padding: 12px;
+      background-color: var(--dl-paper);
+      background-image: radial-gradient(var(--dl-dot-grid) 1px, transparent 1px);
+      background-size: 20px 20px;
+      padding: 16px;
     }
 
     .dl-map-svg {
       display: block;
       margin: 0 auto;
-      background: var(--dl-paper);
-      border: 1px solid var(--dl-border);
-      border-radius: 8px;
+      background: transparent;
     }
 
     .dl-map-node {
       cursor: pointer;
-      transition: opacity 160ms ease;
+      transition: opacity 150ms ease;
     }
 
     .dl-map-node.is-dimmed {
-      opacity: 0.24;
+      opacity: 0.22;
     }
 
     .dl-map-edge {
-      transition: opacity 160ms ease;
+      transition: opacity 150ms ease;
     }
 
     .dl-map-edge.is-dimmed {
-      opacity: 0.18;
+      opacity: 0.16;
     }
 
     .dl-map-node-card {
       fill: var(--dl-surface);
       stroke: var(--dl-border-strong);
-      stroke-width: 1.4;
+      stroke-width: 1.2;
+    }
+
+    .dl-map-node:hover .dl-map-node-card {
+      stroke: var(--dl-muted);
     }
 
     .dl-map-node.is-active .dl-map-node-card {
       stroke: var(--dl-focus);
-      stroke-width: 2.6;
+      stroke-width: 2;
     }
 
     .dl-map-node-eyebrow {
-      font-family: var(--dl-font-mono);
-      font-size: 13.5px;
+      font-family: var(--dl-font-sans);
+      font-size: 12px;
+      font-weight: 500;
       fill: var(--dl-muted);
     }
 
     .dl-map-node-title {
-      font-family: var(--dl-font-serif);
-      font-size: 14px;
-      font-weight: 700;
+      font-family: var(--dl-font-sans);
+      font-size: 13.5px;
+      font-weight: 600;
       fill: var(--dl-ink);
     }
 
     .dl-map-edge-halo {
       fill: var(--dl-surface);
-      fill-opacity: 0.94;
-      stroke: var(--dl-border);
+      fill-opacity: 0.96;
+      stroke: var(--dl-border-strong);
       stroke-width: 1;
     }
 
     .dl-map-edge-label {
       font-family: var(--dl-font-sans);
-      font-size: 13.5px;
+      font-size: 12px;
+      font-weight: 500;
       fill: var(--dl-ink);
     }
 
     .dl-map-empty-text {
-      font-family: var(--dl-font-serif);
-      font-size: 15px;
+      font-family: var(--dl-font-sans);
+      font-size: 14px;
       fill: var(--dl-muted);
     }
 
     .dl-map-detail {
-      padding: 18px 20px;
+      padding: 16px 20px;
       border-top: 1px solid var(--dl-border);
-      background: var(--dl-paper);
+      background: var(--dl-surface);
       border-radius: 0 0 10px 10px;
       min-width: 0;
     }
@@ -1225,75 +1293,86 @@
     }
 
     .dl-map-detail-title {
-      margin: 0;
-      font-family: var(--dl-font-serif);
-      font-size: 18px;
-      font-weight: 700;
+      margin: 0 0 6px;
+      font-size: 16px;
+      font-weight: 600;
+      letter-spacing: -0.015em;
       color: var(--dl-ink);
       overflow-wrap: anywhere;
     }
 
     .dl-map-detail-prose {
       margin: 0 0 12px;
-      font-size: 14.5px;
-      line-height: 1.7;
-      color: var(--dl-ink);
+      font-size: 13.8px;
+      line-height: 1.65;
+      color: var(--dl-muted);
       overflow-wrap: anywhere;
     }
 
     .dl-map-rel-list {
       display: flex;
       flex-wrap: wrap;
-      gap: 8px;
+      gap: 6px;
     }
 
     .dl-map-rel-chip {
       display: inline-flex;
       align-items: center;
-      gap: 6px;
-      padding: 5px 10px;
+      gap: 5px;
+      padding: 4px 9px;
       border-radius: 6px;
       border: 1px solid var(--dl-border-strong);
-      background: var(--dl-surface);
+      background: var(--dl-subtle);
       color: var(--dl-ink);
-      font-size: 13px;
+      font-size: 12.5px;
       cursor: pointer;
       max-width: 100%;
       overflow-wrap: anywhere;
+      transition: background-color 140ms ease, border-color 140ms ease;
     }
 
     .dl-map-rel-chip:hover {
-      background: var(--dl-subtle);
+      background: var(--dl-elevated);
+      border-color: var(--dl-muted);
     }
 
-    /* Panel 3: Dual Electric Monks */
+    /* =====================================================================
+     * Panel 3: Dual Electric Monks — Clean Split Comparison
+     * ===================================================================== */
     .dl-monks-wrap {
       display: grid;
-      gap: 20px;
+      gap: 16px;
       min-width: 0;
     }
 
     .dl-seed-banner {
       padding: 20px 22px;
-      border-left: 4px solid var(--dl-l4);
+    }
+
+    .dl-seed-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 10px;
+      font-size: 12px;
+      color: var(--dl-muted);
     }
 
     .dl-seed-question {
-      margin: 8px 0 12px;
-      font-family: var(--dl-font-serif);
-      font-size: 18px;
-      font-weight: 700;
-      line-height: 1.58;
+      margin: 0 0 10px;
+      font-size: 17px;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      line-height: 1.48;
       color: var(--dl-ink);
       overflow-wrap: anywhere;
     }
 
     .dl-isolation-notice {
       margin: 0;
-      padding: 10px 12px;
-      border-radius: 6px;
-      background: var(--dl-subtle);
-      font-size: 13.5px;
+      font-size: 13px;
+      line-height: 1.6;
       color: var(--dl-muted);
       overflow-wrap: anywhere;
     }
@@ -1301,7 +1380,7 @@
     .dl-monks-grid {
       display: grid;
       grid-template-columns: minmax(0, 1fr);
-      gap: 18px;
+      gap: 16px;
       min-width: 0;
     }
 
@@ -1312,24 +1391,32 @@
     }
 
     .dl-monk-card {
-      padding: 20px;
-      border-top: 5px solid var(--dl-border-strong);
+      padding: 22px;
       min-width: 0;
     }
 
-    .dl-monk-card.dl-monk-a {
-      border-top-color: var(--dl-monk-a);
+    .dl-monk-head {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 4px;
     }
 
-    .dl-monk-card.dl-monk-b {
-      border-top-color: var(--dl-monk-b);
+    .dl-monk-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      flex-shrink: 0;
     }
+
+    .dl-monk-a .dl-monk-dot { background: var(--dl-monk-a); }
+    .dl-monk-b .dl-monk-dot { background: var(--dl-monk-b); }
 
     .dl-monk-name {
-      margin: 0 0 4px;
-      font-family: var(--dl-font-serif);
-      font-size: 18px;
-      font-weight: 700;
+      margin: 0;
+      font-size: 16px;
+      font-weight: 600;
+      letter-spacing: -0.015em;
       overflow-wrap: anywhere;
     }
 
@@ -1337,33 +1424,33 @@
     .dl-monk-b .dl-monk-name { color: var(--dl-monk-b-ink); }
 
     .dl-monk-paradigm {
-      margin: 0 0 14px;
-      font-family: var(--dl-font-mono);
+      margin: 0 0 16px;
       font-size: 12.5px;
       color: var(--dl-muted);
       overflow-wrap: anywhere;
     }
 
     .dl-monk-section {
-      margin-bottom: 14px;
+      padding-top: 14px;
+      margin-top: 14px;
+      border-top: 1px solid var(--dl-border);
     }
 
-    .dl-monk-section:last-child {
-      margin-bottom: 0;
+    .dl-monk-section:first-of-type {
+      padding-top: 14px;
+      margin-top: 0;
     }
 
     .dl-monk-label {
       margin: 0 0 6px;
-      font-family: var(--dl-font-mono);
       font-size: 12px;
-      letter-spacing: 0.04em;
+      font-weight: 600;
       color: var(--dl-muted);
     }
 
     .dl-monk-thesis {
       margin: 0;
-      font-family: var(--dl-font-serif);
-      font-size: 15.5px;
+      font-size: 14.5px;
       line-height: 1.72;
       color: var(--dl-ink);
       overflow-wrap: anywhere;
@@ -1371,10 +1458,10 @@
 
     .dl-monk-list {
       margin: 0;
-      padding-left: 18px;
+      padding-left: 17px;
       display: grid;
       gap: 6px;
-      font-size: 14px;
+      font-size: 13.5px;
       line-height: 1.65;
       color: var(--dl-ink);
     }
@@ -1384,33 +1471,37 @@
     }
 
     .dl-costs-box {
-      padding: 10px 12px;
-      border-radius: 6px;
+      padding: 12px 14px;
+      border-radius: 8px;
       border: 1px solid var(--dl-border);
     }
 
-    .dl-monk-a .dl-costs-box { background: var(--dl-monk-a-tint); }
-    .dl-monk-b .dl-costs-box { background: var(--dl-monk-b-tint); }
+    .dl-monk-a .dl-costs-box {
+      background: var(--dl-monk-a-tint);
+      border-color: var(--dl-monk-a-border);
+    }
+    .dl-monk-b .dl-costs-box {
+      background: var(--dl-monk-b-tint);
+      border-color: var(--dl-monk-b-border);
+    }
 
     .dl-stress-box {
       margin: 0;
-      padding: 10px 12px;
-      border-radius: 6px;
-      background: var(--dl-subtle);
       font-size: 13.5px;
       line-height: 1.65;
-      color: var(--dl-ink);
+      color: var(--dl-muted);
       overflow-wrap: anywhere;
     }
 
+    /* Phase 3 Collision Grid */
     .dl-collision-card {
-      padding: 22px 20px;
+      padding: 22px;
     }
 
     .dl-collision-grid {
       display: grid;
       grid-template-columns: minmax(0, 1fr);
-      gap: 16px;
+      gap: 14px;
       min-width: 0;
     }
 
@@ -1430,28 +1521,29 @@
 
     .dl-collision-block-title {
       margin: 0 0 10px;
-      font-family: var(--dl-font-serif);
-      font-size: 15.5px;
-      font-weight: 700;
+      font-size: 13.5px;
+      font-weight: 600;
       color: var(--dl-ink);
     }
 
     .dl-axis-item {
-      padding: 10px 12px;
-      border: 1px solid var(--dl-border);
-      border-radius: 6px;
-      background: var(--dl-surface);
-      margin-bottom: 10px;
+      padding: 10px 0;
+      border-top: 1px solid var(--dl-border);
     }
 
-    .dl-axis-item:last-child {
-      margin-bottom: 0;
+    .dl-axis-item:first-of-type {
+      padding-top: 0;
+      border-top: 0;
+    }
+
+    .dl-axis-item:last-of-type {
+      padding-bottom: 0;
     }
 
     .dl-axis-title {
       margin: 0 0 6px;
       font-weight: 600;
-      font-size: 14px;
+      font-size: 13.5px;
       color: var(--dl-ink);
       overflow-wrap: anywhere;
     }
@@ -1466,20 +1558,22 @@
     .dl-axis-pull-a { color: var(--dl-monk-a-ink); }
     .dl-axis-pull-b { color: var(--dl-monk-b-ink); }
 
-    /* Panel 4: Custom Text & JSON Studio */
+    /* =====================================================================
+     * Panel 4: Custom Text & JSON Studio
+     * ===================================================================== */
     .dl-studio-wrap {
       display: grid;
-      gap: 18px;
+      gap: 16px;
       min-width: 0;
     }
 
     .dl-studio-error {
-      padding: 12px 14px;
+      padding: 10px 14px;
       border-radius: 8px;
       border: 1px solid var(--dl-error-border);
       background: var(--dl-error-bg);
       color: var(--dl-error);
-      font-size: 13.5px;
+      font-size: 13px;
       font-weight: 500;
       overflow-wrap: anywhere;
     }
@@ -1487,17 +1581,17 @@
     .dl-studio-notice {
       padding: 10px 14px;
       border-radius: 8px;
-      border: 1px solid var(--dl-border-strong);
+      border: 1px solid var(--dl-ok-border);
       background: var(--dl-ok-bg);
       color: var(--dl-ok);
-      font-size: 13.5px;
+      font-size: 13px;
       overflow-wrap: anywhere;
     }
 
     .dl-studio-grid {
       display: grid;
       grid-template-columns: minmax(0, 1fr);
-      gap: 20px;
+      gap: 16px;
       min-width: 0;
     }
 
@@ -1508,10 +1602,10 @@
     }
 
     .dl-studio-card {
-      padding: 20px;
+      padding: 20px 22px;
       display: flex;
       flex-direction: column;
-      gap: 12px;
+      gap: 14px;
       min-width: 0;
     }
 
@@ -1535,8 +1629,8 @@
     }
 
     .dl-label {
-      font-size: 13px;
-      font-weight: 600;
+      font-size: 12.5px;
+      font-weight: 500;
       color: var(--dl-ink);
     }
 
@@ -1545,13 +1639,21 @@
       width: 100%;
       max-width: 100%;
       min-width: 0;
-      padding: 9px 11px;
+      padding: 8px 11px;
       border: 1px solid var(--dl-border-strong);
       border-radius: 6px;
       background: var(--dl-paper);
       color: var(--dl-ink);
-      font-size: 14px;
+      font-size: 13.5px;
       line-height: 1.55;
+      transition: border-color 140ms ease, box-shadow 140ms ease;
+    }
+
+    .dl-input:focus,
+    .dl-textarea:focus {
+      border-color: var(--dl-focus);
+      box-shadow: 0 0 0 2px var(--dl-focus-ring);
+      outline: none;
     }
 
     .dl-textarea {
@@ -1561,7 +1663,7 @@
     .dl-textarea-mono {
       font-family: var(--dl-font-mono);
       font-size: 13px;
-      line-height: 1.5;
+      line-height: 1.52;
     }
 
     .dl-studio-actions {
@@ -1569,7 +1671,7 @@
       flex-wrap: wrap;
       align-items: center;
       gap: 8px;
-      margin-top: 4px;
+      margin-top: 2px;
     }
 
     .dl-draft-list {
@@ -1582,11 +1684,11 @@
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      padding: 4px 9px;
+      padding: 3px 8px;
       border-radius: 6px;
       background: var(--dl-subtle);
       border: 1px solid var(--dl-border);
-      font-size: 12.5px;
+      font-size: 12px;
       max-width: 100%;
       overflow-wrap: anywhere;
     }
@@ -1600,18 +1702,42 @@
       padding: 0 2px;
     }
 
+    .dl-studio-card .dl-select {
+      height: 39px;
+      font-size: 13.5px;
+      background-color: var(--dl-paper);
+    }
+
     .dl-file-label {
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      font-size: 13px;
+      font-size: 12.5px;
       color: var(--dl-muted);
       flex-wrap: wrap;
     }
 
-    /* Empty State Card */
+    .dl-file-label input[type="file"]::file-selector-button {
+      height: 28px;
+      padding: 0 10px;
+      margin-right: 8px;
+      border: 1px solid var(--dl-border-strong);
+      border-radius: 6px;
+      background: var(--dl-subtle);
+      color: var(--dl-ink);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 500;
+      cursor: pointer;
+    }
+
+    .dl-file-label input[type="file"]::file-selector-button:hover {
+      background: var(--dl-elevated);
+    }
+
+    /* Empty State */
     .dl-empty-card {
-      padding: 28px 20px;
+      padding: 32px 20px;
       text-align: center;
       color: var(--dl-muted);
       display: grid;
@@ -1621,19 +1747,21 @@
 
     .dl-empty-title {
       margin: 0;
-      font-family: var(--dl-font-serif);
-      font-size: 17px;
+      font-size: 15px;
+      font-weight: 600;
       color: var(--dl-ink);
     }
 
     .dl-empty-desc {
       margin: 0;
-      max-width: 520px;
-      font-size: 14px;
+      max-width: 480px;
+      font-size: 13.5px;
       overflow-wrap: anywhere;
     }
 
-    /* Export Modal */
+    /* =====================================================================
+     * Export Modal — Linear Command Dialog
+     * ===================================================================== */
     .dl-modal-backdrop {
       position: fixed;
       inset: 0;
@@ -1641,19 +1769,21 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      padding: 12px;
+      padding: 16px;
       background: var(--dl-modal-backdrop);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
       overflow-y: auto;
     }
 
     .dl-modal-card {
-      width: min(780px, 100%);
+      width: min(760px, 100%);
       max-width: 100%;
       background: var(--dl-surface);
       border: 1px solid var(--dl-border-strong);
       border-radius: 12px;
-      box-shadow: 0 14px 40px rgba(0, 0, 0, 0.28);
-      padding: 18px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.32);
+      padding: 18px 20px;
       display: flex;
       flex-direction: column;
       gap: 12px;
@@ -1672,15 +1802,14 @@
 
     .dl-modal-title {
       margin: 0;
-      font-family: var(--dl-font-serif);
-      font-size: 18px;
-      font-weight: 700;
+      font-size: 15px;
+      font-weight: 600;
       color: var(--dl-ink);
     }
 
     .dl-modal-meta {
       font-family: var(--dl-font-mono);
-      font-size: 12px;
+      font-size: 11.5px;
       color: var(--dl-muted);
       overflow-wrap: anywhere;
     }
@@ -1690,7 +1819,7 @@
       max-width: 100%;
       height: 300px;
       padding: 12px;
-      border: 1px solid var(--dl-border-strong);
+      border: 1px solid var(--dl-border);
       border-radius: 8px;
       background: var(--dl-paper);
       color: var(--dl-ink);
@@ -1709,7 +1838,7 @@
     }
 
     .dl-modal-status {
-      font-size: 13px;
+      font-size: 12.5px;
       color: var(--dl-muted);
       overflow-wrap: anywhere;
     }
@@ -1721,11 +1850,11 @@
       gap: 8px;
     }
 
-    /* Footer */
+    /* Minimal Quiet Footer */
     .dl-footer {
       border-top: 1px solid var(--dl-border);
-      padding: 16px 0 28px;
-      font-size: 12.5px;
+      padding: 14px 0 24px;
+      font-size: 12px;
       color: var(--dl-muted);
     }
 
@@ -1747,16 +1876,26 @@
 </head>
 <body data-dl-theme="light">
   <div class="dl-app" id="dl-app" data-theme="light">
-    <div class="dl-pigment-bar" aria-hidden="true">
-      <span></span><span></span><span></span><span></span><span></span>
-    </div>
-
     <header class="dl-header" role="banner">
       <div class="dl-container">
-        <div class="dl-header-top">
-          <div class="dl-brand">
-            <h1 class="dl-brand-title">Dialectica</h1>
-            <span class="dl-brand-sub">思辨显影画布 · 非前现代五阶分析工坊</span>
+        <div class="dl-header-bar">
+          <div class="dl-header-left">
+            <div class="dl-brand">
+              <svg class="dl-brand-mark" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polygon points="10 2 18 10 10 18 2 10 10 2"></polygon>
+                <line x1="10" y1="2" x2="10" y2="18"></line>
+              </svg>
+              <h1 class="dl-brand-title">Dialectica</h1>
+            </div>
+
+            <span class="dl-vdiv" aria-hidden="true"></span>
+
+            <nav class="dl-tabbar" role="tablist" aria-label="视图导航">
+              <button type="button" class="dl-tab" role="tab" id="dl-tab-lens" data-testid="tab-lens" data-tab="lens" aria-selected="true" aria-controls="dl-panel-lens">显影</button>
+              <button type="button" class="dl-tab" role="tab" id="dl-tab-map" data-testid="tab-map" data-tab="map" aria-selected="false" aria-controls="dl-panel-map">图谱</button>
+              <button type="button" class="dl-tab" role="tab" id="dl-tab-monks" data-testid="tab-monks" data-tab="monks" aria-selected="false" aria-controls="dl-panel-monks">双电子僧侣</button>
+              <button type="button" class="dl-tab" role="tab" id="dl-tab-studio" data-testid="tab-studio" data-tab="studio" aria-selected="false" aria-controls="dl-panel-studio">工坊</button>
+            </nav>
           </div>
 
           <div class="dl-header-controls">
@@ -1765,26 +1904,24 @@
               <select id="dl-case-selector" class="dl-select" data-testid="case-selector" aria-label="选择思辨案例"></select>
             </div>
             <div class="dl-utility-group">
-              <button type="button" class="dl-btn" data-testid="export-wiki-btn">导出 Wiki .md</button>
-              <button type="button" class="dl-btn" data-testid="export-canvas-btn">导出 Canvas</button>
-              <button type="button" class="dl-btn" data-testid="theme-toggle" aria-pressed="false">暗色研读</button>
+              <button type="button" class="dl-btn" data-testid="export-wiki-btn">
+                <svg class="dl-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2h5.5L13 5.5V14H4z"/><path d="M9.5 2v3.5H13"/></svg>
+                <span>Wiki</span>
+              </button>
+              <button type="button" class="dl-btn" data-testid="export-canvas-btn">
+                <svg class="dl-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2.5" width="4.5" height="4.5" rx="1"/><rect x="9.5" y="9" width="4.5" height="4.5" rx="1"/><path d="M6.5 4.8h2a1.5 1.5 0 0 1 1.5 1.5V9"/></svg>
+                <span>Canvas</span>
+              </button>
+              <button type="button" class="dl-btn" data-testid="theme-toggle" aria-pressed="false" aria-label="切换明暗主题">暗色</button>
             </div>
           </div>
         </div>
-
-        <nav class="dl-tabbar" role="tablist" aria-label="视图导航">
-          <button type="button" class="dl-tab" role="tab" id="dl-tab-lens" data-testid="tab-lens" data-tab="lens" aria-selected="true" aria-controls="dl-panel-lens">思辨显影</button>
-          <button type="button" class="dl-tab" role="tab" id="dl-tab-map" data-testid="tab-map" data-tab="map" aria-selected="false" aria-controls="dl-panel-map">张力图谱</button>
-          <button type="button" class="dl-tab" role="tab" id="dl-tab-monks" data-testid="tab-monks" data-tab="monks" aria-selected="false" aria-controls="dl-panel-monks">双电子僧侣对撞</button>
-          <button type="button" class="dl-tab" role="tab" id="dl-tab-studio" data-testid="tab-studio" data-tab="studio" aria-selected="false" aria-controls="dl-panel-studio">自定义工坊</button>
-        </nav>
       </div>
     </header>
 
     <div class="dl-lens-bar-wrap" id="dl-lens-bar-wrap">
       <div class="dl-container">
         <div class="dl-lens-bar" role="toolbar" aria-label="五阶理论滤镜筛选">
-          <span class="dl-lens-bar-label">滤镜</span>
           <button type="button" class="dl-lens-chip" data-testid="lens-toggle-1" data-lens="1" aria-pressed="true">
             <span class="dl-chip-dot" aria-hidden="true"></span>
             <span>L1 符号语用</span>
@@ -1811,8 +1948,8 @@
             <span class="dl-chip-count" id="dl-count-5">0</span>
           </button>
           <div class="dl-lens-actions">
-            <button type="button" class="dl-btn dl-btn-mini" data-testid="lens-toggle-all">全部开启</button>
-            <button type="button" class="dl-btn dl-btn-mini" data-testid="lens-clear-all">清空滤镜</button>
+            <button type="button" class="dl-btn dl-btn-mini" data-testid="lens-toggle-all">全选</button>
+            <button type="button" class="dl-btn dl-btn-mini" data-testid="lens-clear-all">清空</button>
           </div>
         </div>
       </div>
@@ -1842,12 +1979,12 @@
             <aside class="dl-card dl-inspector" data-testid="inspector-panel" aria-label="思辨批注检视器">
               <div class="dl-inspector-head">
                 <div class="dl-inspector-title-wrap">
-                  <h3 class="dl-inspector-heading">思辨检视器</h3>
-                  <span class="dl-inspector-counter" id="dl-inspector-counter">0 条</span>
+                  <h3 class="dl-inspector-heading">检视</h3>
+                  <span class="dl-inspector-counter" id="dl-inspector-counter">0 / 0</span>
                 </div>
                 <div class="dl-inspector-nav">
-                  <button type="button" class="dl-btn dl-btn-mini" data-testid="inspector-prev" aria-label="上一条批注">上一条</button>
-                  <button type="button" class="dl-btn dl-btn-mini" data-testid="inspector-next" aria-label="下一条批注">下一条</button>
+                  <button type="button" class="dl-btn dl-btn-mini" data-testid="inspector-prev" aria-label="上一条批注">←</button>
+                  <button type="button" class="dl-btn dl-btn-mini" data-testid="inspector-next" aria-label="下一条批注">→</button>
                 </div>
               </div>
               <div class="dl-inspector-body" id="dl-inspector-body"></div>
@@ -1860,17 +1997,17 @@
           <div class="dl-card">
             <div class="dl-map-toolbar">
               <div class="dl-map-legend" aria-label="关系极性图例">
-                <span class="dl-legend-item"><span class="dl-legend-swatch" style="background: var(--dl-l2);"></span>中介转译</span>
-                <span class="dl-legend-item"><span class="dl-legend-swatch" style="background: var(--dl-l1);"></span>结构张力</span>
-                <span class="dl-legend-item"><span class="dl-legend-swatch" style="background: var(--dl-l3);"></span>内在反噬</span>
-                <span class="dl-legend-item"><span class="dl-legend-swatch" style="background: var(--dl-l4);"></span>观察盲区</span>
-                <span class="dl-legend-item"><span class="dl-legend-swatch" style="background: var(--dl-l5);"></span>问题重构</span>
+                <span class="dl-legend-item"><span class="dl-legend-swatch" style="background: var(--dl-l2);"></span>中介</span>
+                <span class="dl-legend-item"><span class="dl-legend-swatch" style="background: var(--dl-l1);"></span>张力</span>
+                <span class="dl-legend-item"><span class="dl-legend-swatch" style="background: var(--dl-l3);"></span>反噬</span>
+                <span class="dl-legend-item"><span class="dl-legend-swatch" style="background: var(--dl-l4);"></span>盲区</span>
+                <span class="dl-legend-item"><span class="dl-legend-swatch" style="background: var(--dl-l5);"></span>重构</span>
               </div>
               <div class="dl-map-zoom-controls">
-                <button type="button" class="dl-btn dl-btn-mini" data-testid="map-zoom-out" aria-label="缩小图谱">缩小 -</button>
+                <button type="button" class="dl-btn dl-btn-mini" data-testid="map-zoom-out" aria-label="缩小图谱">−</button>
                 <span class="dl-zoom-readout" id="dl-zoom-readout">100%</span>
-                <button type="button" class="dl-btn dl-btn-mini" data-testid="map-zoom-in" aria-label="放大图谱">放大 +</button>
-                <button type="button" class="dl-btn dl-btn-mini" data-testid="map-zoom-reset">重置视图</button>
+                <button type="button" class="dl-btn dl-btn-mini" data-testid="map-zoom-in" aria-label="放大图谱">+</button>
+                <button type="button" class="dl-btn dl-btn-mini" data-testid="map-zoom-reset">重置</button>
               </div>
             </div>
             <div class="dl-map-viewport" id="dl-map-viewport">
@@ -1892,29 +2029,26 @@
             <div class="dl-studio-notice" id="dl-studio-notice" role="status" hidden></div>
 
             <div class="dl-studio-grid">
-              <section class="dl-card dl-studio-card" aria-label="快速文本显影工坊">
-                <div>
-                  <p class="dl-section-kicker">Quick Text Workbench</p>
-                  <h3 class="dl-section-heading" style="margin-bottom: 4px;">快速文本显影工坊</h3>
-                </div>
+              <section class="dl-card dl-studio-card" aria-label="快速新建案例">
+                <h3 class="dl-section-heading" style="margin-bottom: 0;">新建显影案例</h3>
 
                 <div class="dl-field">
-                  <label class="dl-label" for="dl-studio-title">案例命题标题 (必填)</label>
+                  <label class="dl-label" for="dl-studio-title">命题标题</label>
                   <input id="dl-studio-title" class="dl-input" type="text" data-testid="studio-title-input" placeholder="例如：「算法推荐效率远高于人工编辑」">
                 </div>
 
                 <div class="dl-field">
-                  <label class="dl-label" for="dl-studio-text">原文段落 (必填，空行分段)</label>
-                  <textarea id="dl-studio-text" class="dl-textarea" rows="5" data-testid="studio-text-input" placeholder="粘贴需要思辨解剖的完整文本段落..."></textarea>
+                  <label class="dl-label" for="dl-studio-text">原文段落（空行分段）</label>
+                  <textarea id="dl-studio-text" class="dl-textarea" rows="5" data-testid="studio-text-input" placeholder="粘贴需要拆解的文本..."></textarea>
                 </div>
 
                 <div class="dl-field-row">
                   <div class="dl-field">
-                    <label class="dl-label" for="dl-studio-quote">待显影关键引文</label>
-                    <input id="dl-studio-quote" class="dl-input" type="text" data-testid="studio-quote-input" placeholder="填入原文中的关键短语">
+                    <label class="dl-label" for="dl-studio-quote">高亮短语</label>
+                    <input id="dl-studio-quote" class="dl-input" type="text" data-testid="studio-quote-input" placeholder="原文中的关键表述">
                   </div>
                   <div class="dl-field">
-                    <label class="dl-label" for="dl-studio-lens">选择分析滤镜</label>
+                    <label class="dl-label" for="dl-studio-lens">分析滤镜</label>
                     <select id="dl-studio-lens" class="dl-select" data-testid="studio-lens-select">
                       <option value="1">L1 · 符号与语用解包</option>
                       <option value="2">L2 · 条件化与中介追踪</option>
@@ -1926,37 +2060,34 @@
                 </div>
 
                 <div class="dl-field">
-                  <label class="dl-label" for="dl-studio-summary">思辨切入摘要</label>
-                  <textarea id="dl-studio-summary" class="dl-textarea" rows="3" data-testid="studio-summary-input" placeholder="写下该短语暴露的隐含前提、中介机制或内在张力..."></textarea>
+                  <label class="dl-label" for="dl-studio-summary">切入摘要</label>
+                  <textarea id="dl-studio-summary" class="dl-textarea" rows="3" data-testid="studio-summary-input" placeholder="该表述隐含的前提、中介机制或内在张力..."></textarea>
                 </div>
 
                 <div class="dl-draft-list" id="dl-draft-list" aria-label="已暂存批注列表"></div>
 
                 <div class="dl-studio-actions">
-                  <button type="button" class="dl-btn" data-testid="studio-add-draft-btn" id="dl-studio-add-draft-btn">暂存此条批注</button>
+                  <button type="button" class="dl-btn" data-testid="studio-add-draft-btn" id="dl-studio-add-draft-btn">暂存批注</button>
                   <button type="button" class="dl-btn dl-btn-primary" data-testid="studio-create-btn" id="dl-studio-create-btn">创建并显影</button>
                 </div>
               </section>
 
-              <section class="dl-card dl-studio-card" aria-label="JSON 数据导入与交换">
-                <div>
-                  <p class="dl-section-kicker">dialectica-lens/v1 JSON</p>
-                  <h3 class="dl-section-heading" style="margin-bottom: 4px;">JSON 校验导入与导出</h3>
-                </div>
+              <section class="dl-card dl-studio-card" aria-label="JSON 导入与导出">
+                <h3 class="dl-section-heading" style="margin-bottom: 0;">JSON 导入 / 导出</h3>
 
                 <div class="dl-field">
-                  <label class="dl-label" for="dl-studio-json">粘贴完整 dialectica-lens/v1 包或单案例 JSON</label>
+                  <label class="dl-label" for="dl-studio-json">dialectica-lens/v1 JSON</label>
                   <textarea id="dl-studio-json" class="dl-textarea dl-textarea-mono" rows="12" data-testid="studio-json-input" placeholder='{ "schemaVersion": "dialectica-lens/v1", "cases": [ ... ] }'></textarea>
                 </div>
 
                 <label class="dl-file-label">
-                  <span>或从本地读取 .json 文件：</span>
+                  <span>读取本地 .json：</span>
                   <input type="file" accept=".json,application/json" data-testid="studio-file-input" id="dl-studio-file-input">
                 </label>
 
                 <div class="dl-studio-actions">
-                  <button type="button" class="dl-btn dl-btn-primary" data-testid="studio-import-btn" id="dl-studio-import-btn">校验并导入 JSON</button>
-                  <button type="button" class="dl-btn" data-testid="studio-copy-json-btn" id="dl-studio-copy-json-btn">复制当前案例 JSON</button>
+                  <button type="button" class="dl-btn dl-btn-primary" data-testid="studio-import-btn" id="dl-studio-import-btn">导入 JSON</button>
+                  <button type="button" class="dl-btn" data-testid="studio-copy-json-btn" id="dl-studio-copy-json-btn">复制当前 JSON</button>
                 </div>
               </section>
             </div>
@@ -1967,8 +2098,8 @@
 
     <footer class="dl-footer" role="contentinfo">
       <div class="dl-container dl-footer-inner">
-        <span>Dialectica · 非前现代结构化思辨画布（零外部 CDN · 离线单文件运行）</span>
-        <span>遵循反本质主义 · 拒斥独断裁决 · 开放问题域重构</span>
+        <span>Dialectica</span>
+        <span>Zero-CDN · Offline Single-File</span>
       </div>
     </footer>
 
@@ -1987,8 +2118,8 @@
         <div class="dl-modal-footer">
           <span class="dl-modal-status" id="dl-export-status" role="status"></span>
           <div class="dl-modal-actions">
-            <button type="button" class="dl-btn" data-testid="export-copy-btn" id="dl-export-copy-btn">复制全部内容</button>
-            <button type="button" class="dl-btn dl-btn-primary" data-testid="export-download-btn" id="dl-export-download-btn">下载文件</button>
+            <button type="button" class="dl-btn" data-testid="export-copy-btn" id="dl-export-copy-btn">复制</button>
+            <button type="button" class="dl-btn dl-btn-primary" data-testid="export-download-btn" id="dl-export-download-btn">下载</button>
           </div>
         </div>
       </div>
@@ -2333,7 +2464,6 @@
   ]
 }
   </script>
-
   <script id="dialectica-engine">
 (function () {
   'use strict';
@@ -2981,7 +3111,25 @@
     if (document.body) document.body.setAttribute('data-dl-theme', t);
     if (dom.themeToggle) {
       dom.themeToggle.setAttribute('aria-pressed', t === 'dark' ? 'true' : 'false');
-      dom.themeToggle.textContent = t === 'dark' ? '纸面浅色' : '暗色研读';
+      clearNode(dom.themeToggle);
+      var tIcon = svgEl('svg', {
+        class: 'dl-icon',
+        viewBox: '0 0 16 16',
+        fill: 'none',
+        stroke: 'currentColor',
+        'stroke-width': '1.5',
+        'stroke-linecap': 'round',
+        'stroke-linejoin': 'round',
+        'aria-hidden': 'true'
+      });
+      if (t === 'dark') {
+        tIcon.appendChild(svgEl('circle', { cx: '8', cy: '8', r: '3' }));
+        tIcon.appendChild(svgEl('path', { d: 'M8 1.8v1.4M8 12.8v1.4M1.8 8h1.4M12.8 8h1.4M3.6 3.6l1 1M11.4 11.4l1 1M12.4 3.6l-1 1M4.6 11.4l-1 1' }));
+      } else {
+        tIcon.appendChild(svgEl('path', { d: 'M13 9.7A5.3 5.3 0 0 1 6.3 3a5.5 5.5 0 1 0 6.7 6.7z' }));
+      }
+      dom.themeToggle.appendChild(tIcon);
+      dom.themeToggle.appendChild(el('span', null, t === 'dark' ? '浅色' : '暗色'));
     }
   }
 
@@ -3653,8 +3801,10 @@
       return;
     }
     dom.reframeSection.hidden = false;
-    dom.reframeSection.appendChild(el('p', { class: 'dl-section-kicker' }, 'Instrument 5 · Problematization'));
-    dom.reframeSection.appendChild(el('h3', { class: 'dl-section-heading' }, '问题域重构 · 开放思辨提问'));
+    var rfHead = el('h3', { class: 'dl-section-heading' });
+    rfHead.appendChild(el('span', null, '问题域重构'));
+    rfHead.appendChild(el('span', { class: 'dl-section-count' }, activeCase.reframePrompts.length + ' 问'));
+    dom.reframeSection.appendChild(rfHead);
     var list = el('div', { class: 'dl-reframe-list' });
     for (var i = 0; i < activeCase.reframePrompts.length; i++) {
       var rf = activeCase.reframePrompts[i];
@@ -3679,7 +3829,7 @@
     dom.inspectorNext.disabled = !hasAnns;
 
     if (!activeCase) {
-      dom.inspectorCounter.textContent = '0 条';
+      dom.inspectorCounter.textContent = '0 / 0';
       var empty0 = el('div', { class: 'dl-empty-card' });
       empty0.appendChild(el('p', { class: 'dl-empty-desc' }, '加载案例后，点击原文任意高亮片段即可在此检视对应的思辨结构、深切分析与思想来源。'));
       dom.inspectorBody.appendChild(empty0);
@@ -3687,7 +3837,7 @@
     }
 
     if (!hasAnns) {
-      dom.inspectorCounter.textContent = '0 条';
+      dom.inspectorCounter.textContent = '0 / 0';
       var empty1 = el('div', { class: 'dl-empty-card' });
       empty1.appendChild(el('h4', { class: 'dl-empty-title' }, '当前未启用任何理论滤镜'));
       empty1.appendChild(el('p', { class: 'dl-empty-desc' }, '原文现以纯净纸面模式呈现。点击上方任意 L1–L5 滤镜芯片或「全部开启」，即可重新显影思辨批注。'));
@@ -3711,7 +3861,7 @@
     }
 
     var displayPos = state.cursorIndex >= 0 ? (state.cursorIndex + 1) : 1;
-    dom.inspectorCounter.textContent = '第 ' + displayPos + ' 条 · 共 ' + total + ' 条';
+    dom.inspectorCounter.textContent = displayPos + ' / ' + total;
 
     if (selectedAnns.length >= 2) {
       var uniqLenses = new Set(selectedAnns.map(function (a) { return a.lens; }));
@@ -3737,12 +3887,12 @@
       card.appendChild(el('p', { class: 'dl-ann-summary' }, ann.summary));
 
       if (ann.deepCut) {
-        card.appendChild(el('p', { class: 'dl-ann-deepcut' }, '结构深切：' + ann.deepCut));
+        card.appendChild(el('p', { class: 'dl-ann-deepcut' }, ann.deepCut));
       }
 
       if (ann.promptQuestion) {
         var pBox = el('div', { class: 'dl-prompt-box' });
-        pBox.appendChild(el('span', { class: 'dl-prompt-label' }, '启发式思辨追问 · Dialectical Prompt'));
+        pBox.appendChild(el('span', { class: 'dl-prompt-label' }, '追问'));
         pBox.appendChild(el('p', { class: 'dl-prompt-text' }, ann.promptQuestion));
         card.appendChild(pBox);
       }
@@ -3757,7 +3907,7 @@
 
       if (ann.sources && ann.sources.length > 0) {
         var srcBlock = el('div', { class: 'dl-sources-block' });
-        srcBlock.appendChild(el('p', { class: 'dl-sources-title' }, '思想资源脉络 · Open Resource Provenance'));
+        srcBlock.appendChild(el('p', { class: 'dl-sources-title' }, '参考来源'));
         var srcList = el('ul', { class: 'dl-source-list' });
         for (var si = 0; si < ann.sources.length; si++) {
           var s = ann.sources[si];
@@ -3986,13 +4136,46 @@
     }
   }
 
+  function rectsOverlap(a, b, pad) {
+    var p = pad || 0;
+    return !(a.x + a.w + p <= b.x || b.x + b.w + p <= a.x || a.y + a.h + p <= b.y || b.y + b.h + p <= a.y);
+  }
+
   function renderTensionMap(activeCase) {
     clearNode(dom.mapSvg);
     var nodes = (activeCase && activeCase.tensionMap && Array.isArray(activeCase.tensionMap.nodes)) ? activeCase.tensionMap.nodes : [];
     var edges = (activeCase && activeCase.tensionMap && Array.isArray(activeCase.tensionMap.edges)) ? activeCase.tensionMap.edges : [];
 
-    var minX = 0, minY = 0, maxX = 960, maxY = 520;
+    // Spread tightly-packed node coordinates gently around centroid so Bezier edges & pills breathe cleanly
+    var spreadX = 1.0;
+    var spreadY = 1.0;
+    var cxAll = 0;
+    var cyAll = 0;
+    if (nodes.length >= 2) {
+      for (var ci = 0; ci < nodes.length; ci++) {
+        cxAll += nodes[ci].x;
+        cyAll += nodes[ci].y;
+      }
+      cxAll /= nodes.length;
+      cyAll /= nodes.length;
+      var minDx = Number.POSITIVE_INFINITY;
+      var minDy = Number.POSITIVE_INFINITY;
+      for (var a = 0; a < nodes.length; a++) {
+        for (var b = a + 1; b < nodes.length; b++) {
+          var adx = Math.abs(nodes[a].x - nodes[b].x);
+          var ady = Math.abs(nodes[a].y - nodes[b].y);
+          if (adx > 30 && ady < 140) minDx = Math.min(minDx, adx);
+          if (ady > 30 && adx < 240) minDy = Math.min(minDy, ady);
+        }
+      }
+      if (minDx < 270) spreadX = Math.min(1.42, 310 / Math.max(150, minDx));
+      if (minDy < 155) spreadY = Math.min(1.30, 175 / Math.max(95, minDy));
+    }
+
+    var minX = Number.POSITIVE_INFINITY, minY = Number.POSITIVE_INFINITY;
+    var maxX = Number.NEGATIVE_INFINITY, maxY = Number.NEGATIVE_INFINITY;
     var nodeBoxById = new Map();
+    var allNodeRects = [];
     for (var i = 0; i < nodes.length; i++) {
       var nd = nodes[i];
       var lines = splitNodeLabelLines(nd.label);
@@ -4000,14 +4183,21 @@
       for (var li = 0; li < lines.length; li++) {
         maxLinePx = Math.max(maxLinePx, estimateNodeLinePx(lines[li]));
       }
-      var cardW = Math.max(182, Math.min(224, Math.round(maxLinePx + 28)));
+      var cardW = Math.max(180, Math.min(220, Math.round(maxLinePx + 30)));
       var cardH = lines.length === 1 ? 66 : (lines.length === 2 ? 84 : 102);
-      var box = { node: nd, x: nd.x, y: nd.y, w: cardW, h: cardH, lines: lines };
+      var px = Math.round(cxAll + (nd.x - cxAll) * spreadX);
+      var py = Math.round(cyAll + (nd.y - cyAll) * spreadY);
+      var box = { node: nd, x: px, y: py, w: cardW, h: cardH, lines: lines };
       nodeBoxById.set(nd.id, box);
-      minX = Math.min(minX, nd.x - cardW / 2 - 36);
-      minY = Math.min(minY, nd.y - cardH / 2 - 36);
-      maxX = Math.max(maxX, nd.x + cardW / 2 + 36);
-      maxY = Math.max(maxY, nd.y + cardH / 2 + 36);
+      allNodeRects.push({ x: px - cardW / 2, y: py - cardH / 2, w: cardW, h: cardH });
+      minX = Math.min(minX, px - cardW / 2 - 48);
+      minY = Math.min(minY, py - cardH / 2 - 44);
+      maxX = Math.max(maxX, px + cardW / 2 + 48);
+      maxY = Math.max(maxY, py + cardH / 2 + 44);
+    }
+
+    if (!isFinite(minX)) {
+      minX = 0; minY = 0; maxX = 960; maxY = 520;
     }
 
     var vbX = Math.floor(minX);
@@ -4025,7 +4215,7 @@
         y: String(vbY + vbH / 2),
         'text-anchor': 'middle',
         'dominant-baseline': 'middle'
-      }, '暂无张力与中介图谱数据'));
+      }, '暂无图谱数据'));
       state.selectedNodeId = null;
       renderMapNodeDetail(activeCase, nodeBoxById, []);
       return;
@@ -4036,17 +4226,17 @@
     }
 
     var defs = svgEl('defs');
-    POLARITY_META.forEach(function (meta, key) {
+    POLARITY_META.forEach(function (meta) {
       var marker = svgEl('marker', {
         id: meta.arrowId,
         viewBox: '0 0 10 10',
         refX: '8.5',
         refY: '5',
-        markerWidth: '7',
-        markerHeight: '7',
+        markerWidth: '6.5',
+        markerHeight: '6.5',
         orient: 'auto-start-reverse'
       });
-      var path = svgEl('path', { d: 'M 0 1.2 L 9 5 L 0 8.8 z' });
+      var path = svgEl('path', { d: 'M 0 1.4 L 8.8 5 L 0 8.6 z' });
       path.style.fill = meta.cssVar;
       marker.appendChild(path);
       defs.appendChild(marker);
@@ -4068,6 +4258,7 @@
       pairSet.add(ed.from + '->' + ed.to);
     }
 
+    var placedLabelRects = [];
     for (var vi = 0; vi < validEdges.length; vi++) {
       var edge = validEdges[vi];
       var fromBox = nodeBoxById.get(edge.from);
@@ -4081,7 +4272,7 @@
       var nx = -dy / dist;
       var ny = dx / dist;
       var isBidi = pairSet.has(edge.to + '->' + edge.from);
-      var offset = isBidi ? 42 : Math.min(30, dist * 0.12) * (vi % 2 === 0 ? 1 : -1);
+      var offset = isBidi ? 44 : Math.min(28, dist * 0.10) * (vi % 2 === 0 ? 1 : -1);
       var ctrlX = (fromBox.x + toBox.x) / 2 + nx * offset;
       var ctrlY = (fromBox.y + toBox.y) / 2 + ny * offset;
 
@@ -4098,7 +4289,7 @@
       var pathAttrs = {
         d: 'M ' + startPt.x.toFixed(1) + ' ' + startPt.y.toFixed(1) + ' Q ' + ctrlX.toFixed(1) + ' ' + ctrlY.toFixed(1) + ' ' + endPt.x.toFixed(1) + ' ' + endPt.y.toFixed(1),
         fill: 'none',
-        'stroke-width': String(polMeta.strokeWidth),
+        'stroke-width': String(Math.min(1.8, polMeta.strokeWidth)),
         'marker-end': 'url(#' + polMeta.arrowId + ')'
       };
       if (polMeta.dash) pathAttrs['stroke-dasharray'] = polMeta.dash;
@@ -4110,27 +4301,71 @@
         ? String(edge.relation).replace(/\r\n|[\r\n\u0085\u2028\u2029]/g, ' ').replace(/\s+/g, ' ').trim()
         : '';
       if (relText) {
-        var midX = 0.25 * startPt.x + 0.5 * ctrlX + 0.25 * endPt.x;
-        var midY = 0.25 * startPt.y + 0.5 * ctrlY + 0.25 * endPt.y;
-        var labelW = Math.max(40, Math.round(estimateEdgeLabelPx(relText) + 20));
-        var labelH = 24;
+        var labelW = Math.max(40, Math.round(estimateEdgeLabelPx(relText) * 0.90 + 18));
+        var labelH = 22;
+        var tCandidates = [0.50, 0.42, 0.58, 0.34, 0.66];
+        var nCandidates = [0, 18, -18, 34, -34];
+        var bestPos = null;
+        var bestPenalty = Number.POSITIVE_INFINITY;
+
+        for (var nc = 0; nc < nCandidates.length; nc++) {
+          for (var tc = 0; tc < tCandidates.length; tc++) {
+            var tv = tCandidates[tc];
+            var omt = 1 - tv;
+            var candX = omt * omt * startPt.x + 2 * omt * tv * ctrlX + tv * tv * endPt.x + nx * nCandidates[nc];
+            var candY = omt * omt * startPt.y + 2 * omt * tv * ctrlY + tv * tv * endPt.y + ny * nCandidates[nc];
+            var candRect = { x: candX - labelW / 2, y: candY - labelH / 2, w: labelW, h: labelH };
+            var pen = Math.abs(nCandidates[nc]) * 0.25 + Math.abs(tv - 0.5) * 40;
+            for (var rni = 0; rni < allNodeRects.length; rni++) {
+              if (rectsOverlap(candRect, allNodeRects[rni], 6)) pen += 500;
+            }
+            for (var rli = 0; rli < placedLabelRects.length; rli++) {
+              if (rectsOverlap(candRect, placedLabelRects[rli], 4)) pen += 200;
+            }
+            if (pen < bestPenalty) {
+              bestPenalty = pen;
+              bestPos = { x: candX, y: candY, rect: candRect };
+              if (pen === 0) break;
+            }
+          }
+          if (bestPenalty === 0) break;
+        }
+
+        var midX = bestPos.x;
+        var midY = bestPos.y;
+        placedLabelRects.push(bestPos.rect);
+        // Expand viewBox if nudged label pushes near edges
+        minX = Math.min(minX, midX - labelW / 2 - 16);
+        maxX = Math.max(maxX, midX + labelW / 2 + 16);
+        minY = Math.min(minY, midY - labelH / 2 - 16);
+        maxY = Math.max(maxY, midY + labelH / 2 + 16);
+
         edgeGroup.appendChild(svgEl('rect', {
           class: 'dl-map-edge-halo',
           x: (midX - labelW / 2).toFixed(1),
           y: (midY - labelH / 2).toFixed(1),
           width: String(labelW),
           height: String(labelH),
-          rx: '6'
+          rx: '5'
         }));
         edgeGroup.appendChild(svgEl('text', {
           class: 'dl-map-edge-label',
           x: midX.toFixed(1),
-          y: (midY + 4.5).toFixed(1),
+          y: (midY + 4).toFixed(1),
           'text-anchor': 'middle'
         }, relText));
       }
       edgeLayer.appendChild(edgeGroup);
     }
+
+    // Re-sync viewBox if any collision-free edge label extended margins
+    vbX = Math.floor(minX);
+    vbY = Math.floor(minY);
+    vbW = Math.max(960, Math.ceil(maxX - vbX));
+    vbH = Math.max(520, Math.ceil(maxY - vbY));
+    state.mapViewBox = { w: vbW, h: vbH };
+    dom.mapSvg.setAttribute('viewBox', vbX + ' ' + vbY + ' ' + vbW + ' ' + vbH);
+    updateMapZoomDisplay();
 
     for (var ni = 0; ni < nodes.length; ni++) {
       var box2 = nodeBoxById.get(nodes[ni].id);
@@ -4163,24 +4398,23 @@
         rx: '8'
       }));
 
-      var bar = svgEl('rect', {
-        x: String(-box2.w / 2),
-        y: String(-box2.h / 2),
-        width: String(box2.w),
-        height: '5',
-        rx: '2'
+      // Crisp 6px Linear lens status dot (replaces clunky 5px top slab)
+      var dot = svgEl('circle', {
+        cx: String(-box2.w / 2 + 16),
+        cy: String(-box2.h / 2 + 20),
+        r: '3.5'
       });
-      bar.style.fill = lensMeta.cssVar;
-      g.appendChild(bar);
+      dot.style.fill = lensMeta.cssVar;
+      g.appendChild(dot);
 
       g.appendChild(svgEl('text', {
         class: 'dl-map-node-eyebrow',
-        x: '0',
-        y: String(-box2.h / 2 + 23),
-        'text-anchor': 'middle'
+        x: String(-box2.w / 2 + 26),
+        y: String(-box2.h / 2 + 24),
+        'text-anchor': 'start'
       }, lensMeta.code + ' · ' + catMeta.label));
 
-      var titleY = box2.lines.length === 1 ? (-box2.h / 2 + 48) : (box2.lines.length === 2 ? (-box2.h / 2 + 47) : (-box2.h / 2 + 46));
+      var titleY = box2.lines.length === 1 ? (-box2.h / 2 + 46) : (box2.lines.length === 2 ? (-box2.h / 2 + 45) : (-box2.h / 2 + 44));
       var titleText = svgEl('text', {
         class: 'dl-map-node-title',
         x: '0',
@@ -4353,22 +4587,24 @@
    * 6. Dual Electric Monks Panel Engine
    * ===================================================================== */
 
-  function renderMonkCard(monk, variantClass, roleTag) {
+  function renderMonkCard(monk, variantClass) {
     var card = el('article', { class: 'dl-card dl-monk-card ' + variantClass });
-    card.appendChild(el('p', { class: 'dl-section-kicker' }, roleTag));
-    card.appendChild(el('h3', { class: 'dl-monk-name' }, monk.name));
+    var head = el('div', { class: 'dl-monk-head' });
+    head.appendChild(el('span', { class: 'dl-monk-dot', 'aria-hidden': 'true' }));
+    head.appendChild(el('h3', { class: 'dl-monk-name' }, monk.name));
+    card.appendChild(head);
     if (monk.paradigm) {
       card.appendChild(el('p', { class: 'dl-monk-paradigm' }, monk.paradigm));
     }
 
     var sThesis = el('div', { class: 'dl-monk-section' });
-    sThesis.appendChild(el('p', { class: 'dl-monk-label' }, '核心立场 · CORE THESIS'));
+    sThesis.appendChild(el('p', { class: 'dl-monk-label' }, '核心立场'));
     sThesis.appendChild(el('p', { class: 'dl-monk-thesis' }, monk.coreThesis));
     card.appendChild(sThesis);
 
     if (monk.steelmanMoves && monk.steelmanMoves.length > 0) {
       var sMoves = el('div', { class: 'dl-monk-section' });
-      sMoves.appendChild(el('p', { class: 'dl-monk-label' }, '强钢化推演 · STEELMAN MOVES'));
+      sMoves.appendChild(el('p', { class: 'dl-monk-label' }, '钢化推演'));
       var ul = el('ul', { class: 'dl-monk-list' });
       for (var i = 0; i < monk.steelmanMoves.length; i++) {
         ul.appendChild(el('li', null, monk.steelmanMoves[i]));
@@ -4379,7 +4615,7 @@
 
     if (monk.acceptedCosts && monk.acceptedCosts.length > 0) {
       var sCosts = el('div', { class: 'dl-monk-section dl-costs-box' });
-      sCosts.appendChild(el('p', { class: 'dl-monk-label' }, '显性承担的代价 · EXPLICITLY ACCEPTED COSTS'));
+      sCosts.appendChild(el('p', { class: 'dl-monk-label' }, '自承代价'));
       var cul = el('ul', { class: 'dl-monk-list' });
       for (var j = 0; j < monk.acceptedCosts.length; j++) {
         cul.appendChild(el('li', null, monk.acceptedCosts[j]));
@@ -4390,7 +4626,7 @@
 
     if (monk.stressBoundary) {
       var sStress = el('div', { class: 'dl-monk-section' });
-      sStress.appendChild(el('p', { class: 'dl-monk-label' }, '逻辑承压边界 · STRESS BOUNDARY'));
+      sStress.appendChild(el('p', { class: 'dl-monk-label' }, '承压边界'));
       sStress.appendChild(el('p', { class: 'dl-stress-box' }, monk.stressBoundary));
       card.appendChild(sStress);
     }
@@ -4401,8 +4637,8 @@
     clearNode(dom.monksPanel);
     if (!activeCase || !activeCase.electricMonks) {
       var empty = el('div', { class: 'dl-card dl-empty-card' });
-      empty.appendChild(el('h3', { class: 'dl-empty-title' }, '当前案例未配置双电子僧侣隔离对撞'));
-      empty.appendChild(el('p', { class: 'dl-empty-desc' }, '本视图呈现仪器 6（双电子僧侣隔离对撞协议 · Dual Electric Monks）的三阶段非裁决推演。可在内置预设中切换查看，或在 JSON 工坊中补充 electricMonks 字段。'));
+      empty.appendChild(el('h3', { class: 'dl-empty-title' }, '当前案例未配置双电子僧侣对撞'));
+      empty.appendChild(el('p', { class: 'dl-empty-desc' }, '可切换其他预设，或在「工坊」导入包含 electricMonks 的 JSON。'));
       dom.monksPanel.appendChild(empty);
       return;
     }
@@ -4410,42 +4646,40 @@
     var em = activeCase.electricMonks;
 
     var seedCard = el('section', { class: 'dl-card dl-seed-banner', 'aria-label': '密封原题与隔离声明' });
-    var metaRow = el('div', { class: 'dl-case-meta-row' });
-    metaRow.appendChild(el('span', { class: 'dl-tag-pill' }, 'INSTRUMENT 6 · DUAL ELECTRIC MONKS'));
-    metaRow.appendChild(el('span', { class: 'dl-tag-pill' }, em.isolationMode || 'hermetic-subagent-protocol'));
-    metaRow.appendChild(el('span', { class: 'dl-tag-pill' }, '非裁决协议 · 零折中'));
+    var metaRow = el('div', { class: 'dl-seed-meta' });
+    metaRow.appendChild(el('span', { class: 'dl-tag-pill' }, '互盲隔离 · 零裁决'));
+    metaRow.appendChild(el('span', { class: 'dl-mech-badge' }, em.isolationMode || 'hermetic-subagent-protocol'));
     seedCard.appendChild(metaRow);
-    seedCard.appendChild(el('h3', { class: 'dl-seed-question' }, '密封原题：' + em.seedQuestion));
+    seedCard.appendChild(el('h3', { class: 'dl-seed-question' }, em.seedQuestion));
     seedCard.appendChild(el('p', { class: 'dl-isolation-notice' }, em.isolationNotice));
     dom.monksPanel.appendChild(seedCard);
 
     var grid = el('div', { class: 'dl-monks-grid', 'data-monks-grid': 'true' });
-    grid.appendChild(renderMonkCard(em.monkA, 'dl-monk-a', 'PHASE 2 · ISOLATED MONK A'));
-    grid.appendChild(renderMonkCard(em.monkB, 'dl-monk-b', 'PHASE 2 · ISOLATED MONK B'));
+    grid.appendChild(renderMonkCard(em.monkA, 'dl-monk-a'));
+    grid.appendChild(renderMonkCard(em.monkB, 'dl-monk-b'));
     dom.monksPanel.appendChild(grid);
 
     if (em.collision) {
-      var collCard = el('section', { class: 'dl-card dl-collision-card', 'aria-label': '第三阶段无折中对撞综合' });
-      collCard.appendChild(el('p', { class: 'dl-section-kicker' }, 'PHASE 3 · NON-COMPROMISE COLLISION SYNTHESIS'));
-      collCard.appendChild(el('h3', { class: 'dl-section-heading' }, '第三阶段：无折中结构对撞综合'));
+      var collCard = el('section', { class: 'dl-card dl-collision-card', 'aria-label': '无折中对撞综合' });
+      collCard.appendChild(el('h3', { class: 'dl-section-heading' }, '无折中结构对撞'));
 
       var cGrid = el('div', { class: 'dl-collision-grid' });
 
       var bAxes = el('div', { class: 'dl-collision-block' });
-      bAxes.appendChild(el('h4', { class: 'dl-collision-block-title' }, '1. 不可通约冲突轴 (Irreducible Axes)'));
+      bAxes.appendChild(el('h4', { class: 'dl-collision-block-title' }, '不可通约冲突轴'));
       var axes = em.collision.irreducibleAxes || [];
       for (var ai = 0; ai < axes.length; ai++) {
         var ax = axes[ai];
         var item = el('div', { class: 'dl-axis-item' });
         item.appendChild(el('p', { class: 'dl-axis-title' }, ax.axis));
-        item.appendChild(el('p', { class: 'dl-axis-pull dl-axis-pull-a' }, '甲极拉扯：' + ax.monkAPull));
-        item.appendChild(el('p', { class: 'dl-axis-pull dl-axis-pull-b' }, '乙极拉扯：' + ax.monkBPull));
+        item.appendChild(el('p', { class: 'dl-axis-pull dl-axis-pull-a' }, '甲 · ' + ax.monkAPull));
+        item.appendChild(el('p', { class: 'dl-axis-pull dl-axis-pull-b' }, '乙 · ' + ax.monkBPull));
         bAxes.appendChild(item);
       }
       cGrid.appendChild(bAxes);
 
       var bPremises = el('div', { class: 'dl-collision-block' });
-      bPremises.appendChild(el('h4', { class: 'dl-collision-block-title' }, '2. 双方共享的隐秘前提 (Shared Hidden Premises)'));
+      bPremises.appendChild(el('h4', { class: 'dl-collision-block-title' }, '共享隐蔽前提'));
       var pList = el('ul', { class: 'dl-monk-list' });
       var premises = em.collision.sharedHiddenPremises || [];
       for (var pi = 0; pi < premises.length; pi++) {
@@ -4455,7 +4689,7 @@
       cGrid.appendChild(bPremises);
 
       var bFrac = el('div', { class: 'dl-collision-block' });
-      bFrac.appendChild(el('h4', { class: 'dl-collision-block-title' }, '3. 内在裂隙 (Immanent Fractures)'));
+      bFrac.appendChild(el('h4', { class: 'dl-collision-block-title' }, '内在裂隙'));
       var fList = el('ul', { class: 'dl-monk-list' });
       var fracs = em.collision.immanentFractures || [];
       for (var fi = 0; fi < fracs.length; fi++) {
@@ -4465,7 +4699,7 @@
       cGrid.appendChild(bFrac);
 
       var bRefr = el('div', { class: 'dl-collision-block' });
-      bRefr.appendChild(el('h4', { class: 'dl-collision-block-title' }, '4. 对撞催生的新问题域 (Reframed Questions)'));
+      bRefr.appendChild(el('h4', { class: 'dl-collision-block-title' }, '重构问题域'));
       var qList = el('ol', { class: 'dl-monk-list' });
       var qs = em.collision.reframedQuestions || [];
       for (var qi = 0; qi < qs.length; qi++) {
@@ -5823,9 +6057,11 @@
     clearNode(dom.caseMetaRow);
     if (activeCase) {
       dom.caseMasthead.hidden = false;
-      dom.caseMetaRow.appendChild(el('span', { class: 'dl-tag-pill' }, activeCase.domainTag));
-      dom.caseMetaRow.appendChild(el('span', { class: 'dl-tag-pill' }, activeCase.createdAt));
-      dom.caseMetaRow.appendChild(el('span', { class: 'dl-tag-pill' }, activeCase.annotations.length + ' 条五阶批注'));
+      dom.caseMetaRow.appendChild(el('span', null, activeCase.domainTag));
+      dom.caseMetaRow.appendChild(el('span', { class: 'dl-meta-sep', 'aria-hidden': 'true' }, '·'));
+      dom.caseMetaRow.appendChild(el('span', null, activeCase.createdAt));
+      dom.caseMetaRow.appendChild(el('span', { class: 'dl-meta-sep', 'aria-hidden': 'true' }, '·'));
+      dom.caseMetaRow.appendChild(el('span', null, activeCase.annotations.length + ' 条批注'));
       dom.caseTitle.textContent = activeCase.title;
       dom.caseSubtitle.textContent = activeCase.subtitle || '';
       dom.caseSubtitle.hidden = !activeCase.subtitle;
