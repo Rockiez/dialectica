@@ -22,21 +22,21 @@
       font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Segoe UI", system-ui, sans-serif;
       font-size: 14px;
       line-height: 1.65;
-      background-color: #FAFAFB;
+      background-color: #FFFFFF;
       color: #111317;
       color-scheme: light;
       transition: background-color 220ms cubic-bezier(0.16, 1, 0.3, 1), color 220ms cubic-bezier(0.16, 1, 0.3, 1);
     }
 
     body[data-dl-theme="light"] {
-      background-color: #FAFAFB;
+      background-color: #FFFFFF;
       color: #111317;
       color-scheme: light;
     }
 
     body[data-dl-theme="dark"] {
-      background-color: #07080A;
-      color: #F2F3F5;
+      background-color: #08090B;
+      color: #F3F4F6;
       color-scheme: dark;
     }
 
@@ -57,76 +57,76 @@
     }
 
     /* =====================================================================
-     * Linear x Optical Precision Token System
+     * Linear Architectural Split-Pane & 3-Tier Information Hierarchy Tokens
      * ===================================================================== */
     .dl-app,
     .dl-app[data-theme="light"] {
-      --dl-paper: #FAFAFB;
+      --dl-paper: #FFFFFF;
+      --dl-rail: #F8F9FB;
       --dl-surface: #FFFFFF;
-      --dl-subtle: #F3F4F6;
-      --dl-elevated: #EAECEF;
-      --dl-glass: rgba(250, 250, 251, 0.80);
+      --dl-subtle: #F2F4F7;
+      --dl-elevated: #E8ECF2;
+      --dl-glass: rgba(255, 255, 255, 0.86);
       --dl-border: rgba(17, 19, 23, 0.085);
-      --dl-border-strong: rgba(17, 19, 23, 0.155);
-      --dl-rim: inset 0 1px 0 rgba(255, 255, 255, 0.85);
-      --dl-card-shadow: 0 1px 2px rgba(17, 19, 23, 0.04), 0 8px 24px -12px rgba(17, 19, 23, 0.06);
-      --dl-ink: #111317;
-      --dl-ink-secondary: #2C313A;
-      --dl-muted: #525866;
+      --dl-border-strong: rgba(17, 19, 23, 0.16);
+      --dl-rim: inset 0 1px 0 rgba(255, 255, 255, 0.9);
+      --dl-ink: #0F1115;
+      --dl-ink-secondary: #373D49;
+      --dl-muted: #555C6B;
       --dl-accent: #4E5AC6;
       --dl-focus: #4E5AC6;
       --dl-focus-ring: rgba(78, 90, 198, 0.22);
-      --dl-selection: rgba(78, 90, 198, 0.18);
-      --dl-dot-grid: rgba(17, 19, 23, 0.085);
-      --dl-spotlight: rgba(78, 90, 198, 0.055);
+      --dl-selection: rgba(78, 90, 198, 0.16);
+      --dl-dot-grid: rgba(17, 19, 23, 0.08);
+      --dl-spotlight: rgba(78, 90, 198, 0.045);
       --dl-aura-rgb: 78, 90, 198;
-      --dl-aura-alpha: 0.075;
-      --dl-modal-backdrop: rgba(10, 12, 16, 0.46);
+      --dl-aura-alpha: 0.055;
+      --dl-modal-backdrop: rgba(10, 12, 16, 0.45);
 
       /* 5 Semantic Lenses — WCAG AA >= 6.1:1 */
       --dl-l1: #C9372C;
       --dl-l1-ink: #A12017;
-      --dl-l1-tint: rgba(201, 55, 44, 0.085);
-      --dl-l1-active: rgba(201, 55, 44, 0.17);
-      --dl-l1-border: rgba(201, 55, 44, 0.30);
+      --dl-l1-line: rgba(201, 55, 44, 0.42);
+      --dl-l1-tint: rgba(201, 55, 44, 0.09);
+      --dl-l1-active: rgba(201, 55, 44, 0.16);
 
       --dl-l2: #B45309;
       --dl-l2-ink: #873B04;
-      --dl-l2-tint: rgba(180, 83, 9, 0.09);
-      --dl-l2-active: rgba(180, 83, 9, 0.18);
-      --dl-l2-border: rgba(180, 83, 9, 0.30);
+      --dl-l2-line: rgba(180, 83, 9, 0.44);
+      --dl-l2-tint: rgba(180, 83, 9, 0.095);
+      --dl-l2-active: rgba(180, 83, 9, 0.17);
 
       --dl-l3: #0D7A5F;
       --dl-l3-ink: #095E48;
-      --dl-l3-tint: rgba(13, 122, 95, 0.085);
-      --dl-l3-active: rgba(13, 122, 95, 0.17);
-      --dl-l3-border: rgba(13, 122, 95, 0.30);
+      --dl-l3-line: rgba(13, 122, 95, 0.42);
+      --dl-l3-tint: rgba(13, 122, 95, 0.09);
+      --dl-l3-active: rgba(13, 122, 95, 0.16);
 
       --dl-l4: #3B5BDB;
       --dl-l4-ink: #2941AD;
-      --dl-l4-tint: rgba(59, 91, 219, 0.085);
-      --dl-l4-active: rgba(59, 91, 219, 0.17);
-      --dl-l4-border: rgba(59, 91, 219, 0.30);
+      --dl-l4-line: rgba(59, 91, 219, 0.42);
+      --dl-l4-tint: rgba(59, 91, 219, 0.09);
+      --dl-l4-active: rgba(59, 91, 219, 0.16);
 
       --dl-l5: #7C3AED;
       --dl-l5-ink: #5D21C7;
-      --dl-l5-tint: rgba(124, 58, 237, 0.085);
-      --dl-l5-active: rgba(124, 58, 237, 0.17);
-      --dl-l5-border: rgba(124, 58, 237, 0.30);
+      --dl-l5-line: rgba(124, 58, 237, 0.42);
+      --dl-l5-tint: rgba(124, 58, 237, 0.09);
+      --dl-l5-active: rgba(124, 58, 237, 0.16);
 
-      --dl-multi-tint: rgba(78, 90, 198, 0.075);
+      --dl-multi-tint: rgba(78, 90, 198, 0.08);
       --dl-multi-active: rgba(78, 90, 198, 0.16);
 
       --dl-monk-a: #C2410C;
       --dl-monk-a-ink: #9A3412;
       --dl-monk-a-tint: rgba(194, 65, 12, 0.055);
-      --dl-monk-a-aura: rgba(194, 65, 12, 0.07);
+      --dl-monk-a-aura: rgba(194, 65, 12, 0.055);
       --dl-monk-a-border: rgba(194, 65, 12, 0.22);
 
       --dl-monk-b: #1D4ED8;
       --dl-monk-b-ink: #1D4ED8;
       --dl-monk-b-tint: rgba(29, 78, 216, 0.055);
-      --dl-monk-b-aura: rgba(29, 78, 216, 0.07);
+      --dl-monk-b-aura: rgba(29, 78, 216, 0.055);
       --dl-monk-b-border: rgba(29, 78, 216, 0.22);
 
       --dl-error: #B91C1C;
@@ -141,72 +141,72 @@
     }
 
     .dl-app[data-theme="dark"] {
-      --dl-paper: #07080A;
-      --dl-surface: #0E1013;
-      --dl-subtle: #15181D;
-      --dl-elevated: #1D2128;
-      --dl-glass: rgba(7, 8, 10, 0.78);
-      --dl-border: rgba(255, 255, 255, 0.085);
-      --dl-border-strong: rgba(255, 255, 255, 0.155);
-      --dl-rim: inset 0 1px 0 rgba(255, 255, 255, 0.06);
-      --dl-card-shadow: 0 1px 0 rgba(255, 255, 255, 0.03), 0 16px 40px -20px rgba(0, 0, 0, 0.75);
-      --dl-ink: #F2F3F5;
-      --dl-ink-secondary: #D0D4DC;
-      --dl-muted: #989EA8;
+      --dl-paper: #08090B;
+      --dl-rail: #0D0E11;
+      --dl-surface: #101216;
+      --dl-subtle: #16191F;
+      --dl-elevated: #1E222A;
+      --dl-glass: rgba(8, 9, 11, 0.82);
+      --dl-border: rgba(255, 255, 255, 0.08);
+      --dl-border-strong: rgba(255, 255, 255, 0.15);
+      --dl-rim: inset 0 1px 0 rgba(255, 255, 255, 0.055);
+      --dl-ink: #F3F4F6;
+      --dl-ink-secondary: #C5CAD4;
+      --dl-muted: #939AA7;
       --dl-accent: #6E7BF2;
       --dl-focus: #6E7BF2;
       --dl-focus-ring: rgba(110, 123, 242, 0.30);
       --dl-selection: rgba(110, 123, 242, 0.28);
-      --dl-dot-grid: rgba(255, 255, 255, 0.075);
-      --dl-spotlight: rgba(255, 255, 255, 0.045);
+      --dl-dot-grid: rgba(255, 255, 255, 0.07);
+      --dl-spotlight: rgba(255, 255, 255, 0.035);
       --dl-aura-rgb: 110, 123, 242;
-      --dl-aura-alpha: 0.15;
+      --dl-aura-alpha: 0.12;
       --dl-modal-backdrop: rgba(0, 0, 0, 0.72);
 
       --dl-l1: #F87171;
       --dl-l1-ink: #FCA5A5;
+      --dl-l1-line: rgba(248, 113, 113, 0.45);
       --dl-l1-tint: rgba(248, 113, 113, 0.14);
-      --dl-l1-active: rgba(248, 113, 113, 0.26);
-      --dl-l1-border: rgba(248, 113, 113, 0.36);
+      --dl-l1-active: rgba(248, 113, 113, 0.24);
 
       --dl-l2: #F59E0B;
       --dl-l2-ink: #FCD34D;
+      --dl-l2-line: rgba(245, 158, 11, 0.45);
       --dl-l2-tint: rgba(245, 158, 11, 0.14);
-      --dl-l2-active: rgba(245, 158, 11, 0.26);
-      --dl-l2-border: rgba(245, 158, 11, 0.36);
+      --dl-l2-active: rgba(245, 158, 11, 0.24);
 
       --dl-l3: #34D399;
       --dl-l3-ink: #6EE7B7;
+      --dl-l3-line: rgba(52, 211, 153, 0.44);
       --dl-l3-tint: rgba(52, 211, 153, 0.13);
-      --dl-l3-active: rgba(52, 211, 153, 0.25);
-      --dl-l3-border: rgba(52, 211, 153, 0.35);
+      --dl-l3-active: rgba(52, 211, 153, 0.23);
 
       --dl-l4: #818CF8;
       --dl-l4-ink: #B4BCFD;
+      --dl-l4-line: rgba(129, 140, 248, 0.46);
       --dl-l4-tint: rgba(129, 140, 248, 0.15);
-      --dl-l4-active: rgba(129, 140, 248, 0.27);
-      --dl-l4-border: rgba(129, 140, 248, 0.38);
+      --dl-l4-active: rgba(129, 140, 248, 0.25);
 
       --dl-l5: #C084FC;
       --dl-l5-ink: #DFB8FE;
+      --dl-l5-line: rgba(192, 132, 252, 0.46);
       --dl-l5-tint: rgba(192, 132, 252, 0.15);
-      --dl-l5-active: rgba(192, 132, 252, 0.27);
-      --dl-l5-border: rgba(192, 132, 252, 0.38);
+      --dl-l5-active: rgba(192, 132, 252, 0.25);
 
-      --dl-multi-tint: rgba(129, 140, 248, 0.12);
+      --dl-multi-tint: rgba(129, 140, 248, 0.14);
       --dl-multi-active: rgba(129, 140, 248, 0.24);
 
       --dl-monk-a: #FB923C;
       --dl-monk-a-ink: #FDBA74;
-      --dl-monk-a-tint: rgba(251, 146, 60, 0.085);
-      --dl-monk-a-aura: rgba(251, 146, 60, 0.11);
-      --dl-monk-a-border: rgba(251, 146, 60, 0.28);
+      --dl-monk-a-tint: rgba(251, 146, 60, 0.08);
+      --dl-monk-a-aura: rgba(251, 146, 60, 0.085);
+      --dl-monk-a-border: rgba(251, 146, 60, 0.26);
 
       --dl-monk-b: #60A5FA;
       --dl-monk-b-ink: #93C5FD;
-      --dl-monk-b-tint: rgba(96, 165, 250, 0.085);
-      --dl-monk-b-aura: rgba(96, 165, 250, 0.11);
-      --dl-monk-b-border: rgba(96, 165, 250, 0.28);
+      --dl-monk-b-tint: rgba(96, 165, 250, 0.08);
+      --dl-monk-b-aura: rgba(96, 165, 250, 0.085);
+      --dl-monk-b-border: rgba(96, 165, 250, 0.26);
 
       --dl-error: #FCA5A5;
       --dl-error-bg: rgba(248, 113, 113, 0.13);
@@ -216,7 +216,7 @@
       --dl-ok-border: rgba(52, 211, 153, 0.28);
     }
 
-    /* Active-lens ambient aura hue shift */
+    /* Active-lens ambient aura hue */
     .dl-app[data-active-lens="1"] { --dl-aura-rgb: 248, 113, 113; --dl-active-lens-color: var(--dl-l1); }
     .dl-app[data-active-lens="2"] { --dl-aura-rgb: 245, 158, 11; --dl-active-lens-color: var(--dl-l2); }
     .dl-app[data-active-lens="3"] { --dl-aura-rgb: 52, 211, 153; --dl-active-lens-color: var(--dl-l3); }
@@ -241,21 +241,20 @@
       overflow-x: clip;
     }
 
-    /* Atmospheric Linear Top Horizon Aura (shifts hue with active lens) */
     .dl-ambient-aura {
       position: fixed;
-      top: -180px;
+      top: -210px;
       left: 50%;
       transform: translateX(-50%);
-      width: min(1160px, 120vw);
+      width: min(1240px, 120vw);
       height: 440px;
       pointer-events: none;
       z-index: 0;
       background: radial-gradient(
-        ellipse 60% 55% at 50% 32%,
+        ellipse 58% 54% at 50% 34%,
         rgba(var(--dl-aura-rgb), var(--dl-aura-alpha)) 0%,
-        rgba(var(--dl-aura-rgb), 0.025) 48%,
-        transparent 76%
+        rgba(var(--dl-aura-rgb), 0.02) 48%,
+        transparent 75%
       );
       transition: background 420ms cubic-bezier(0.16, 1, 0.3, 1);
     }
@@ -309,64 +308,34 @@
       user-select: none;
     }
 
-    /* =====================================================================
-     * Keyframe Motion Primitives (Exponential Ease-Out, Purposeful)
-     * ===================================================================== */
+    /* Motion Primitives */
     @keyframes dl-optical-reveal {
-      0% {
-        opacity: 0;
-        filter: blur(4px);
-        transform: translateY(6px);
-      }
-      100% {
-        opacity: 1;
-        filter: blur(0);
-        transform: translateY(0);
-      }
+      0% { opacity: 0; filter: blur(3px); transform: translateY(5px); }
+      100% { opacity: 1; filter: blur(0); transform: translateY(0); }
     }
 
     @keyframes dl-panel-enter {
-      0% {
-        opacity: 0;
-        transform: translateY(5px);
-      }
-      100% {
-        opacity: 1;
-        transform: translateY(0);
-      }
+      0% { opacity: 0; transform: translateY(4px); }
+      100% { opacity: 1; transform: translateY(0); }
     }
 
     @keyframes dl-modal-enter {
-      0% {
-        opacity: 0;
-        transform: scale(0.97) translateY(8px);
-      }
-      100% {
-        opacity: 1;
-        transform: scale(1) translateY(0);
-      }
+      0% { opacity: 0; transform: scale(0.97) translateY(8px); }
+      100% { opacity: 1; transform: scale(1) translateY(0); }
     }
 
     @keyframes dl-edge-flow {
-      from {
-        stroke-dashoffset: 28;
-      }
-      to {
-        stroke-dashoffset: 0;
-      }
+      from { stroke-dashoffset: 28; }
+      to { stroke-dashoffset: 0; }
     }
 
     @keyframes dl-ring-pulse {
-      0%, 100% {
-        opacity: 0.45;
-      }
-      50% {
-        opacity: 0.85;
-      }
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 0.85; }
     }
 
     /* =====================================================================
-     * Unified 52px Linear Glass Topbar with Sliding Tab Pill
+     * 1. Unified 48px Linear Topbar
      * ===================================================================== */
     .dl-header {
       position: sticky;
@@ -380,16 +349,16 @@
       max-width: 100%;
     }
 
-    .dl-container {
+    .dl-shell-pad {
       width: 100%;
-      max-width: 1360px;
+      max-width: 1440px;
       margin: 0 auto;
       padding: 0 16px;
       min-width: 0;
     }
 
     @media (min-width: 768px) {
-      .dl-container {
+      .dl-shell-pad {
         padding: 0 28px;
       }
     }
@@ -399,16 +368,16 @@
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 10px 16px;
-      min-height: 52px;
-      padding: 8px 0;
+      gap: 8px 16px;
+      min-height: 48px;
+      padding: 6px 0;
       min-width: 0;
     }
 
     .dl-header-left {
       display: flex;
       align-items: center;
-      gap: 14px;
+      gap: 12px;
       min-width: 0;
       flex-wrap: wrap;
     }
@@ -416,14 +385,14 @@
     .dl-brand {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
+      gap: 7px;
       min-width: 0;
       user-select: none;
     }
 
     .dl-brand-mark {
-      width: 18px;
-      height: 18px;
+      width: 16px;
+      height: 16px;
       color: var(--dl-ink);
       flex-shrink: 0;
       transition: transform 280ms cubic-bezier(0.16, 1, 0.3, 1);
@@ -435,7 +404,7 @@
 
     .dl-brand-title {
       margin: 0;
-      font-size: 14px;
+      font-size: 13.5px;
       font-weight: 600;
       letter-spacing: -0.02em;
       color: var(--dl-ink);
@@ -443,18 +412,16 @@
 
     .dl-vdiv {
       width: 1px;
-      height: 16px;
+      height: 14px;
       background: var(--dl-border-strong);
       display: none;
     }
 
     @media (min-width: 640px) {
-      .dl-vdiv {
-        display: inline-block;
-      }
+      .dl-vdiv { display: inline-block; }
     }
 
-    /* Sliding Shared-Element Segmented Tabbar */
+    /* Sliding Segmented Tabs */
     .dl-tabbar {
       position: relative;
       display: inline-flex;
@@ -462,23 +429,22 @@
       gap: 2px;
       overflow-x: auto;
       max-width: 100%;
-      padding: 3px;
-      border-radius: 9px;
+      padding: 2px;
+      border-radius: 8px;
       background: var(--dl-subtle);
       border: 1px solid var(--dl-border);
-      box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.06);
       -webkit-overflow-scrolling: touch;
     }
 
     .dl-tab-indicator {
       position: absolute;
-      top: 3px;
+      top: 2px;
       left: 0;
-      height: calc(100% - 6px);
+      height: calc(100% - 4px);
       border-radius: 6px;
       background: var(--dl-surface);
       border: 1px solid var(--dl-border);
-      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12), var(--dl-rim);
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.10);
       pointer-events: none;
       opacity: 0;
       transform: translateX(0);
@@ -486,48 +452,43 @@
       z-index: 0;
     }
 
-    .dl-tab-indicator.is-ready {
-      opacity: 1;
-    }
+    .dl-tab-indicator.is-ready { opacity: 1; }
 
     .dl-tab {
       position: relative;
       z-index: 1;
       flex: 0 0 auto;
       white-space: nowrap;
-      padding: 5px 12px;
+      padding: 4px 11px;
       border: 0;
       border-radius: 6px;
       background: transparent;
       color: var(--dl-muted);
-      font-size: 13px;
+      font-size: 12.5px;
       font-weight: 500;
       line-height: 1.3;
       cursor: pointer;
-      transition: color 150ms cubic-bezier(0.16, 1, 0.3, 1);
+      transition: color 140ms ease;
     }
 
-    .dl-tab:hover {
-      color: var(--dl-ink);
-    }
+    .dl-tab:hover { color: var(--dl-ink); }
 
     .dl-tab[aria-selected="true"] {
       color: var(--dl-ink);
       font-weight: 600;
     }
 
-    /* Fallback surface when indicator not yet measured */
     .dl-tabbar:not(.has-indicator) .dl-tab[aria-selected="true"] {
       background: var(--dl-surface);
-      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
     }
 
     .dl-header-controls {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
-      gap: 8px;
-      flex: 1 1 260px;
+      gap: 6px;
+      flex: 1 1 240px;
       justify-content: flex-end;
       min-width: 0;
       max-width: 100%;
@@ -536,44 +497,39 @@
     .dl-case-wrap {
       display: flex;
       align-items: center;
-      flex: 1 1 180px;
+      flex: 1 1 160px;
       min-width: 0;
       max-width: 100%;
     }
 
     @media (min-width: 960px) {
-      .dl-case-wrap {
-        max-width: 300px;
-      }
+      .dl-case-wrap { max-width: 260px; }
     }
 
     .dl-select {
       width: 100%;
       max-width: 100%;
       min-width: 0;
-      height: 30px;
-      padding: 0 10px;
+      height: 28px;
+      padding: 0 9px;
       border: 1px solid var(--dl-border-strong);
-      border-radius: 7px;
+      border-radius: 6px;
       background-color: var(--dl-surface);
       color: var(--dl-ink);
-      font-size: 12.5px;
+      font-size: 12px;
       font-weight: 500;
       line-height: 1.3;
       cursor: pointer;
-      box-shadow: var(--dl-rim);
-      transition: border-color 150ms ease, background-color 150ms ease, box-shadow 150ms ease;
+      transition: border-color 140ms ease;
     }
 
-    .dl-select:hover:not(:disabled) {
-      border-color: var(--dl-muted);
-    }
+    .dl-select:hover:not(:disabled) { border-color: var(--dl-muted); }
 
     .dl-utility-group {
       display: inline-flex;
       flex-wrap: wrap;
       align-items: center;
-      gap: 6px;
+      gap: 5px;
       max-width: 100%;
     }
 
@@ -582,19 +538,18 @@
       align-items: center;
       justify-content: center;
       gap: 5px;
-      height: 30px;
-      padding: 0 10px;
+      height: 28px;
+      padding: 0 9px;
       border: 1px solid var(--dl-border-strong);
-      border-radius: 7px;
+      border-radius: 6px;
       background: var(--dl-surface);
       color: var(--dl-ink);
-      font-size: 12.5px;
+      font-size: 12px;
       font-weight: 500;
       line-height: 1.3;
       cursor: pointer;
       white-space: nowrap;
-      box-shadow: var(--dl-rim);
-      transition: background-color 140ms cubic-bezier(0.16, 1, 0.3, 1), border-color 140ms cubic-bezier(0.16, 1, 0.3, 1), color 140ms ease, transform 100ms ease;
+      transition: background-color 140ms ease, border-color 140ms ease, transform 100ms ease;
       max-width: 100%;
     }
 
@@ -603,21 +558,14 @@
       border-color: var(--dl-muted);
     }
 
-    .dl-btn:active:not(:disabled) {
-      transform: scale(0.97);
-    }
-
-    .dl-btn:disabled {
-      opacity: 0.40;
-      cursor: not-allowed;
-    }
+    .dl-btn:active:not(:disabled) { transform: scale(0.97); }
+    .dl-btn:disabled { opacity: 0.40; cursor: not-allowed; }
 
     .dl-btn-primary {
       background: var(--dl-ink);
       color: var(--dl-surface);
       border-color: var(--dl-ink);
       font-weight: 600;
-      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.16);
     }
 
     .dl-btn-primary:hover:not(:disabled) {
@@ -627,28 +575,27 @@
     }
 
     .dl-btn-mini {
-      height: 26px;
-      padding: 0 9px;
+      height: 24px;
+      padding: 0 8px;
       font-size: 12px;
-      border-radius: 6px;
-      border-color: var(--dl-border);
+      border-radius: 5px;
+      border-color: transparent;
       background: transparent;
       color: var(--dl-ink);
-      box-shadow: none;
     }
 
     .dl-btn-mini:hover:not(:disabled) {
       background: var(--dl-elevated);
-      border-color: var(--dl-border-strong);
+      border-color: var(--dl-border);
     }
 
     /* =====================================================================
-     * Slim Tactile Filter Strip (Keys 1-5)
+     * 2. Monochrome Linear Filter Strip (Zero Candy-Rainbow Pills!)
      * ===================================================================== */
     .dl-lens-bar-wrap {
-      background: transparent;
+      background: var(--dl-rail);
       border-bottom: 1px solid var(--dl-border);
-      padding: 8px 0;
+      padding: 6px 0;
     }
 
     .dl-lens-bar {
@@ -663,50 +610,52 @@
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      height: 27px;
+      height: 26px;
       padding: 0 9px;
-      border-radius: 7px;
+      border-radius: 6px;
       border: 1px solid var(--dl-border-strong);
       background: var(--dl-surface);
-      color: var(--dl-muted);
+      color: var(--dl-ink);
       font-size: 12.5px;
       font-weight: 500;
       line-height: 1.2;
       cursor: pointer;
-      transition: background-color 150ms cubic-bezier(0.16, 1, 0.3, 1), border-color 150ms cubic-bezier(0.16, 1, 0.3, 1), color 150ms ease, transform 100ms ease, box-shadow 150ms ease;
+      transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease, transform 100ms ease;
     }
 
     .dl-lens-chip:hover {
+      background: var(--dl-subtle);
       border-color: var(--dl-muted);
     }
 
-    .dl-lens-chip:active {
-      transform: scale(0.97);
-    }
+    .dl-lens-chip:active { transform: scale(0.97); }
 
     .dl-lens-chip .dl-chip-dot {
       width: 6px;
       height: 6px;
       border-radius: 50%;
       flex-shrink: 0;
-      transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1);
-    }
-
-    .dl-lens-chip[aria-pressed="true"] .dl-chip-dot {
-      transform: scale(1.08);
     }
 
     .dl-lens-chip .dl-chip-count {
       font-variant-numeric: tabular-nums;
       font-size: 11.5px;
-      font-weight: 600;
+      color: var(--dl-muted);
+    }
+
+    .dl-lens-chip[aria-pressed="true"] {
+      background: var(--dl-surface);
+      border-color: var(--dl-border-strong);
+      color: var(--dl-ink);
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
     }
 
     .dl-lens-chip[aria-pressed="false"] {
-      background: var(--dl-surface);
+      background: transparent;
       color: var(--dl-muted);
       border-style: dashed;
       border-color: var(--dl-border-strong);
+      box-shadow: none;
     }
 
     .dl-lens-chip[aria-pressed="false"] .dl-chip-dot {
@@ -719,32 +668,6 @@
     .dl-lens-chip[data-lens="3"] .dl-chip-dot { background: var(--dl-l3); }
     .dl-lens-chip[data-lens="4"] .dl-chip-dot { background: var(--dl-l4); }
     .dl-lens-chip[data-lens="5"] .dl-chip-dot { background: var(--dl-l5); }
-
-    .dl-lens-chip[data-lens="1"][aria-pressed="true"] {
-      border-color: var(--dl-l1-border);
-      background: var(--dl-l1-tint);
-      color: var(--dl-l1-ink);
-    }
-    .dl-lens-chip[data-lens="2"][aria-pressed="true"] {
-      border-color: var(--dl-l2-border);
-      background: var(--dl-l2-tint);
-      color: var(--dl-l2-ink);
-    }
-    .dl-lens-chip[data-lens="3"][aria-pressed="true"] {
-      border-color: var(--dl-l3-border);
-      background: var(--dl-l3-tint);
-      color: var(--dl-l3-ink);
-    }
-    .dl-lens-chip[data-lens="4"][aria-pressed="true"] {
-      border-color: var(--dl-l4-border);
-      background: var(--dl-l4-tint);
-      color: var(--dl-l4-ink);
-    }
-    .dl-lens-chip[data-lens="5"][aria-pressed="true"] {
-      border-color: var(--dl-l5-border);
-      background: var(--dl-l5-tint);
-      color: var(--dl-l5-ink);
-    }
 
     .dl-lens-actions {
       display: inline-flex;
@@ -763,28 +686,25 @@
       color: var(--dl-muted);
     }
 
-    @media (min-width: 1100px) {
-      .dl-shortcut-hint {
-        display: inline-flex;
-      }
+    @media (min-width: 1120px) {
+      .dl-shortcut-hint { display: inline-flex; }
     }
 
     /* =====================================================================
-     * Main Workspace & Case Masthead
+     * 3. Architectural Workspace Layout (Edge-to-Edge Split Workbench)
      * ===================================================================== */
     .dl-main {
-      padding: 22px 0 52px;
       width: 100%;
       max-width: 100%;
       min-width: 0;
     }
 
     .dl-tabpanel-animate {
-      animation: dl-panel-enter 220ms cubic-bezier(0.16, 1, 0.3, 1);
+      animation: dl-panel-enter 200ms cubic-bezier(0.16, 1, 0.3, 1);
     }
 
     .dl-boot-banner {
-      margin-bottom: 16px;
+      margin: 14px 28px 0;
       padding: 10px 14px;
       border: 1px solid var(--dl-error-border);
       border-radius: 8px;
@@ -794,17 +714,27 @@
       overflow-wrap: anywhere;
     }
 
+    /* Shared Masthead — Shown cleanly above Map / Monks / Studio, integrated in Lens */
     .dl-case-masthead {
-      margin-bottom: 22px;
+      max-width: 1440px;
+      margin: 0 auto;
+      padding: 16px 16px 14px;
+      border-bottom: 1px solid var(--dl-border);
       min-width: 0;
+    }
+
+    @media (min-width: 768px) {
+      .dl-case-masthead {
+        padding: 18px 28px 16px;
+      }
     }
 
     .dl-case-meta-row {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
-      gap: 6px;
-      margin-bottom: 7px;
+      gap: 7px;
+      margin-bottom: 8px;
       font-size: 12px;
       font-variant-numeric: tabular-nums;
       color: var(--dl-muted);
@@ -821,7 +751,7 @@
       padding: 2px 7px;
       border-radius: 5px;
       background: var(--dl-subtle);
-      font-size: 12px;
+      font-size: 11.5px;
       font-weight: 500;
       color: var(--dl-muted);
       max-width: 100%;
@@ -829,18 +759,18 @@
     }
 
     .dl-case-title {
-      margin: 0 0 5px;
-      font-size: 21px;
-      font-weight: 600;
-      letter-spacing: -0.025em;
-      line-height: 1.3;
+      margin: 0 0 6px;
+      font-size: 22px;
+      font-weight: 650;
+      letter-spacing: -0.03em;
+      line-height: 1.24;
       color: var(--dl-ink);
       overflow-wrap: anywhere;
     }
 
     @media (min-width: 768px) {
       .dl-case-title {
-        font-size: 24px;
+        font-size: 27px;
       }
     }
 
@@ -851,18 +781,15 @@
       overflow-wrap: anywhere;
     }
 
-    /* =====================================================================
-     * Specular Glass-Rim Card Surface (Pointer Spotlight)
-     * ===================================================================== */
+    /* Secondary surface card for Map / Monks / Studio */
     .dl-card {
       position: relative;
       background: var(--dl-surface);
       border: 1px solid var(--dl-border);
-      border-radius: 12px;
-      box-shadow: var(--dl-rim), var(--dl-card-shadow);
+      border-radius: 10px;
+      box-shadow: var(--dl-rim);
       min-width: 0;
       max-width: 100%;
-      transition: border-color 180ms cubic-bezier(0.16, 1, 0.3, 1);
     }
 
     .dl-card::before {
@@ -872,70 +799,65 @@
       border-radius: inherit;
       pointer-events: none;
       opacity: 0;
-      background: radial-gradient(
-        420px circle at var(--dl-mx, 50%) var(--dl-my, 0%),
-        var(--dl-spotlight),
-        transparent 70%
-      );
-      transition: opacity 240ms ease;
+      background: radial-gradient(420px circle at var(--dl-mx, 50%) var(--dl-my, 0%), var(--dl-spotlight), transparent 70%);
+      transition: opacity 220ms ease;
     }
 
-    .dl-card.has-spot::before {
-      opacity: 1;
-    }
-
-    .dl-card > * {
-      position: relative;
-      z-index: 1;
-    }
+    .dl-card.has-spot::before { opacity: 1; }
+    .dl-card > * { position: relative; z-index: 1; }
 
     /* =====================================================================
-     * Panel 1: Split-Pane Reading Canvas + Sticky Inspector
+     * Panel 1: Linear Edge-to-Edge Split Workbench (NO Floating Gray Boxes!)
      * ===================================================================== */
     .dl-lens-grid {
+      max-width: 1440px;
+      margin: 0 auto;
       display: grid;
       grid-template-columns: minmax(0, 1fr);
-      gap: 16px;
       align-items: start;
       min-width: 0;
     }
 
     @media (min-width: 960px) {
       .dl-lens-grid {
-        grid-template-columns: minmax(0, 1.32fr) minmax(0, 1fr);
-        gap: 20px;
+        grid-template-columns: minmax(0, 1fr) 440px;
       }
     }
 
-    .dl-passage-card {
-      padding: 22px 20px;
+    @media (min-width: 1260px) {
+      .dl-lens-grid {
+        grid-template-columns: minmax(0, 1fr) 470px;
+      }
+    }
+
+    /* Left Pane: Open Serene Editorial Reading Canvas */
+    .dl-reading-column {
+      padding: 24px 16px 40px;
+      min-width: 0;
     }
 
     @media (min-width: 768px) {
-      .dl-passage-card {
-        padding: 28px 34px;
+      .dl-reading-column {
+        padding: 34px 40px 56px 28px;
       }
     }
 
-    .dl-context-note {
-      margin: 0 0 20px;
-      padding-bottom: 14px;
-      border-bottom: 1px solid var(--dl-border);
-      font-size: 13px;
-      line-height: 1.6;
-      color: var(--dl-muted);
-      overflow-wrap: anywhere;
+    @media (min-width: 1120px) {
+      .dl-reading-column {
+        padding: 40px 56px 64px 36px;
+      }
     }
 
     .dl-passage-body {
       min-width: 0;
-      max-width: 68ch;
+      max-width: 62ch;
     }
 
     .dl-paragraph {
-      margin: 0 0 20px;
-      font-size: 15.5px;
-      line-height: 1.98;
+      margin: 0 0 24px;
+      font-size: 16.5px;
+      line-height: 2.08;
+      letter-spacing: 0.005em;
       color: var(--dl-ink);
       overflow-wrap: anywhere;
       word-break: break-word;
@@ -943,7 +865,7 @@
 
     @media (min-width: 768px) {
       .dl-paragraph {
-        font-size: 16px;
+        font-size: 17.5px;
       }
     }
 
@@ -951,78 +873,100 @@
       margin-bottom: 0;
     }
 
-    /* Surgical Linear Span Highlights */
+    /* Context Note demoted to quiet editorial footnote BELOW passage */
+    .dl-context-note {
+      margin: 26px 0 0;
+      padding-top: 14px;
+      border-top: 1px solid var(--dl-border);
+      font-size: 12.5px;
+      line-height: 1.65;
+      color: var(--dl-muted);
+      overflow-wrap: anywhere;
+    }
+
+    /* FOCUS-FIRST HIGHLIGHTS: Whisper-quiet resting lines, illuminated ONLY on focus/hover! */
     mark.dl-span {
       background: transparent;
       color: inherit;
-      padding: 2px 3.5px 3px;
+      padding: 2px 2px 3px;
       border-radius: 4px;
       cursor: pointer;
       text-decoration: none;
-      transition: background-color 160ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 160ms cubic-bezier(0.16, 1, 0.3, 1);
+      transition: background-color 160ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 160ms cubic-bezier(0.16, 1, 0.3, 1), color 160ms ease;
     }
 
-    mark.dl-span.dl-lens-1 {
-      background: var(--dl-l1-tint);
-      box-shadow: inset 0 -1.5px 0 var(--dl-l1);
-    }
-    mark.dl-span.dl-lens-2 {
-      background: var(--dl-l2-tint);
-      box-shadow: inset 0 -1.5px 0 var(--dl-l2);
-    }
-    mark.dl-span.dl-lens-3 {
-      background: var(--dl-l3-tint);
-      box-shadow: inset 0 -1.5px 0 var(--dl-l3);
-    }
-    mark.dl-span.dl-lens-4 {
-      background: var(--dl-l4-tint);
-      box-shadow: inset 0 -1.5px 0 var(--dl-l4);
-    }
-    mark.dl-span.dl-lens-5 {
-      background: var(--dl-l5-tint);
-      box-shadow: inset 0 -1.5px 0 var(--dl-l5);
-    }
+    mark.dl-span.dl-lens-1 { box-shadow: inset 0 -1.5px 0 var(--dl-l1-line); }
+    mark.dl-span.dl-lens-2 { box-shadow: inset 0 -1.5px 0 var(--dl-l2-line); }
+    mark.dl-span.dl-lens-3 { box-shadow: inset 0 -1.5px 0 var(--dl-l3-line); }
+    mark.dl-span.dl-lens-4 { box-shadow: inset 0 -1.5px 0 var(--dl-l4-line); }
+    mark.dl-span.dl-lens-5 { box-shadow: inset 0 -1.5px 0 var(--dl-l5-line); }
 
     mark.dl-span.dl-span-multi {
-      background-color: var(--dl-multi-tint);
       background-image: var(--dl-multi-grad);
       background-position: 0 100%;
-      background-size: 100% 2px;
+      background-size: 100% 1.5px;
       background-repeat: no-repeat;
       padding-bottom: 4px;
     }
 
-    mark.dl-span.dl-lens-1.is-active,
-    mark.dl-span.dl-lens-1:hover { background: var(--dl-l1-active); }
-    mark.dl-span.dl-lens-2.is-active,
-    mark.dl-span.dl-lens-2:hover { background: var(--dl-l2-active); }
-    mark.dl-span.dl-lens-3.is-active,
-    mark.dl-span.dl-lens-3:hover { background: var(--dl-l3-active); }
-    mark.dl-span.dl-lens-4.is-active,
-    mark.dl-span.dl-lens-4:hover { background: var(--dl-l4-active); }
-    mark.dl-span.dl-lens-5.is-active,
-    mark.dl-span.dl-lens-5:hover { background: var(--dl-l5-active); }
-    mark.dl-span.dl-span-multi.is-active,
-    mark.dl-span.dl-span-multi:hover { background-color: var(--dl-multi-active); }
+    /* Illuminate cleanly ONLY on hover or active selection */
+    mark.dl-span.dl-lens-1:hover,
+    mark.dl-span.dl-lens-1.is-active {
+      background: var(--dl-l1-active);
+      box-shadow: inset 0 -2px 0 var(--dl-l1);
+    }
+    mark.dl-span.dl-lens-2:hover,
+    mark.dl-span.dl-lens-2.is-active {
+      background: var(--dl-l2-active);
+      box-shadow: inset 0 -2px 0 var(--dl-l2);
+    }
+    mark.dl-span.dl-lens-3:hover,
+    mark.dl-span.dl-lens-3.is-active {
+      background: var(--dl-l3-active);
+      box-shadow: inset 0 -2px 0 var(--dl-l3);
+    }
+    mark.dl-span.dl-lens-4:hover,
+    mark.dl-span.dl-lens-4.is-active {
+      background: var(--dl-l4-active);
+      box-shadow: inset 0 -2px 0 var(--dl-l4);
+    }
+    mark.dl-span.dl-lens-5:hover,
+    mark.dl-span.dl-lens-5.is-active {
+      background: var(--dl-l5-active);
+      box-shadow: inset 0 -2px 0 var(--dl-l5);
+    }
+    mark.dl-span.dl-span-multi:hover,
+    mark.dl-span.dl-span-multi.is-active {
+      background-color: var(--dl-multi-active);
+      background-size: 100% 2.5px;
+    }
 
     mark.dl-span.is-active {
-      box-shadow: 0 0 0 1.5px var(--dl-focus), 0 0 12px var(--dl-focus-ring);
+      padding-left: 5px;
+      padding-right: 5px;
     }
 
     .dl-span-dots {
       display: inline-flex;
       align-items: center;
-      gap: 2px;
-      margin-left: 3px;
+      gap: 2.5px;
+      margin-left: 4px;
       vertical-align: super;
       line-height: 0;
       pointer-events: none;
+      opacity: 0.65;
+      transition: opacity 140ms ease;
+    }
+
+    mark.dl-span:hover .dl-span-dots,
+    mark.dl-span.is-active .dl-span-dots {
+      opacity: 1;
     }
 
     .dl-dot {
       display: inline-block;
-      width: 5px;
-      height: 5px;
+      width: 4.5px;
+      height: 4.5px;
       border-radius: 50%;
     }
     .dl-dot-1 { background: var(--dl-l1); }
@@ -1032,7 +976,7 @@
     .dl-dot-5 { background: var(--dl-l5); }
 
     .dl-unanchored-tray {
-      margin-top: 20px;
+      margin-top: 24px;
       padding-top: 14px;
       border-top: 1px dashed var(--dl-border-strong);
     }
@@ -1070,18 +1014,20 @@
       box-shadow: 0 0 0 1.5px var(--dl-focus);
     }
 
-    /* Reframe Section */
+    /* Reframe Section — Open Editorial Numbered List (NO Heavy Card Box) */
     .dl-reframe-section {
-      margin-top: 16px;
-      padding: 20px 24px;
+      margin-top: 44px;
+      padding-top: 28px;
+      border-top: 1px solid var(--dl-border);
+      max-width: 62ch;
     }
 
     .dl-section-heading {
-      margin: 0 0 14px;
-      font-size: 14px;
+      margin: 0 0 18px;
+      font-size: 13px;
       font-weight: 600;
-      letter-spacing: -0.01em;
-      color: var(--dl-ink);
+      letter-spacing: 0.01em;
+      color: var(--dl-muted);
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -1098,10 +1044,14 @@
     .dl-reframe-list {
       display: flex;
       flex-direction: column;
+      gap: 20px;
     }
 
     .dl-reframe-item {
-      padding: 14px 0;
+      display: grid;
+      grid-template-columns: 28px minmax(0, 1fr);
+      gap: 10px;
+      padding-top: 18px;
       border-top: 1px solid var(--dl-border);
       min-width: 0;
     }
@@ -1111,47 +1061,70 @@
       border-top: 0;
     }
 
-    .dl-reframe-item:last-child {
-      padding-bottom: 0;
-    }
-
-    .dl-reframe-old {
-      margin: 0 0 5px;
-      font-size: 12.5px;
-      color: var(--dl-muted);
-      text-decoration: line-through;
-      overflow-wrap: anywhere;
-    }
-
-    .dl-reframe-new {
-      margin: 0 0 6px;
-      font-size: 14.5px;
+    .dl-reframe-num {
+      font-family: var(--dl-font-mono);
+      font-size: 12px;
       font-weight: 600;
-      line-height: 1.55;
+      color: var(--dl-l5-ink);
+      padding-top: 3px;
+      user-select: none;
+    }
+
+    .dl-reframe-content {
+      min-width: 0;
+    }
+
+    /* Priority 1: Reframed Question FIRST and BIG */
+    .dl-reframe-new {
+      margin: 0 0 8px;
+      font-size: 16px;
+      font-weight: 600;
+      letter-spacing: -0.015em;
+      line-height: 1.5;
       color: var(--dl-ink);
       overflow-wrap: anywhere;
     }
 
+    /* Priority 2: Conceptual Move */
     .dl-reframe-move {
-      margin: 0;
+      margin: 0 0 6px;
       font-size: 12.5px;
       font-weight: 500;
       color: var(--dl-l5-ink);
       overflow-wrap: anywhere;
     }
 
-    /* Sticky Inspector with Hairline Reading Progress Bar */
+    /* Priority 3: Quiet Struck-through Old Frame */
+    .dl-reframe-old {
+      margin: 0;
+      font-size: 12px;
+      color: var(--dl-muted);
+      text-decoration: line-through;
+      overflow-wrap: anywhere;
+    }
+
+    /* =====================================================================
+     * Right Pane: Anchored Linear Inspector Rail (3-Tier Hierarchy!)
+     * ===================================================================== */
     .dl-inspector {
-      position: static;
+      background: var(--dl-rail);
+      border-top: 1px solid var(--dl-border);
       min-width: 0;
       max-width: 100%;
-      overflow: hidden;
     }
 
     @media (min-width: 960px) {
       .dl-inspector {
         position: sticky;
-        top: 66px;
+        top: 49px;
+        border-top: 0;
+        border-left: 1px solid var(--dl-border);
+        min-height: calc(100dvh - 150px);
+        max-height: calc(100dvh - 49px);
+        overflow-y: auto;
+        overscroll-behavior: contain;
+        scrollbar-width: thin;
+        scrollbar-color: var(--dl-border-strong) transparent;
       }
     }
 
@@ -1162,7 +1135,7 @@
       align-items: center;
       justify-content: space-between;
       gap: 8px;
-      padding: 11px 16px;
+      padding: 12px 22px;
       border-bottom: 1px solid var(--dl-border);
     }
 
@@ -1171,7 +1144,7 @@
       left: 0;
       right: 0;
       bottom: -1px;
-      height: 1.5px;
+      height: 2px;
       background: transparent;
       pointer-events: none;
       overflow: hidden;
@@ -1195,15 +1168,16 @@
 
     .dl-inspector-heading {
       margin: 0;
-      font-size: 13px;
+      font-size: 12.5px;
       font-weight: 600;
-      color: var(--dl-ink);
+      color: var(--dl-muted);
     }
 
     .dl-inspector-counter {
       font-size: 12px;
       font-variant-numeric: tabular-nums;
-      color: var(--dl-muted);
+      color: var(--dl-ink);
+      font-weight: 600;
     }
 
     .dl-inspector-nav {
@@ -1213,16 +1187,16 @@
     }
 
     .dl-inspector-body {
-      padding: 18px 20px 20px;
+      padding: 18px 24px 28px;
       display: flex;
       flex-direction: column;
-      gap: 16px;
+      gap: 20px;
       min-width: 0;
     }
 
     .dl-overlap-banner {
       padding: 7px 10px;
-      border-radius: 7px;
+      border-radius: 6px;
       background: var(--dl-multi-tint);
       border: 1px solid var(--dl-border);
       font-size: 12px;
@@ -1231,10 +1205,10 @@
     }
 
     .dl-ann-card {
-      padding-top: 16px;
+      padding-top: 22px;
       border-top: 1px solid var(--dl-border);
       min-width: 0;
-      animation: dl-optical-reveal 220ms cubic-bezier(0.16, 1, 0.3, 1);
+      animation: dl-optical-reveal 200ms cubic-bezier(0.16, 1, 0.3, 1);
     }
 
     .dl-ann-card:first-of-type {
@@ -1242,12 +1216,14 @@
       border-top: 0;
     }
 
+    /* TIER 1: Primary Focal Insight */
     .dl-ann-badges {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
+      justify-content: space-between;
       gap: 6px;
-      margin-bottom: 10px;
+      margin-bottom: 12px;
     }
 
     .dl-lens-badge {
@@ -1267,107 +1243,162 @@
     .dl-lens-badge[data-lens="5"] { background: var(--dl-l5-tint); color: var(--dl-l5-ink); }
 
     .dl-mech-badge {
-      padding: 2px 7px;
-      border-radius: 5px;
-      background: var(--dl-subtle);
       font-family: var(--dl-font-mono);
-      font-size: 11.5px;
+      font-size: 11px;
       color: var(--dl-muted);
       overflow-wrap: anywhere;
     }
 
     .dl-ann-title {
-      margin: 0 0 10px;
-      font-size: 15.5px;
-      font-weight: 600;
-      letter-spacing: -0.015em;
-      line-height: 1.42;
+      margin: 0 0 12px;
+      font-size: 18px;
+      font-weight: 650;
+      letter-spacing: -0.02em;
+      line-height: 1.36;
       color: var(--dl-ink);
       overflow-wrap: anywhere;
     }
 
+    /* Core Takeaway / Structural Deep Cut elevated as Tier 1 Focal Statement */
+    .dl-ann-deepcut {
+      margin: 0 0 14px;
+      font-size: 14.2px;
+      font-weight: 500;
+      line-height: 1.68;
+      color: var(--dl-ink);
+      overflow-wrap: anywhere;
+    }
+
+    /* TIER 2: Anchor Quote + Supporting Elaboration + Focal Question */
     .dl-ann-quote {
       margin: 0 0 12px;
-      padding: 8px 11px;
-      border-radius: 7px;
+      padding: 6px 10px;
+      border-radius: 6px;
       background: var(--dl-subtle);
-      font-size: 13px;
+      font-size: 12.5px;
       line-height: 1.55;
       color: var(--dl-muted);
       overflow-wrap: anywhere;
     }
 
     .dl-ann-summary {
-      margin: 0 0 10px;
-      font-size: 13.8px;
-      line-height: 1.72;
-      color: var(--dl-ink);
+      margin: 0 0 16px;
+      font-size: 13.5px;
+      line-height: 1.75;
+      color: var(--dl-ink-secondary);
       overflow-wrap: anywhere;
     }
 
-    .dl-ann-deepcut {
-      margin: 0 0 12px;
-      font-size: 13px;
-      line-height: 1.68;
-      color: var(--dl-muted);
-      overflow-wrap: anywhere;
-    }
-
+    /* Focal Thinking Prompt — Distinct Action Layer */
     .dl-prompt-box {
-      margin: 12px 0;
-      padding: 12px 14px;
+      margin: 0 0 16px;
+      padding: 13px 15px;
       border-radius: 8px;
-      background: var(--dl-subtle);
-      border: 1px solid var(--dl-border);
+      background: var(--dl-surface);
+      border: 1px solid var(--dl-border-strong);
       min-width: 0;
     }
 
     .dl-prompt-label {
-      display: block;
-      margin-bottom: 4px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 6px;
       font-size: 11.5px;
       font-weight: 600;
       color: var(--dl-muted);
     }
 
+    .dl-prompt-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--dl-active-lens-color, var(--dl-focus));
+    }
+
     .dl-prompt-text {
       margin: 0;
-      font-size: 13.8px;
-      font-weight: 500;
-      line-height: 1.6;
+      font-size: 14px;
+      font-weight: 600;
+      line-height: 1.58;
       color: var(--dl-ink);
       overflow-wrap: anywhere;
+    }
+
+    /* TIER 3: Quiet Metadata & Collapsible Sources Drawer */
+    .dl-tier3-meta {
+      padding-top: 12px;
+      border-top: 1px solid var(--dl-border);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
     }
 
     .dl-concept-tags {
       display: flex;
       flex-wrap: wrap;
       gap: 5px;
-      margin: 10px 0 4px;
+      margin: 0;
     }
 
     .dl-sources-block {
-      margin-top: 12px;
-      padding-top: 10px;
-      border-top: 1px solid var(--dl-border);
+      margin: 0;
     }
 
-    .dl-sources-title {
-      margin: 0 0 7px;
-      font-size: 11.5px;
-      font-weight: 600;
+    .dl-sources-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      width: 100%;
+      padding: 7px 10px;
+      border: 1px solid var(--dl-border);
+      border-radius: 7px;
+      background: var(--dl-subtle);
+      color: var(--dl-muted);
+      font-size: 12px;
+      text-align: left;
+      cursor: pointer;
+      transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease;
+    }
+
+    .dl-sources-bar:hover {
+      background: var(--dl-surface);
+      border-color: var(--dl-border-strong);
+      color: var(--dl-ink);
+    }
+
+    .dl-sources-preview {
+      min-width: 0;
+      flex: 1 1 auto;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      font-size: 12px;
+    }
+
+    .dl-sources-right {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .dl-sources-chevron {
+      flex-shrink: 0;
+      font-size: 11px;
       color: var(--dl-muted);
     }
 
     .dl-source-list {
-      margin: 0;
-      padding-left: 15px;
+      margin: 8px 0 0;
+      padding: 0 0 0 14px;
       display: grid;
-      gap: 6px;
+      gap: 8px;
     }
 
     .dl-source-item {
-      font-size: 12.5px;
+      font-size: 12px;
       line-height: 1.55;
       color: var(--dl-muted);
       overflow-wrap: anywhere;
@@ -1375,12 +1406,12 @@
 
     .dl-status-pill {
       display: inline-block;
-      margin-left: 5px;
-      padding: 1px 5px;
+      margin-left: 4px;
+      padding: 0 5px;
       border-radius: 4px;
       background: var(--dl-subtle);
       font-family: var(--dl-font-mono);
-      font-size: 11px;
+      font-size: 10.5px;
       color: var(--dl-muted);
     }
 
@@ -1393,8 +1424,21 @@
     }
 
     /* =====================================================================
-     * Panel 2: Living Inline SVG Tension & Mediation Map
+     * Panel 2: Tension Map (Spatial Canvas + Horizontal 2-Col Detail Strip)
      * ===================================================================== */
+    .dl-pane-container {
+      max-width: 1440px;
+      margin: 0 auto;
+      padding: 20px 16px 48px;
+      min-width: 0;
+    }
+
+    @media (min-width: 768px) {
+      .dl-pane-container {
+        padding: 16px 28px 48px;
+      }
+    }
+
     .dl-map-toolbar {
       display: flex;
       flex-wrap: wrap;
@@ -1450,7 +1494,7 @@
       background-color: var(--dl-paper);
       background-image: radial-gradient(var(--dl-dot-grid) 1px, transparent 1px);
       background-size: 20px 20px;
-      padding: 18px 16px;
+      padding: 10px 14px;
     }
 
     .dl-map-svg {
@@ -1459,30 +1503,12 @@
       background: transparent;
     }
 
-    .dl-map-node {
-      cursor: pointer;
-      transition: opacity 180ms ease;
-    }
-
-    .dl-map-node.is-dimmed {
-      opacity: 0.22;
-    }
-
-    .dl-map-edge {
-      transition: opacity 200ms ease;
-    }
-
-    .dl-map-edge.is-dimmed {
-      opacity: 0.14;
-    }
-
-    .dl-map-edge.is-peripheral:not(.is-dimmed) {
-      opacity: 0.34;
-    }
-
-    .dl-map-edge.is-connected:not(.is-dimmed) {
-      opacity: 1;
-    }
+    .dl-map-node { cursor: pointer; transition: opacity 180ms ease; }
+    .dl-map-node.is-dimmed { opacity: 0.22; }
+    .dl-map-edge { transition: opacity 200ms ease; }
+    .dl-map-edge.is-dimmed { opacity: 0.14; }
+    .dl-map-edge.is-peripheral:not(.is-dimmed) { opacity: 0.34; }
+    .dl-map-edge.is-connected:not(.is-dimmed) { opacity: 1; }
 
     .dl-map-edge-flow {
       fill: none;
@@ -1505,13 +1531,8 @@
       transition: stroke 160ms ease, stroke-width 160ms ease;
     }
 
-    .dl-map-node:hover .dl-map-node-card {
-      stroke: var(--dl-muted);
-    }
-
-    .dl-map-node.is-peer .dl-map-node-card {
-      stroke: var(--dl-muted);
-    }
+    .dl-map-node:hover .dl-map-node-card,
+    .dl-map-node.is-peer .dl-map-node-card { stroke: var(--dl-muted); }
 
     .dl-map-node-halo {
       fill: none;
@@ -1553,9 +1574,7 @@
       stroke-width: 1;
     }
 
-    .dl-map-edge.is-connected .dl-map-edge-halo {
-      stroke: var(--dl-muted);
-    }
+    .dl-map-edge.is-connected .dl-map-edge-halo { stroke: var(--dl-muted); }
 
     .dl-map-edge-label {
       font-family: var(--dl-font-sans);
@@ -1571,11 +1590,21 @@
     }
 
     .dl-map-detail {
-      padding: 16px 20px;
+      padding: 18px 22px;
       border-top: 1px solid var(--dl-border);
-      background: var(--dl-surface);
-      border-radius: 0 0 12px 12px;
+      background: var(--dl-rail);
+      border-radius: 0 0 10px 10px;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 14px 28px;
+      align-items: start;
       min-width: 0;
+    }
+
+    @media (min-width: 900px) {
+      .dl-map-detail {
+        grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+      }
     }
 
     .dl-map-detail-head {
@@ -1583,24 +1612,31 @@
       flex-wrap: wrap;
       align-items: center;
       gap: 8px;
-      margin-bottom: 8px;
+      margin-bottom: 6px;
     }
 
     .dl-map-detail-title {
       margin: 0 0 6px;
-      font-size: 16px;
-      font-weight: 600;
-      letter-spacing: -0.015em;
+      font-size: 17px;
+      font-weight: 650;
+      letter-spacing: -0.02em;
       color: var(--dl-ink);
       overflow-wrap: anywhere;
     }
 
     .dl-map-detail-prose {
-      margin: 0 0 12px;
+      margin: 0;
       font-size: 13.8px;
       line-height: 1.65;
-      color: var(--dl-muted);
+      color: var(--dl-ink-secondary);
       overflow-wrap: anywhere;
+    }
+
+    .dl-map-rel-heading {
+      margin: 0 0 8px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--dl-muted);
     }
 
     .dl-map-rel-list {
@@ -1613,38 +1649,36 @@
       display: inline-flex;
       align-items: center;
       gap: 5px;
-      padding: 4px 9px;
+      padding: 5px 10px;
       border-radius: 6px;
       border: 1px solid var(--dl-border-strong);
-      background: var(--dl-subtle);
+      background: var(--dl-surface);
       color: var(--dl-ink);
       font-size: 12.5px;
       cursor: pointer;
       max-width: 100%;
       overflow-wrap: anywhere;
-      transition: background-color 140ms ease, border-color 140ms ease, transform 100ms ease;
+      transition: background-color 140ms ease, border-color 140ms ease;
     }
 
     .dl-map-rel-chip:hover {
-      background: var(--dl-elevated);
+      background: var(--dl-subtle);
       border-color: var(--dl-muted);
     }
 
-    .dl-map-rel-chip:active {
-      transform: scale(0.98);
-    }
-
     /* =====================================================================
-     * Panel 3: Dual Electric Monks — Polarity Field & Bipolar Tension Track
+     * Panel 3: Dual Electric Monks — Dramatic 3-Tier Editorial Hierarchy
      * ===================================================================== */
     .dl-monks-wrap {
       display: grid;
-      gap: 16px;
+      gap: 24px;
       min-width: 0;
     }
 
+    /* Focal Seed Question — Open Hero Header (No Boxed Banner Clutter) */
     .dl-seed-banner {
-      padding: 20px 24px;
+      padding: 2px 0 18px;
+      border-bottom: 1px solid var(--dl-border);
     }
 
     .dl-seed-meta {
@@ -1659,26 +1693,35 @@
 
     .dl-seed-question {
       margin: 0 0 10px;
-      font-size: 17px;
+      padding-left: 15px;
+      border-left: 2px solid var(--dl-border-strong);
+      font-size: 18.5px;
       font-weight: 600;
       letter-spacing: -0.02em;
-      line-height: 1.48;
+      line-height: 1.46;
       color: var(--dl-ink);
+      max-width: 58ch;
       overflow-wrap: anywhere;
+    }
+
+    @media (min-width: 768px) {
+      .dl-seed-question { font-size: 19.5px; }
     }
 
     .dl-isolation-notice {
       margin: 0;
-      font-size: 13px;
+      font-size: 12.5px;
       line-height: 1.6;
       color: var(--dl-muted);
+      max-width: 74ch;
       overflow-wrap: anywhere;
     }
 
+    /* Side-by-Side Monks Split Arena */
     .dl-monks-grid {
       display: grid;
       grid-template-columns: minmax(0, 1fr);
-      gap: 16px;
+      gap: 18px;
       min-width: 0;
     }
 
@@ -1689,17 +1732,24 @@
     }
 
     .dl-monk-card {
-      padding: 22px 24px;
+      padding: 26px 26px 24px;
       min-width: 0;
       overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
     }
 
     .dl-monk-card.dl-monk-a {
-      background-image: radial-gradient(110% 55% at 18% 0%, var(--dl-monk-a-aura), transparent 68%);
+      background-image: radial-gradient(110% 48% at 15% 0%, var(--dl-monk-a-aura), transparent 65%);
     }
 
     .dl-monk-card.dl-monk-b {
-      background-image: radial-gradient(110% 55% at 82% 0%, var(--dl-monk-b-aura), transparent 68%);
+      background-image: radial-gradient(110% 48% at 85% 0%, var(--dl-monk-b-aura), transparent 65%);
+    }
+
+    .dl-monk-header-group {
+      min-width: 0;
     }
 
     .dl-monk-head {
@@ -1716,19 +1766,13 @@
       flex-shrink: 0;
     }
 
-    .dl-monk-a .dl-monk-dot {
-      background: var(--dl-monk-a);
-      box-shadow: 0 0 0 3px var(--dl-monk-a-tint);
-    }
-    .dl-monk-b .dl-monk-dot {
-      background: var(--dl-monk-b);
-      box-shadow: 0 0 0 3px var(--dl-monk-b-tint);
-    }
+    .dl-monk-a .dl-monk-dot { background: var(--dl-monk-a); box-shadow: 0 0 0 3px var(--dl-monk-a-tint); }
+    .dl-monk-b .dl-monk-dot { background: var(--dl-monk-b); box-shadow: 0 0 0 3px var(--dl-monk-b-tint); }
 
     .dl-monk-name {
       margin: 0;
-      font-size: 16px;
-      font-weight: 600;
+      font-size: 16.5px;
+      font-weight: 650;
       letter-spacing: -0.015em;
       overflow-wrap: anywhere;
     }
@@ -1737,137 +1781,135 @@
     .dl-monk-b .dl-monk-name { color: var(--dl-monk-b-ink); }
 
     .dl-monk-paradigm {
-      margin: 0 0 16px;
-      font-size: 12.5px;
+      margin: 0;
+      font-size: 12px;
       color: var(--dl-muted);
       overflow-wrap: anywhere;
     }
 
-    .dl-monk-section {
-      padding-top: 14px;
-      margin-top: 14px;
-      border-top: 1px solid var(--dl-border);
-    }
-
-    .dl-monk-section:first-of-type {
-      padding-top: 14px;
-      margin-top: 0;
-    }
-
-    .dl-monk-label {
-      margin: 0 0 6px;
-      font-size: 12px;
-      font-weight: 600;
-      color: var(--dl-muted);
+    /* TIER 1 on Monk Card: Commanding Pull-Thesis */
+    .dl-monk-thesis-wrap {
+      padding: 2px 0;
     }
 
     .dl-monk-thesis {
       margin: 0;
-      font-size: 14.5px;
-      line-height: 1.72;
+      font-size: 16px;
+      font-weight: 500;
+      line-height: 1.68;
+      letter-spacing: -0.01em;
       color: var(--dl-ink);
       overflow-wrap: anywhere;
     }
 
-    .dl-monk-list {
-      margin: 0;
-      padding-left: 17px;
-      display: grid;
-      gap: 6px;
-      font-size: 13.5px;
-      line-height: 1.65;
-      color: var(--dl-ink);
-    }
-
-    .dl-monk-list li {
-      overflow-wrap: anywhere;
-    }
-
+    /* TIER 2 on Monk Card: Explicitly Accepted Costs Highlight */
     .dl-costs-box {
-      padding: 12px 14px;
+      padding: 13px 15px;
       border-radius: 8px;
       border: 1px solid var(--dl-border);
     }
 
-    .dl-monk-a .dl-costs-box {
-      background: var(--dl-monk-a-tint);
-      border-color: var(--dl-monk-a-border);
+    .dl-monk-a .dl-costs-box { background: var(--dl-monk-a-tint); border-color: var(--dl-monk-a-border); }
+    .dl-monk-b .dl-costs-box { background: var(--dl-monk-b-tint); border-color: var(--dl-monk-b-border); }
+
+    .dl-monk-label {
+      margin: 0 0 7px;
+      font-size: 11.5px;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      color: var(--dl-muted);
     }
-    .dl-monk-b .dl-costs-box {
-      background: var(--dl-monk-b-tint);
-      border-color: var(--dl-monk-b-border);
+
+    .dl-monk-list {
+      margin: 0;
+      padding-left: 16px;
+      display: grid;
+      gap: 6px;
+      font-size: 13.5px;
+      line-height: 1.62;
+      color: var(--dl-ink);
+    }
+
+    .dl-monk-list li { overflow-wrap: anywhere; }
+
+    /* TIER 3 on Monk Card: Recessed Steelman Moves & Stress Boundary */
+    .dl-monk-details {
+      padding-top: 14px;
+      border-top: 1px solid var(--dl-border);
+      display: grid;
+      gap: 14px;
+    }
+
+    .dl-monk-moves-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 8px;
+    }
+
+    .dl-monk-move-row {
+      display: grid;
+      grid-template-columns: 20px minmax(0, 1fr);
+      gap: 6px;
+      font-size: 13px;
+      line-height: 1.62;
+      color: var(--dl-ink-secondary);
+    }
+
+    .dl-monk-move-idx {
+      font-family: var(--dl-font-mono);
+      font-size: 11px;
+      color: var(--dl-muted);
+      padding-top: 2px;
+      user-select: none;
     }
 
     .dl-stress-box {
       margin: 0;
-      font-size: 13.5px;
-      line-height: 1.65;
+      padding-top: 12px;
+      border-top: 1px dashed var(--dl-border);
+      font-size: 12.5px;
+      line-height: 1.6;
       color: var(--dl-muted);
       overflow-wrap: anywhere;
     }
 
-    /* Phase 3 Collision Grid + Bipolar Fracture Track */
+    /* Phase 3 Collision — Asymmetric Priority Layout! */
     .dl-collision-card {
-      padding: 22px 24px;
-    }
-
-    .dl-collision-grid {
+      padding: 26px;
       display: grid;
-      grid-template-columns: minmax(0, 1fr);
+      gap: 22px;
+    }
+
+    /* Primary Stage: Full-Width Irreducible Tension Axes */
+    .dl-axes-stage {
+      display: grid;
       gap: 14px;
-      min-width: 0;
-    }
-
-    @media (min-width: 768px) {
-      .dl-collision-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-    }
-
-    .dl-collision-block {
-      padding: 16px;
-      border: 1px solid var(--dl-border);
-      border-radius: 9px;
-      background: var(--dl-paper);
-      min-width: 0;
-    }
-
-    .dl-collision-block-title {
-      margin: 0 0 10px;
-      font-size: 13.5px;
-      font-weight: 600;
-      color: var(--dl-ink);
     }
 
     .dl-axis-item {
-      padding: 12px 0;
-      border-top: 1px solid var(--dl-border);
-    }
-
-    .dl-axis-item:first-of-type {
-      padding-top: 0;
-      border-top: 0;
-    }
-
-    .dl-axis-item:last-of-type {
-      padding-bottom: 0;
+      padding: 16px 18px;
+      border: 1px solid var(--dl-border);
+      border-radius: 9px;
+      background: var(--dl-rail);
     }
 
     .dl-axis-title {
-      margin: 0 0 8px;
-      font-weight: 600;
-      font-size: 13.5px;
+      margin: 0 0 10px;
+      font-weight: 650;
+      font-size: 15px;
+      letter-spacing: -0.015em;
       color: var(--dl-ink);
       overflow-wrap: anywhere;
     }
 
-    /* Pure geometric bipolar pull track (zero numeric scoring) */
     .dl-axis-track {
       display: grid;
-      grid-template-columns: 1fr 10px 1fr;
+      grid-template-columns: 1fr 12px 1fr;
       align-items: center;
-      gap: 4px;
-      margin: 0 0 8px;
+      gap: 6px;
+      margin: 0 0 12px;
     }
 
     .dl-axis-arm-a {
@@ -1892,15 +1934,79 @@
       background: linear-gradient(270deg, var(--dl-monk-b), transparent);
     }
 
+    .dl-axis-poles {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 8px 24px;
+    }
+
+    @media (min-width: 720px) {
+      .dl-axis-poles {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
     .dl-axis-pull {
-      margin: 4px 0;
-      font-size: 13px;
-      line-height: 1.55;
+      margin: 0;
+      font-size: 13.5px;
+      line-height: 1.58;
       overflow-wrap: anywhere;
     }
 
     .dl-axis-pull-a { color: var(--dl-monk-a-ink); }
     .dl-axis-pull-b { color: var(--dl-monk-b-ink); }
+
+    /* Secondary Diagnostic Strip: Shared Premises + Immanent Fractures */
+    .dl-collision-secondary {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 16px;
+    }
+
+    @media (min-width: 768px) {
+      .dl-collision-secondary {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    .dl-collision-block {
+      padding: 16px 18px;
+      border: 1px solid var(--dl-border);
+      border-radius: 9px;
+      background: var(--dl-paper);
+      min-width: 0;
+    }
+
+    .dl-collision-block-title {
+      margin: 0 0 10px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--dl-muted);
+    }
+
+    /* Closing Full-Width Reframed Questions Launchpad */
+    .dl-collision-reframes {
+      padding-top: 18px;
+      border-top: 1px solid var(--dl-border);
+    }
+
+    .dl-collision-q-list {
+      margin: 10px 0 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 10px;
+    }
+
+    .dl-collision-q-item {
+      display: grid;
+      grid-template-columns: 24px minmax(0, 1fr);
+      gap: 8px;
+      font-size: 14.5px;
+      font-weight: 500;
+      line-height: 1.58;
+      color: var(--dl-ink);
+    }
 
     /* =====================================================================
      * Panel 4: Custom Text & JSON Studio
@@ -1946,7 +2052,7 @@
     }
 
     .dl-studio-card {
-      padding: 20px 22px;
+      padding: 22px 24px;
       display: flex;
       flex-direction: column;
       gap: 14px;
@@ -2000,9 +2106,7 @@
       outline: none;
     }
 
-    .dl-textarea {
-      resize: vertical;
-    }
+    .dl-textarea { resize: vertical; }
 
     .dl-textarea-mono {
       font-family: var(--dl-font-mono);
@@ -2073,7 +2177,6 @@
       font-size: 12px;
       font-weight: 500;
       cursor: pointer;
-      transition: background-color 140ms ease;
     }
 
     .dl-file-label input[type="file"]::file-selector-button:hover {
@@ -2104,9 +2207,7 @@
       overflow-wrap: anywhere;
     }
 
-    /* =====================================================================
-     * Export Modal — Command Dialog with Crisp Entrance
-     * ===================================================================== */
+    /* Export Modal */
     .dl-modal-backdrop {
       position: fixed;
       inset: 0;
@@ -2126,7 +2227,7 @@
       max-width: 100%;
       background: var(--dl-surface);
       border: 1px solid var(--dl-border-strong);
-      border-radius: 13px;
+      border-radius: 12px;
       box-shadow: var(--dl-rim), 0 24px 60px rgba(0, 0, 0, 0.36);
       padding: 18px 20px;
       display: flex;
@@ -2196,10 +2297,10 @@
       gap: 8px;
     }
 
-    /* Quiet Footer */
+    /* Minimal Footer */
     .dl-footer {
       border-top: 1px solid var(--dl-border);
-      padding: 14px 0 24px;
+      padding: 14px 0 22px;
       font-size: 12px;
       color: var(--dl-muted);
     }
@@ -2218,9 +2319,7 @@
         animation-iteration-count: 1 !important;
         scroll-behavior: auto !important;
       }
-      .dl-card::before {
-        display: none;
-      }
+      .dl-card::before { display: none; }
     }
   </style>
 </head>
@@ -2229,7 +2328,7 @@
     <div class="dl-ambient-aura" aria-hidden="true"></div>
 
     <header class="dl-header" role="banner">
-      <div class="dl-container">
+      <div class="dl-shell-pad">
         <div class="dl-header-bar">
           <div class="dl-header-left">
             <div class="dl-brand">
@@ -2273,7 +2372,7 @@
     </header>
 
     <div class="dl-lens-bar-wrap" id="dl-lens-bar-wrap">
-      <div class="dl-container">
+      <div class="dl-shell-pad">
         <div class="dl-lens-bar" role="toolbar" aria-label="五阶理论滤镜筛选">
           <button type="button" class="dl-lens-chip" data-testid="lens-toggle-1" data-lens="1" aria-pressed="true">
             <span class="dl-chip-dot" aria-hidden="true"></span>
@@ -2310,47 +2409,46 @@
     </div>
 
     <main class="dl-main" role="main">
-      <div class="dl-container">
-        <div id="dl-boot-banner" class="dl-boot-banner" role="status" hidden></div>
+      <div id="dl-boot-banner" class="dl-boot-banner" role="status" hidden></div>
 
-        <section class="dl-case-masthead" id="dl-case-masthead" aria-label="当前案例摘要">
-          <div class="dl-case-meta-row" id="dl-case-meta-row"></div>
-          <h2 class="dl-case-title" id="dl-case-title"></h2>
-          <p class="dl-case-subtitle" id="dl-case-subtitle"></p>
-        </section>
+      <section class="dl-case-masthead" id="dl-case-masthead" aria-label="当前案例摘要">
+        <div class="dl-case-meta-row" id="dl-case-meta-row"></div>
+        <h2 class="dl-case-title" id="dl-case-title"></h2>
+        <p class="dl-case-subtitle" id="dl-case-subtitle"></p>
+      </section>
 
-        <!-- Tab 1: Lens Reading & Inspector -->
-        <section id="dl-panel-lens" role="tabpanel" aria-labelledby="dl-tab-lens">
-          <div class="dl-lens-grid">
-            <div style="min-width: 0;">
-              <article class="dl-card dl-passage-card" aria-label="原文显影区">
-                <div class="dl-passage-body" data-testid="source-passage" id="dl-source-passage"></div>
-              </article>
-
-              <section class="dl-card dl-reframe-section" id="dl-reframe-section" aria-label="问题域重构提示"></section>
-            </div>
-
-            <aside class="dl-card dl-inspector" data-testid="inspector-panel" aria-label="思辨批注检视器">
-              <div class="dl-inspector-head">
-                <div class="dl-inspector-title-wrap">
-                  <h3 class="dl-inspector-heading">检视</h3>
-                  <span class="dl-inspector-counter" id="dl-inspector-counter">0 / 0</span>
-                </div>
-                <div class="dl-inspector-nav">
-                  <button type="button" class="dl-btn dl-btn-mini" data-testid="inspector-prev" aria-label="上一条批注">←</button>
-                  <button type="button" class="dl-btn dl-btn-mini" data-testid="inspector-next" aria-label="下一条批注">→</button>
-                </div>
-                <div class="dl-inspector-progress" aria-hidden="true">
-                  <div class="dl-inspector-progress-fill" id="dl-inspector-progress-fill"></div>
-                </div>
-              </div>
-              <div class="dl-inspector-body" id="dl-inspector-body"></div>
-            </aside>
+      <!-- Tab 1: Edge-to-Edge Split Workbench (Reading Canvas + Anchored Inspector Rail) -->
+      <section id="dl-panel-lens" role="tabpanel" aria-labelledby="dl-tab-lens">
+        <div class="dl-lens-grid">
+          <div class="dl-reading-column">
+            <article aria-label="原文显影区">
+              <div class="dl-passage-body" data-testid="source-passage" id="dl-source-passage"></div>
+            </article>
+            <section class="dl-reframe-section" id="dl-reframe-section" aria-label="问题域重构提示"></section>
           </div>
-        </section>
 
-        <!-- Tab 2: Inline SVG Tension & Mediation Map -->
-        <section id="dl-panel-map" role="tabpanel" aria-labelledby="dl-tab-map" hidden>
+          <aside class="dl-inspector" data-testid="inspector-panel" aria-label="思辨批注检视器">
+            <div class="dl-inspector-head">
+              <div class="dl-inspector-title-wrap">
+                <h3 class="dl-inspector-heading">检视</h3>
+                <span class="dl-inspector-counter" id="dl-inspector-counter">0 / 0</span>
+              </div>
+              <div class="dl-inspector-nav">
+                <button type="button" class="dl-btn dl-btn-mini" data-testid="inspector-prev" aria-label="上一条批注">←</button>
+                <button type="button" class="dl-btn dl-btn-mini" data-testid="inspector-next" aria-label="下一条批注">→</button>
+              </div>
+              <div class="dl-inspector-progress" aria-hidden="true">
+                <div class="dl-inspector-progress-fill" id="dl-inspector-progress-fill"></div>
+              </div>
+            </div>
+            <div class="dl-inspector-body" id="dl-inspector-body"></div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- Tab 2: Inline SVG Tension & Mediation Map -->
+      <section id="dl-panel-map" role="tabpanel" aria-labelledby="dl-tab-map" hidden>
+        <div class="dl-pane-container">
           <div class="dl-card">
             <div class="dl-map-toolbar">
               <div class="dl-map-legend" aria-label="关系极性图例">
@@ -2372,22 +2470,26 @@
             </div>
             <div class="dl-map-detail" data-testid="map-node-detail" id="dl-map-node-detail"></div>
           </div>
-        </section>
+        </div>
+      </section>
 
-        <!-- Tab 3: Dual Electric Monks -->
-        <section id="dl-panel-monks" role="tabpanel" aria-labelledby="dl-tab-monks" hidden>
+      <!-- Tab 3: Dual Electric Monks -->
+      <section id="dl-panel-monks" role="tabpanel" aria-labelledby="dl-tab-monks" hidden>
+        <div class="dl-pane-container">
           <div class="dl-monks-wrap" data-testid="electric-monks-panel" id="dl-electric-monks-panel"></div>
-        </section>
+        </div>
+      </section>
 
-        <!-- Tab 4: Custom Text & JSON Studio -->
-        <section id="dl-panel-studio" role="tabpanel" aria-labelledby="dl-tab-studio" hidden>
+      <!-- Tab 4: Custom Text & JSON Studio -->
+      <section id="dl-panel-studio" role="tabpanel" aria-labelledby="dl-tab-studio" hidden>
+        <div class="dl-pane-container">
           <div class="dl-studio-wrap" data-testid="studio-panel" id="dl-studio-panel">
             <div class="dl-studio-error" data-testid="studio-error" id="dl-studio-error" role="alert" aria-live="assertive" hidden></div>
             <div class="dl-studio-notice" id="dl-studio-notice" role="status" hidden></div>
 
             <div class="dl-studio-grid">
               <section class="dl-card dl-studio-card" aria-label="快速新建案例">
-                <h3 class="dl-section-heading" style="margin-bottom: 0;">新建显影案例</h3>
+                <h3 class="dl-section-heading" style="margin-bottom: 0; color: var(--dl-ink); font-size: 15px;">新建显影案例</h3>
 
                 <div class="dl-field">
                   <label class="dl-label" for="dl-studio-title">命题标题</label>
@@ -2430,7 +2532,7 @@
               </section>
 
               <section class="dl-card dl-studio-card" aria-label="JSON 导入与导出">
-                <h3 class="dl-section-heading" style="margin-bottom: 0;">JSON 导入 / 导出</h3>
+                <h3 class="dl-section-heading" style="margin-bottom: 0; color: var(--dl-ink); font-size: 15px;">JSON 导入 / 导出</h3>
 
                 <div class="dl-field">
                   <label class="dl-label" for="dl-studio-json">dialectica-lens/v1 JSON</label>
@@ -2449,12 +2551,12 @@
               </section>
             </div>
           </div>
-        </section>
-      </div>
+        </div>
+      </section>
     </main>
 
     <footer class="dl-footer" role="contentinfo">
-      <div class="dl-container dl-footer-inner">
+      <div class="dl-shell-pad dl-footer-inner">
         <span>Dialectica</span>
         <span>Zero-CDN · Offline Single-File</span>
       </div>
@@ -4032,10 +4134,6 @@
       return;
     }
 
-    if (activeCase.sourcePassage.contextNote) {
-      dom.sourcePassage.appendChild(el('p', { class: 'dl-context-note' }, activeCase.sourcePassage.contextNote));
-    }
-
     var paras = activeCase.sourcePassage.paragraphs;
     for (var pi = 0; pi < paras.length; pi++) {
       var para = paras[pi];
@@ -4103,6 +4201,10 @@
       dom.sourcePassage.appendChild(pEl);
     }
 
+    if (activeCase.sourcePassage.contextNote) {
+      dom.sourcePassage.appendChild(el('p', { class: 'dl-context-note' }, activeCase.sourcePassage.contextNote));
+    }
+
     if (anchoring.unanchored.length > 0) {
       var tray = el('div', { class: 'dl-unanchored-tray', 'data-testid-role': 'unanchored-notes' });
       tray.appendChild(el('p', { class: 'dl-unanchored-title' }, '未锚定 / 整段批注 (Unanchored Notes · ' + anchoring.unanchored.length + ')'));
@@ -4162,17 +4264,21 @@
     rfHead.appendChild(el('span', null, '问题域重构'));
     rfHead.appendChild(el('span', { class: 'dl-section-count' }, activeCase.reframePrompts.length + ' 问'));
     dom.reframeSection.appendChild(rfHead);
+
     var list = el('div', { class: 'dl-reframe-list' });
     for (var i = 0; i < activeCase.reframePrompts.length; i++) {
       var rf = activeCase.reframePrompts[i];
       var item = el('div', { class: 'dl-reframe-item' });
-      if (rf.oldFrame) {
-        item.appendChild(el('p', { class: 'dl-reframe-old' }, '旧框架：' + rf.oldFrame));
-      }
-      item.appendChild(el('p', { class: 'dl-reframe-new' }, rf.newQuestion));
+      item.appendChild(el('span', { class: 'dl-reframe-num', 'aria-hidden': 'true' }, String(i + 1).padStart(2, '0')));
+      var body = el('div', { class: 'dl-reframe-content' });
+      body.appendChild(el('p', { class: 'dl-reframe-new' }, rf.newQuestion));
       if (rf.conceptualMove) {
-        item.appendChild(el('p', { class: 'dl-reframe-move' }, rf.conceptualMove));
+        body.appendChild(el('p', { class: 'dl-reframe-move' }, rf.conceptualMove));
       }
+      if (rf.oldFrame) {
+        body.appendChild(el('p', { class: 'dl-reframe-old' }, '旧框架：' + rf.oldFrame));
+      }
+      item.appendChild(body);
       list.appendChild(item);
     }
     dom.reframeSection.appendChild(list);
@@ -4241,6 +4347,7 @@
       var lMeta = LENS_META.get(ann.lens);
       var card = el('article', { class: 'dl-ann-card', 'data-lens': String(ann.lens), 'data-ann-id': ann.id });
 
+      // TIER 1: Primary Focal Insight
       var badges = el('div', { class: 'dl-ann-badges' });
       badges.appendChild(el('span', { class: 'dl-lens-badge', 'data-lens': String(ann.lens) }, lMeta.code + ' · ' + lMeta.zh));
       if (ann.mechanism) {
@@ -4249,56 +4356,106 @@
       card.appendChild(badges);
 
       card.appendChild(el('h4', { class: 'dl-ann-title' }, ann.title));
-      card.appendChild(el('blockquote', { class: 'dl-ann-quote' }, '「' + ann.quote + '」'));
-      card.appendChild(el('p', { class: 'dl-ann-summary' }, ann.summary));
-
       if (ann.deepCut) {
         card.appendChild(el('p', { class: 'dl-ann-deepcut' }, ann.deepCut));
       }
 
+      // TIER 2: Anchor Quote + Supporting Elaboration + Actionable Prompt
+      card.appendChild(el('blockquote', { class: 'dl-ann-quote' }, '「' + ann.quote + '」'));
+      card.appendChild(el('p', { class: 'dl-ann-summary' }, ann.summary));
+
       if (ann.promptQuestion) {
         var pBox = el('div', { class: 'dl-prompt-box' });
-        pBox.appendChild(el('span', { class: 'dl-prompt-label' }, '追问'));
+        var pLbl = el('span', { class: 'dl-prompt-label' });
+        pLbl.appendChild(el('span', { class: 'dl-prompt-dot', 'aria-hidden': 'true' }));
+        pLbl.appendChild(document.createTextNode('追问'));
+        pBox.appendChild(pLbl);
         pBox.appendChild(el('p', { class: 'dl-prompt-text' }, ann.promptQuestion));
         card.appendChild(pBox);
       }
 
-      if (ann.conceptTags && ann.conceptTags.length > 0) {
-        var tagRow = el('div', { class: 'dl-concept-tags' });
-        for (var ti = 0; ti < ann.conceptTags.length; ti++) {
-          tagRow.appendChild(el('span', { class: 'dl-tag-pill' }, '#' + ann.conceptTags[ti]));
+      // TIER 3: Quiet Metadata + Collapsible Provenance Drawer
+      var hasTags = Boolean(ann.conceptTags && ann.conceptTags.length > 0);
+      var hasSources = Boolean(ann.sources && ann.sources.length > 0);
+      if (hasTags || hasSources) {
+        var tier3 = el('div', { class: 'dl-tier3-meta' });
+        if (hasTags) {
+          var tagRow = el('div', { class: 'dl-concept-tags' });
+          for (var ti = 0; ti < ann.conceptTags.length; ti++) {
+            tagRow.appendChild(el('span', { class: 'dl-tag-pill' }, '#' + ann.conceptTags[ti]));
+          }
+          tier3.appendChild(tagRow);
         }
-        card.appendChild(tagRow);
-      }
 
-      if (ann.sources && ann.sources.length > 0) {
-        var srcBlock = el('div', { class: 'dl-sources-block' });
-        srcBlock.appendChild(el('p', { class: 'dl-sources-title' }, '参考来源'));
-        var srcList = el('ul', { class: 'dl-source-list' });
-        for (var si = 0; si < ann.sources.length; si++) {
-          var s = ann.sources[si];
-          var li = el('li', { class: 'dl-source-item' });
-          var cite = s.author + (s.work ? '《' + s.work + '》' : '') + (s.year ? ' (' + s.year + ')' : '');
-          li.appendChild(document.createTextNode(cite));
-          if (s.status) {
-            li.appendChild(el('span', { class: 'dl-status-pill' }, '[' + s.status + ']'));
+        if (hasSources) {
+          var srcBlock = el('div', { class: 'dl-sources-block' });
+          var previewAuthors = [];
+          var statuses = [];
+          for (var pi2 = 0; pi2 < ann.sources.length; pi2++) {
+            var sp = ann.sources[pi2];
+            if (sp.author) {
+              var parts = String(sp.author).trim().split(/\s+/);
+              var surname = parts.length > 1 ? parts[parts.length - 1] : parts[0];
+              previewAuthors.push(surname + (sp.year ? ' ' + sp.year : ''));
+            }
+            if (sp.status && statuses.indexOf(sp.status) === -1) statuses.push(sp.status);
           }
-          if (s.note) {
-            li.appendChild(document.createTextNode(' — ' + s.note));
+          var authorLead = previewAuthors.length <= 2
+            ? previewAuthors.join(' · ')
+            : (previewAuthors[0] + ' · ' + previewAuthors[1] + ' 等');
+          var toggleBtn = el('button', {
+            type: 'button',
+            class: 'dl-sources-bar',
+            'aria-expanded': 'false'
+          });
+          var prevSpan = el('span', { class: 'dl-sources-preview' }, '来源 (' + ann.sources.length + ')' + (authorLead ? ' · ' + authorLead : ''));
+          var rightBox = el('span', { class: 'dl-sources-right' });
+          if (statuses.length > 0) {
+            rightBox.appendChild(el('span', { class: 'dl-status-pill' }, statuses[0]));
           }
-          var safeHref = sanitizeSafeUrl(s.url);
-          if (safeHref) {
-            li.appendChild(el('a', {
-              class: 'dl-source-link',
-              href: safeHref,
-              target: '_blank',
-              rel: 'noopener noreferrer'
-            }, '参考链接'));
+          var chev = el('span', { class: 'dl-sources-chevron', 'aria-hidden': 'true' }, '展开 ▾');
+          rightBox.appendChild(chev);
+          toggleBtn.appendChild(prevSpan);
+          toggleBtn.appendChild(rightBox);
+
+          var srcList = el('ul', { class: 'dl-source-list', hidden: 'hidden' });
+          for (var si = 0; si < ann.sources.length; si++) {
+            var s = ann.sources[si];
+            var li = el('li', { class: 'dl-source-item' });
+            var cite = s.author + (s.work ? '《' + s.work + '》' : '') + (s.year ? ' (' + s.year + ')' : '');
+            li.appendChild(document.createTextNode(cite));
+            if (s.status) {
+              li.appendChild(el('span', { class: 'dl-status-pill' }, '[' + s.status + ']'));
+            }
+            if (s.note) {
+              li.appendChild(document.createTextNode(' — ' + s.note));
+            }
+            var safeHref = sanitizeSafeUrl(s.url);
+            if (safeHref) {
+              li.appendChild(el('a', {
+                class: 'dl-source-link',
+                href: safeHref,
+                target: '_blank',
+                rel: 'noopener noreferrer'
+              }, '链接'));
+            }
+            srcList.appendChild(li);
           }
-          srcList.appendChild(li);
+
+          toggleBtn.addEventListener('click', (function (btnEl, listEl, chevEl) {
+            return function () {
+              var open = listEl.hidden;
+              listEl.hidden = !open;
+              btnEl.setAttribute('aria-expanded', open ? 'true' : 'false');
+              chevEl.textContent = open ? '收起 ▴' : '展开 ▾';
+            };
+          })(toggleBtn, srcList, chev));
+
+          srcBlock.appendChild(toggleBtn);
+          srcBlock.appendChild(srcList);
+          tier3.appendChild(srcBlock);
         }
-        srcBlock.appendChild(srcList);
-        card.appendChild(srcBlock);
+        card.appendChild(tier3);
       }
 
       dom.inspectorBody.appendChild(card);
@@ -4556,20 +4713,20 @@
       var box = { node: nd, x: px, y: py, w: cardW, h: cardH, lines: lines };
       nodeBoxById.set(nd.id, box);
       allNodeRects.push({ x: px - cardW / 2, y: py - cardH / 2, w: cardW, h: cardH });
-      minX = Math.min(minX, px - cardW / 2 - 48);
-      minY = Math.min(minY, py - cardH / 2 - 44);
-      maxX = Math.max(maxX, px + cardW / 2 + 48);
-      maxY = Math.max(maxY, py + cardH / 2 + 44);
+      minX = Math.min(minX, px - cardW / 2 - 44);
+      minY = Math.min(minY, py - cardH / 2 - 24);
+      maxX = Math.max(maxX, px + cardW / 2 + 44);
+      maxY = Math.max(maxY, py + cardH / 2 + 24);
     }
 
     if (!isFinite(minX)) {
-      minX = 0; minY = 0; maxX = 960; maxY = 520;
+      minX = 0; minY = 0; maxX = 960; maxY = 460;
     }
 
     var vbX = Math.floor(minX);
     var vbY = Math.floor(minY);
     var vbW = Math.max(960, Math.ceil(maxX - vbX));
-    var vbH = Math.max(520, Math.ceil(maxY - vbY));
+    var vbH = Math.max(460, Math.ceil(maxY - vbY));
     state.mapViewBox = { w: vbW, h: vbH };
     dom.mapSvg.setAttribute('viewBox', vbX + ' ' + vbY + ' ' + vbW + ' ' + vbH);
     updateMapZoomDisplay();
@@ -4920,7 +5077,7 @@
   function renderMapNodeDetail(activeCase, nodeBoxById, validEdges) {
     clearNode(dom.mapNodeDetail);
     if (!activeCase || !state.selectedNodeId || !nodeBoxById.has(state.selectedNodeId)) {
-      dom.mapNodeDetail.appendChild(el('p', { class: 'dl-empty-desc' }, '点击上方张力图谱中的任意概念节点，可检视其深层结构位置与关联张力链路。'));
+      dom.mapNodeDetail.appendChild(el('p', { class: 'dl-empty-desc' }, '点击上方图谱中的任意节点检视其结构位置与因果链路。'));
       return;
     }
 
@@ -4928,16 +5085,19 @@
     var lensMeta = LENS_META.get(node.lens) || LENS_META.get(1);
     var catMeta = CATEGORY_META.get(node.category) || { label: '节点' };
 
+    var leftCol = el('div', { style: 'min-width:0;' });
     var head = el('div', { class: 'dl-map-detail-head' });
     head.appendChild(el('span', { class: 'dl-lens-badge', 'data-lens': String(node.lens) }, lensMeta.code + ' · ' + lensMeta.zh));
-    head.appendChild(el('span', { class: 'dl-tag-pill' }, '类别：' + catMeta.label));
-    dom.mapNodeDetail.appendChild(head);
-
-    dom.mapNodeDetail.appendChild(el('h4', { class: 'dl-map-detail-title' }, node.label));
-    dom.mapNodeDetail.appendChild(el('p', { class: 'dl-map-detail-prose' }, node.detail || '该节点呈现当前问题域中的关键结构枢纽。'));
+    head.appendChild(el('span', { class: 'dl-tag-pill' }, catMeta.label));
+    leftCol.appendChild(head);
+    leftCol.appendChild(el('h4', { class: 'dl-map-detail-title' }, node.label));
+    leftCol.appendChild(el('p', { class: 'dl-map-detail-prose' }, node.detail || '该节点呈现当前问题域中的关键结构枢纽。'));
+    dom.mapNodeDetail.appendChild(leftCol);
 
     var rels = validEdges.filter(function (e) { return e.from === node.id || e.to === node.id; });
     if (rels.length > 0) {
+      var rightCol = el('div', { style: 'min-width:0;' });
+      rightCol.appendChild(el('p', { class: 'dl-map-rel-heading' }, '关联链路 (' + rels.length + ')'));
       var relWrap = el('div', { class: 'dl-map-rel-list' });
       for (var i = 0; i < rels.length; i++) {
         var r = rels[i];
@@ -4947,9 +5107,14 @@
         if (!peerBox) continue;
         var pol = POLARITY_META.get(r.polarity) || POLARITY_META.get('mediates');
         var text = outgoing
-          ? ('→ ' + r.relation + ' → ' + peerBox.node.label + ' [' + pol.label + ']')
-          : (peerBox.node.label + ' → ' + r.relation + ' → 本节点 [' + pol.label + ']');
-        var btn = el('button', { type: 'button', class: 'dl-map-rel-chip', 'data-target-node': peerId }, text);
+          ? ('→ ' + r.relation + ' → ' + peerBox.node.label)
+          : (peerBox.node.label + ' → ' + r.relation);
+        var btn = el('button', {
+          type: 'button',
+          class: 'dl-map-rel-chip',
+          'data-target-node': peerId,
+          title: pol.label
+        }, text);
         btn.addEventListener('click', (function (targetId) {
           return function () {
             selectMapNode(targetId);
@@ -4957,7 +5122,8 @@
         })(peerId));
         relWrap.appendChild(btn);
       }
-      dom.mapNodeDetail.appendChild(relWrap);
+      rightCol.appendChild(relWrap);
+      dom.mapNodeDetail.appendChild(rightCol);
     }
   }
 
@@ -4985,32 +5151,26 @@
 
   function renderMonkCard(monk, variantClass) {
     var card = el('article', { class: 'dl-card dl-monk-card ' + variantClass });
+
+    // Header
+    var hGroup = el('div', { class: 'dl-monk-header-group' });
     var head = el('div', { class: 'dl-monk-head' });
     head.appendChild(el('span', { class: 'dl-monk-dot', 'aria-hidden': 'true' }));
     head.appendChild(el('h3', { class: 'dl-monk-name' }, monk.name));
-    card.appendChild(head);
+    hGroup.appendChild(head);
     if (monk.paradigm) {
-      card.appendChild(el('p', { class: 'dl-monk-paradigm' }, monk.paradigm));
+      hGroup.appendChild(el('p', { class: 'dl-monk-paradigm' }, monk.paradigm));
     }
+    card.appendChild(hGroup);
 
-    var sThesis = el('div', { class: 'dl-monk-section' });
-    sThesis.appendChild(el('p', { class: 'dl-monk-label' }, '核心立场'));
+    // TIER 1: Core Thesis (Lead Statement)
+    var sThesis = el('div', { class: 'dl-monk-thesis-wrap' });
     sThesis.appendChild(el('p', { class: 'dl-monk-thesis' }, monk.coreThesis));
     card.appendChild(sThesis);
 
-    if (monk.steelmanMoves && monk.steelmanMoves.length > 0) {
-      var sMoves = el('div', { class: 'dl-monk-section' });
-      sMoves.appendChild(el('p', { class: 'dl-monk-label' }, '钢化推演'));
-      var ul = el('ul', { class: 'dl-monk-list' });
-      for (var i = 0; i < monk.steelmanMoves.length; i++) {
-        ul.appendChild(el('li', null, monk.steelmanMoves[i]));
-      }
-      sMoves.appendChild(ul);
-      card.appendChild(sMoves);
-    }
-
+    // TIER 2: Explicitly Accepted Costs (Sharpest Tension Callout)
     if (monk.acceptedCosts && monk.acceptedCosts.length > 0) {
-      var sCosts = el('div', { class: 'dl-monk-section dl-costs-box' });
+      var sCosts = el('div', { class: 'dl-costs-box' });
       sCosts.appendChild(el('p', { class: 'dl-monk-label' }, '自承代价'));
       var cul = el('ul', { class: 'dl-monk-list' });
       for (var j = 0; j < monk.acceptedCosts.length; j++) {
@@ -5020,11 +5180,28 @@
       card.appendChild(sCosts);
     }
 
-    if (monk.stressBoundary) {
-      var sStress = el('div', { class: 'dl-monk-section' });
-      sStress.appendChild(el('p', { class: 'dl-monk-label' }, '承压边界'));
-      sStress.appendChild(el('p', { class: 'dl-stress-box' }, monk.stressBoundary));
-      card.appendChild(sStress);
+    // TIER 3: Supporting Steelman Moves & Stress Boundary (Subordinate Detail Layer)
+    var hasMoves = Boolean(monk.steelmanMoves && monk.steelmanMoves.length > 0);
+    var hasBoundary = Boolean(monk.stressBoundary);
+    if (hasMoves || hasBoundary) {
+      var det = el('div', { class: 'dl-monk-details' });
+      if (hasMoves) {
+        var sMoves = el('div');
+        sMoves.appendChild(el('p', { class: 'dl-monk-label' }, '钢化推演'));
+        var mList = el('ol', { class: 'dl-monk-moves-list' });
+        for (var i = 0; i < monk.steelmanMoves.length; i++) {
+          var row = el('li', { class: 'dl-monk-move-row' });
+          row.appendChild(el('span', { class: 'dl-monk-move-idx', 'aria-hidden': 'true' }, String(i + 1).padStart(2, '0')));
+          row.appendChild(el('span', null, monk.steelmanMoves[i]));
+          mList.appendChild(row);
+        }
+        sMoves.appendChild(mList);
+        det.appendChild(sMoves);
+      }
+      if (hasBoundary) {
+        det.appendChild(el('p', { class: 'dl-stress-box' }, '承压边界：' + monk.stressBoundary));
+      }
+      card.appendChild(det);
     }
     return card;
   }
@@ -5041,7 +5218,8 @@
 
     var em = activeCase.electricMonks;
 
-    var seedCard = el('section', { class: 'dl-card dl-seed-banner', 'aria-label': '密封原题与隔离声明' });
+    // Open Hero Seed Question (no heavy box)
+    var seedCard = el('section', { class: 'dl-seed-banner', 'aria-label': '密封原题与隔离声明' });
     var metaRow = el('div', { class: 'dl-seed-meta' });
     metaRow.appendChild(el('span', { class: 'dl-tag-pill' }, '互盲隔离 · 零裁决'));
     metaRow.appendChild(el('span', { class: 'dl-mech-badge' }, em.isolationMode || 'hermetic-subagent-protocol'));
@@ -5057,12 +5235,10 @@
 
     if (em.collision) {
       var collCard = el('section', { class: 'dl-card dl-collision-card', 'aria-label': '无折中对撞综合' });
-      collCard.appendChild(el('h3', { class: 'dl-section-heading' }, '无折中结构对撞'));
 
-      var cGrid = el('div', { class: 'dl-collision-grid' });
-
-      var bAxes = el('div', { class: 'dl-collision-block' });
-      bAxes.appendChild(el('h4', { class: 'dl-collision-block-title' }, '不可通约冲突轴'));
+      // TIER 1 Collision: Full-Width Bipolar Irreducible Axes Stage
+      var axesStage = el('div', { class: 'dl-axes-stage' });
+      axesStage.appendChild(el('h3', { class: 'dl-section-heading', style: 'margin-bottom: 2px;' }, '无折中对撞 · 不可通约冲突轴'));
       var axes = em.collision.irreducibleAxes || [];
       for (var ai = 0; ai < axes.length; ai++) {
         var ax = axes[ai];
@@ -5073,11 +5249,16 @@
         track.appendChild(el('span', { class: 'dl-axis-notch' }));
         track.appendChild(el('span', { class: 'dl-axis-arm-b' }));
         item.appendChild(track);
-        item.appendChild(el('p', { class: 'dl-axis-pull dl-axis-pull-a' }, '甲 · ' + ax.monkAPull));
-        item.appendChild(el('p', { class: 'dl-axis-pull dl-axis-pull-b' }, '乙 · ' + ax.monkBPull));
-        bAxes.appendChild(item);
+        var poles = el('div', { class: 'dl-axis-poles' });
+        poles.appendChild(el('p', { class: 'dl-axis-pull dl-axis-pull-a' }, '甲 · ' + ax.monkAPull));
+        poles.appendChild(el('p', { class: 'dl-axis-pull dl-axis-pull-b' }, '乙 · ' + ax.monkBPull));
+        item.appendChild(poles);
+        axesStage.appendChild(item);
       }
-      cGrid.appendChild(bAxes);
+      collCard.appendChild(axesStage);
+
+      // TIER 2 Collision: 2-Column Diagnostics (Shared Premises + Immanent Fractures)
+      var diag = el('div', { class: 'dl-collision-secondary' });
 
       var bPremises = el('div', { class: 'dl-collision-block' });
       bPremises.appendChild(el('h4', { class: 'dl-collision-block-title' }, '共享隐蔽前提'));
@@ -5087,7 +5268,7 @@
         pList.appendChild(el('li', null, premises[pi]));
       }
       bPremises.appendChild(pList);
-      cGrid.appendChild(bPremises);
+      diag.appendChild(bPremises);
 
       var bFrac = el('div', { class: 'dl-collision-block' });
       bFrac.appendChild(el('h4', { class: 'dl-collision-block-title' }, '内在裂隙'));
@@ -5097,19 +5278,25 @@
         fList.appendChild(el('li', null, fracs[fi]));
       }
       bFrac.appendChild(fList);
-      cGrid.appendChild(bFrac);
+      diag.appendChild(bFrac);
+      collCard.appendChild(diag);
 
-      var bRefr = el('div', { class: 'dl-collision-block' });
-      bRefr.appendChild(el('h4', { class: 'dl-collision-block-title' }, '重构问题域'));
-      var qList = el('ol', { class: 'dl-monk-list' });
+      // TIER 3 Collision: Closing Reframed Questions Launchpad
       var qs = em.collision.reframedQuestions || [];
-      for (var qi = 0; qi < qs.length; qi++) {
-        qList.appendChild(el('li', null, qs[qi]));
+      if (qs.length > 0) {
+        var refrWrap = el('div', { class: 'dl-collision-reframes' });
+        refrWrap.appendChild(el('h4', { class: 'dl-collision-block-title' }, '对撞催生的新问题'));
+        var qList = el('ol', { class: 'dl-collision-q-list' });
+        for (var qi = 0; qi < qs.length; qi++) {
+          var qRow = el('li', { class: 'dl-collision-q-item' });
+          qRow.appendChild(el('span', { class: 'dl-reframe-num', 'aria-hidden': 'true' }, String(qi + 1).padStart(2, '0')));
+          qRow.appendChild(el('span', null, qs[qi]));
+          qList.appendChild(qRow);
+        }
+        refrWrap.appendChild(qList);
+        collCard.appendChild(refrWrap);
       }
-      bRefr.appendChild(qList);
-      cGrid.appendChild(bRefr);
 
-      collCard.appendChild(cGrid);
       dom.monksPanel.appendChild(collCard);
     }
   }
